@@ -1,0 +1,126 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.26.769172",
+  "title": "Genomic conformation reflects epigenetic programming rather than gene expression",
+  "doi": "10.64898/2026.11.26.769172",
+  "abstract": "Genome function is regulated temporally and tissue-specifically through coordinated interplay between epigenetic modifications and genomic elements, however, the extent to which chromatin conformation shapes or is shaped by epigenetic programming and transcriptional activity in vivo, remains largely unresolved. Through analysis of the well-characterised Dlk1-Dio3 imprinted domain, we have identified tissue and parent-of-origin specific conformations and taken a genetic approach to determine the hierarchical relationships between conformation, epigenetic state and transcription. Parental-origin specific topological domains identified in fetal brain are dependent on the germline-derived imprinting control region. In the absence of specific CTCF binding at a secondary imprinting control element, the parental origin-specific CTCF-mediated conformation can be disrupted without a change to domain-wide imprinting, transcription or epigenetic state. These findings indicate that, in this developmental context, conformation can be decoupled from transcription and that each can be independently governed by a hierarchy of epigenetically controlled regulatory features initiated in the germline.",
+  "authors": [
+    "Edwards CA",
+    "Dearden FL",
+    "Weinberg-Shukron A",
+    "Moreno-Barriga A",
+    "Freeman AK",
+    "Gray DJ",
+    "Ferguson-Smith AC"
+  ],
+  "published_date": "2026-11-27",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769172",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769172.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"CTCF\")",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1380279",
+    "raw_record": {
+      "id": "PPR1380279",
+      "source": "PPR",
+      "doi": "10.64898/2026.11.26.769172",
+      "title": "Genomic conformation reflects epigenetic programming rather than gene expression",
+      "authorString": "Edwards CA, Dearden FL, Weinberg-Shukron A, Moreno-Barriga A, Freeman AK, Gray DJ, Ferguson-Smith AC.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Edwards CA",
+            "lastName": "Edwards",
+            "firstName": "Carol",
+            "initials": "CA"
+          },
+          {
+            "fullName": "Dearden FL",
+            "lastName": "Dearden",
+            "firstName": "Frances",
+            "initials": "FL"
+          },
+          {
+            "fullName": "Weinberg-Shukron A",
+            "lastName": "Weinberg-Shukron",
+            "firstName": "Ariella",
+            "initials": "A"
+          },
+          {
+            "fullName": "Moreno-Barriga A",
+            "lastName": "Moreno-Barriga",
+            "firstName": "Ana",
+            "initials": "A"
+          },
+          {
+            "fullName": "Freeman AK",
+            "lastName": "Freeman",
+            "firstName": "Anjuli",
+            "initials": "AK"
+          },
+          {
+            "fullName": "Gray DJ",
+            "lastName": "Gray",
+            "firstName": "Dionne",
+            "initials": "DJ"
+          },
+          {
+            "fullName": "Ferguson-Smith AC",
+            "lastName": "Ferguson-Smith",
+            "firstName": "Anne",
+            "initials": "AC"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Genome function is regulated temporally and tissue-specifically through coordinated interplay between epigenetic modifications and genomic elements, however, the extent to which chromatin conformation shapes or is shaped by epigenetic programming and transcriptional activity in vivo, remains largely unresolved. Through analysis of the well-characterised Dlk1-Dio3 imprinted domain, we have identified tissue and parent-of-origin specific conformations and taken a genetic approach to determine the hierarchical relationships between conformation, epigenetic state and transcription. Parental-origin specific topological domains identified in fetal brain are dependent on the germline-derived imprinting control region. In the absence of specific CTCF binding at a secondary imprinting control element, the parental origin-specific CTCF-mediated conformation can be disrupted without a change to domain-wide imprinting, transcription or epigenetic state. These findings indicate that, in this developmental context, conformation can be decoupled from transcription and that each can be independently governed by a hierarchy of epigenetically controlled regulatory features initiated in the germline.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.11.26.769172"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "N",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-11-28",
+      "firstPublicationDate": "2026-11-27",
+      "firstIndexDate": "2026-11-28",
+      "hasEvaluations": "N"
+    }
+  }
+}

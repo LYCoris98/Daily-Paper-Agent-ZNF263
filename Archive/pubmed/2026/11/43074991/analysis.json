@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43074991",
+  "title": "WLoops: appropriate background model in scale-space representation of Hi-C maps improves detection of chromatin loops.",
+  "authors": "Soibam, Benjamin",
+  "journal": "Frontiers in bioinformatics",
+  "published_date": "2026-11-24",
+  "window": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "score": 6,
+  "one_liner_zh": "该文改进Hi-C图谱中染色质环检测的背景模型，虽不直接研究cpcdh基因家族，但其方法学可借鉴用于相关基因的环状结构分析。",
+  "abstract": "Local enrichment methods to detect chromatin loops assign peaks in Hi-C maps as loops which are local maxima with respect to the neighboring regions and statistically higher than a local background model. Among the methods, a preferred approach called Mustache which relies on multi-scale theory has emerged that can detect chromatin loops at different scales. In this paper, we determine that the background model this widely used tool adopts to represent the Hi-C maps as not optimal. We show that by simply using the optimal background model (the Weibull distribution), we can improve substantially the detection of chromatin loops from Hi-C maps while keeping the general loop detection algorithm. Previously uncovered loops (in the order of thousands) can be detected with the new background model. These loops are supported by strong enrichment in Hi-C maps compared to local neighborhood. Biological confidence in these loops is observed because of overlap with binding of CTCF, and the Cohesin complex. Finally, we also find correspondence between these loops and interactions uncovered by other methods such as CHIA-PET and HiChIP. This study shows that while using favorable loop detection algorithm, adopting the wrong background model can disregard potential chromatin loops. The modified approach is made available as WLoops.",
+  "abstract_zh": "用于检测染色质环的局部富集方法将Hi-C图谱中的峰分配为环，这些环是相对于邻近区域的局部最大值，并且在统计上高于局部背景模型。在这些方法中，一种称为Mustache的优选方法基于多尺度理论出现，能够在不同尺度下检测染色质环。在本文中，我们确定这种广泛使用的工具所采用的背景模型在表示Hi-C图谱时并非最优。我们表明，通过简单地使用最优背景模型（Weibull分布），我们可以在保持一般环检测算法的同时，显著提高从Hi-C图谱中检测染色质环的能力。使用新的背景模型可以检测到先前未发现的环（数量级为数千个）。这些环在Hi-C图谱中相对于局部邻域表现出强烈的富集支持。由于与CTCF和Cohesin复合物的结合重叠，观察到这些环的生物学可信度。最后，我们还发现这些环与其他方法（如CHIA-PET和HiChIP）揭示的相互作用之间存在对应关系。这项研究表明，在使用有利的环检测算法时，采用错误的背景模型可能会忽略潜在的染色质环。修改后的方法以WLoops形式提供。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43074991/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43074991/",
+  "paper_page_path": "papers/pubmed/43074991/index.html"
+}

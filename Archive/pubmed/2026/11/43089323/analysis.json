@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43089323",
+  "title": "miR-221 Overexpression Alters Cell-Cycle Distribution and Reduces Myogenic Gene Expression in C2C12 Myoblasts.",
+  "authors": "Jing, Jing; Lu, Xian; Wang, Yunxiao; Wang, Siyan; Liu, Chuncheng",
+  "journal": "Genes",
+  "published_date": "2026-11-26",
+  "window": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "score": 0,
+  "one_liner_zh": "该文研究miR-221在C2C12成肌细胞中的功能，与cpcdh基因家族无关。",
+  "abstract": "Background: Exercise improves skeletal muscle function in diabetic patients, although the underlying molecular mechanisms remain incompletely understood. Methods: Bioinformatic and molecular experiments were performed. Results: Published dataset analyses reported that miR-221 was upregulated in the skeletal muscle of diabetic patients after exercise and downregulated in an aged mouse skeletal muscle model. Target gene prediction and enrichment analysis suggested a potential association between miR-221 and myoblast proliferation. Overexpression of miR-221 in C2C12 myoblasts altered cell-cycle distribution, characterized by an increased G1 fraction and a decreased G2/M fraction, and reduced differentiation-associated gene expression. Through intersection analysis of predicted target genes with differentially expressed genes from a reported miR-221-overexpressing mouse model, Ctcf, a gene previously reported to be associated with myoblast proliferation and differentiation, was nominated as a candidate downstream target. However, Ctcf was not measured in this study; whether it is directly regulated by miR-221 and whether it mediates the observed effects remain to be experimentally validated, and a Ctcf rescue experiment would be required to establish functional mediation. Conclusions: this study suggests that miR-221 overexpression alters cell-cycle distribution and reduces differentiation-associated gene expression in C2C12 myoblasts. These findings may provide insights into the role of exercise-responsive skeletal muscle miRNAs in metabolic diseases.",
+  "abstract_zh": "背景：运动可改善糖尿病患者的骨骼肌功能，但其潜在分子机制尚未完全阐明。方法：进行了生物信息学和分子实验。结果：已发表数据集分析显示，miR-221在糖尿病患者运动后骨骼肌中表达上调，并在老年小鼠骨骼肌模型中表达下调。靶基因预测和富集分析提示miR-221与成肌细胞增殖存在潜在关联。在C2C12成肌细胞中过表达miR-221改变了细胞周期分布，表现为G1期比例增加和G2/M期比例减少，并降低了分化相关基因的表达。通过将预测靶基因与已报道的miR-221过表达小鼠模型中差异表达基因进行交集分析，Ctcf（一个先前报道与成肌细胞增殖和分化相关的基因）被提名为候选下游靶点。然而，本研究未检测Ctcf；其是否直接受miR-221调控以及是否介导观察到的效应仍有待实验验证，且需进行Ctcf拯救实验以确立功能性介导作用。结论：本研究提示，miR-221过表达改变了C2C12成肌细胞的细胞周期分布，并降低了分化相关基因的表达。这些发现可能为运动响应的骨骼肌miRNA在代谢疾病中的作用提供见解。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43089323/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43089323/",
+  "paper_page_path": "papers/pubmed/43089323/index.html"
+}

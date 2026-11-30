@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43099742",
+  "title": "A CCCTC-binding factor (CTCF)-fatty acid desaturase 1 (FADS1) axis regulates oncogenic energy metabolism in hepatocellular carcinoma.",
+  "authors": "Zhang, Yajing; Leung, Allen Ming Fai; Ye, Xiang-Yang; Yeung, Martin Ho Yin; Zhang, Yaojun; Lin, Yao; Li, Ling; Wang, Yixiang; Zhu, Junyuan; Chen, Ruge; Wang, Jun-Cheng; Wang, Fang; Pardeshi, Lakhansing; Wong, Koon Ho; Wang, Shuling; Zhao, Yanxiang; Liu, Hang; Mu, Quanhua; Ko, Ben C B",
+  "journal": "Cell & bioscience",
+  "published_date": "2026-11-27",
+  "window": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "score": 0,
+  "one_liner_zh": "该文研究CTCF-FADS1轴在肝细胞癌能量代谢中的作用，与cpcdh基因家族无关。",
+  "abstract": "CCCTC-binding factor (CTCF) is a highly conserved DNA-binding protein crucial for 3D genome organization and gene regulation. Previous studies have shown that CTCF overexpression in hepatocellular carcinoma (HCC) is associated with poor prognosis. This study aimed to elucidate the molecular mechanisms underlying CTCF's role in HCC pathogenesis and identify the downstream effectors that mediate its oncogenic functions. We generated CTCF knockout HCC cell lines (Huh7 and PLC5) using the CRISPR-Cas9 technology. CTCF knockout significantly reduced HCC cell proliferation, colony formation, migration, and invasion capabilities while inducing cellular senescence. Chromatin immunoprecipitation-sequencing analysis revealed that CTCF knockout in HCC cells preferentially affected its binding to promoters and enhancers rather than topologically associating domain boundaries. In contrast, genes that were commonly downregulated in the two CTCF knockout cell lines were significantly enriched in the energy metabolism pathway, and fatty acid desaturase 1 (FADS1) emerging as a key CTCF target gene. We further found that CTCF and FADS1 expression levels are highly correlated in clinical HCCs with high expression levels associated with poor patient survival. FADS1 knockdown recapitulated the CTCF knockout phenotypes, including reduced ATP levels, impaired glycolysis and oxidative phosphorylation, and decreased NAD(+)/NADH ratios. Re-expression of FADS1 in CTCF knockout cells significantly upregulated ATP level associated with enhanced glycolytic and respiratory capacity. In vivo xenograft studies confirmed that tumor growth was significantly inhibited by CTCF or FADS1 depletion. This study highlighted a CTCF-FADS1 axis that predominately regulates energy metabolism in HCC cells with profound prognostic and therapeutic implications for HCCs.",
+  "abstract_zh": "CCCTC结合因子（CTCF）是一种高度保守的DNA结合蛋白，对三维基因组组织和基因调控至关重要。既往研究表明，肝细胞癌（HCC）中CTCF过表达与不良预后相关。本研究旨在阐明CTCF在HCC发病机制中作用的分子机制，并鉴定介导其致癌功能的下游效应因子。我们利用CRISPR-Cas9技术生成了CTCF敲除的HCC细胞系（Huh7和PLC5）。CTCF敲除显著降低了HCC细胞的增殖、集落形成、迁移和侵袭能力，同时诱导细胞衰老。染色质免疫沉淀测序分析显示，HCC细胞中CTCF敲除优先影响其与启动子和增强子的结合，而非拓扑关联结构域边界。相反，在两个CTCF敲除细胞系中共同下调的基因显著富集于能量代谢通路，其中脂肪酸去饱和酶1（FADS1）被确定为关键的CTCF靶基因。我们进一步发现，在临床HCC中CTCF和FADS1表达水平高度相关，高表达水平与患者不良生存相关。FADS1敲低重现了CTCF敲除的表型，包括ATP水平降低、糖酵解和氧化磷酸化受损，以及NAD(+)/NADH比值下降。在CTCF敲除细胞中重新表达FADS1显著上调ATP水平，并伴随糖酵解和呼吸能力增强。体内异种移植研究证实，CTCF或FADS1缺失显著抑制肿瘤生长。本研究强调了CTCF-FADS1轴主要调控HCC细胞中的能量代谢，对HCC具有深远的预后和治疗意义。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43099742/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43099742/",
+  "paper_page_path": "papers/pubmed/43099742/index.html"
+}

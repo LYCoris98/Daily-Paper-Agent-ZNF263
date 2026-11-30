@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.11.26.769172",
+  "title": "Genomic conformation reflects epigenetic programming rather than gene expression",
+  "authors": "Edwards CA; Dearden FL; Weinberg-Shukron A; Moreno-Barriga A; Freeman AK; Gray DJ; Ferguson-Smith AC",
+  "journal": "bioRxiv",
+  "published_date": "2026-11-27",
+  "window": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "score": 0,
+  "one_liner_zh": "该文研究基因组构象与表观遗传编程及转录的关系，未涉及cpcdh基因家族，与本课题无关。",
+  "abstract": "Genome function is regulated temporally and tissue-specifically through coordinated interplay between epigenetic modifications and genomic elements, however, the extent to which chromatin conformation shapes or is shaped by epigenetic programming and transcriptional activity in vivo, remains largely unresolved. Through analysis of the well-characterised Dlk1-Dio3 imprinted domain, we have identified tissue and parent-of-origin specific conformations and taken a genetic approach to determine the hierarchical relationships between conformation, epigenetic state and transcription. Parental-origin specific topological domains identified in fetal brain are dependent on the germline-derived imprinting control region. In the absence of specific CTCF binding at a secondary imprinting control element, the parental origin-specific CTCF-mediated conformation can be disrupted without a change to domain-wide imprinting, transcription or epigenetic state. These findings indicate that, in this developmental context, conformation can be decoupled from transcription and that each can be independently governed by a hierarchy of epigenetically controlled regulatory features initiated in the germline.",
+  "abstract_zh": "基因组功能通过表观遗传修饰与基因组元件之间的协调相互作用，在时间和组织特异性上受到调控，然而，染色质构象在多大程度上塑造或受表观遗传编程及体内转录活性的影响，仍 largely 未解。通过对特征明确的 Dlk1-Dio3 印记域进行分析，我们识别了组织特异性和亲本来源特异性的构象，并采用遗传学方法来确定构象、表观遗传状态与转录之间的层级关系。在胎儿大脑中鉴定出的亲本来源特异性拓扑结构域依赖于种系衍生的印记控制区。在次级印记控制元件上缺乏特定 CTCF 结合时，亲本来源特异性的 CTCF 介导构象可被破坏，而域-wide 的印记、转录或表观遗传状态不发生改变。这些发现表明，在此发育背景下，构象可与转录解耦，且两者均可由种系中启动的表观遗传调控特征的层级独立支配。",
+  "has_fulltext": true,
+  "fulltext_source": "europepmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769172",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.26.769172",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.11.26.769172/index.html"
+}

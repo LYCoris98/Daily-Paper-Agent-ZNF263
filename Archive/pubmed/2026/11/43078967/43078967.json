@@ -1,0 +1,314 @@
+{
+  "identity": {
+    "pmid": "43078967",
+    "doi": "10.1038/s42003-026-10760-5",
+    "title": "Three-dimensional genome architecture of the pathogenic oomycete Phytophthora capsici provides insights into its chromatin architecture and regulatory complexity."
+  },
+  "content": {
+    "abstract": "Chromosomes are folded hierarchically into compartments, domains, and chromatin loops within the three-dimensional (3D) nuclear space. Despite their relevance for agriculture, little is known about the 3D genome architecture of the plant pathogenic oomycetes and the influence of genome architecture on gene regulation and pathogenicity. To address this, we generated a near-complete reference genome and elucidated the 3D genome organization of the multi-host phytopathogenic oomycete Phytophthora capsici. The P. capsici genome has 17 Hi-C scaffolds with Rabl configuration, which exhibit non-random inter-chromosomal interactions. Each Hi-C scaffold separates into a core, gene-rich, transcriptionally active 'A' compartment and a repeat-rich, pathogenic 'B' compartment with a higher evolutionary rate. Topologically associated domains (TADs) are prominent with transcriptionally active, gene-rich boundaries that coincide with accessible open chromatin regions. Genes within each TAD exhibit stage-specific co-expression, indicating these motifs serve as functional regulatory units. P. capsici harbors chromatin loops similar to those in mammals. However, no CTCF binding sites are present. Instead, a strong over-representation of intergenic zf-C2H2 binding regions at loop anchors, a pattern consistent with observations in microbial eukaryotes, is observed. Altogether, these findings provide a comprehensive view of the three-dimensional genome architecture of an oomycete.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Phytophthora/genetics/pathogenicity",
+      "*Chromatin/genetics",
+      "*Genome",
+      "Plant Diseases/microbiology"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Mandal, Kajal",
+        "Malar C, Mathu",
+        "Upadhyay, Aditya",
+        "Geeta, Aribam",
+        "Ravichandran, Vaishnavi",
+        "Bilodeau, Guillaume J",
+        "Corradi, Nicolas",
+        "Behera, Smrutisanjita",
+        "Tripathy, Sucheta"
+      ],
+      "short_names": [
+        "Mandal K",
+        "Malar C M",
+        "Upadhyay A",
+        "Geeta A",
+        "Ravichandran V",
+        "Bilodeau GJ",
+        "Corradi N",
+        "Behera S",
+        "Tripathy S"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-6263-6755",
+        "ORCID: 0000-0001-9829-5115",
+        "ORCID: 0000-0003-1766-229X",
+        "ORCID: 0000-0002-7932-7932",
+        "ORCID: 0000-0003-0611-8088"
+      ],
+      "affiliations": [
+        "Computational Genomics Laboratory, Department of Structural Biology and Bioinformatics, CSIR-Indian Institute of Chemical Biology, Kolkata, India.",
+        "Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, India.",
+        "Canadian Food Inspection Agency, Ottawa, ON, Canada.",
+        "Computational Genomics Laboratory, Department of Structural Biology and Bioinformatics, CSIR-Indian Institute of Chemical Biology, Kolkata, India.",
+        "Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, India.",
+        "Computational Genomics Laboratory, Department of Structural Biology and Bioinformatics, CSIR-Indian Institute of Chemical Biology, Kolkata, India.",
+        "Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, India.",
+        "Computational Genomics Laboratory, Department of Structural Biology and Bioinformatics, CSIR-Indian Institute of Chemical Biology, Kolkata, India.",
+        "Canadian Food Inspection Agency, Ottawa, ON, Canada.",
+        "Department of Biology, University of Ottawa, Ottawa, ON, Canada.",
+        "Computational Genomics Laboratory, Department of Structural Biology and Bioinformatics, CSIR-Indian Institute of Chemical Biology, Kolkata, India.",
+        "Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, India.",
+        "Computational Genomics Laboratory, Department of Structural Biology and Bioinformatics, CSIR-Indian Institute of Chemical Biology, Kolkata, India. tsucheta@gmail.com.",
+        "Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, India. tsucheta@gmail.com."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Mandal, Kajal",
+        "short_name": "Mandal K",
+        "identifiers": [
+          "0000-0002-6263-6755"
+        ],
+        "affiliations": [
+          "Computational Genomics Laboratory, Department of Structural Biology and Bioinformatics, CSIR-Indian Institute of Chemical Biology, Kolkata, India.",
+          "Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, India."
+        ]
+      },
+      {
+        "full_name": "Malar C, Mathu",
+        "short_name": "Malar C M",
+        "identifiers": [],
+        "affiliations": [
+          "Canadian Food Inspection Agency, Ottawa, ON, Canada."
+        ]
+      },
+      {
+        "full_name": "Upadhyay, Aditya",
+        "short_name": "Upadhyay A",
+        "identifiers": [
+          "0000-0001-9829-5115"
+        ],
+        "affiliations": [
+          "Computational Genomics Laboratory, Department of Structural Biology and Bioinformatics, CSIR-Indian Institute of Chemical Biology, Kolkata, India.",
+          "Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, India."
+        ]
+      },
+      {
+        "full_name": "Geeta, Aribam",
+        "short_name": "Geeta A",
+        "identifiers": [],
+        "affiliations": [
+          "Computational Genomics Laboratory, Department of Structural Biology and Bioinformatics, CSIR-Indian Institute of Chemical Biology, Kolkata, India.",
+          "Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, India."
+        ]
+      },
+      {
+        "full_name": "Ravichandran, Vaishnavi",
+        "short_name": "Ravichandran V",
+        "identifiers": [],
+        "affiliations": [
+          "Computational Genomics Laboratory, Department of Structural Biology and Bioinformatics, CSIR-Indian Institute of Chemical Biology, Kolkata, India."
+        ]
+      },
+      {
+        "full_name": "Bilodeau, Guillaume J",
+        "short_name": "Bilodeau GJ",
+        "identifiers": [
+          "0000-0003-1766-229X"
+        ],
+        "affiliations": [
+          "Canadian Food Inspection Agency, Ottawa, ON, Canada."
+        ]
+      },
+      {
+        "full_name": "Corradi, Nicolas",
+        "short_name": "Corradi N",
+        "identifiers": [
+          "0000-0002-7932-7932"
+        ],
+        "affiliations": [
+          "Department of Biology, University of Ottawa, Ottawa, ON, Canada."
+        ]
+      },
+      {
+        "full_name": "Behera, Smrutisanjita",
+        "short_name": "Behera S",
+        "identifiers": [],
+        "affiliations": [
+          "Computational Genomics Laboratory, Department of Structural Biology and Bioinformatics, CSIR-Indian Institute of Chemical Biology, Kolkata, India.",
+          "Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, India."
+        ]
+      },
+      {
+        "full_name": "Tripathy, Sucheta",
+        "short_name": "Tripathy S",
+        "identifiers": [
+          "0000-0003-0611-8088"
+        ],
+        "affiliations": [
+          "Computational Genomics Laboratory, Department of Structural Biology and Bioinformatics, CSIR-Indian Institute of Chemical Biology, Kolkata, India. tsucheta@gmail.com.",
+          "Academy of Scientific and Innovative Research (AcSIR), Ghaziabad, India. tsucheta@gmail.com."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Communications biology"
+    ],
+    "journal_abbrev": [
+      "Commun Biol"
+    ],
+    "pub_date": "2026 Aug 10",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/25 05:33",
+    "fetched_at": "2026-11-30 09:55:39"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43078967",
+      "33407087",
+      "41257569",
+      "29273625",
+      "34957106",
+      "35867573",
+      "41316293",
+      "42475469",
+      "42068378",
+      "35933090",
+      "41910071",
+      "34784945",
+      "29175436",
+      "33545030",
+      "38643244",
+      "42461771",
+      "40243368",
+      "40953615",
+      "35037783",
+      "36609218",
+      "30086749",
+      "29379149",
+      "40513402",
+      "37721643",
+      "41036778",
+      "39952485",
+      "11186332",
+      "22013895",
+      "35499317",
+      "35090532",
+      "39596366",
+      "40801187",
+      "28863138",
+      "39731323",
+      "37193952",
+      "29660196",
+      "26544849",
+      "34729306",
+      "30418618",
+      "36553584",
+      "29757144",
+      "38017297",
+      "29981443",
+      "32680543",
+      "38769659",
+      "33284803",
+      "39468060",
+      "42292961",
+      "37254161",
+      "33902447",
+      "38760676",
+      "40308064",
+      "37884483",
+      "41726976",
+      "33419466",
+      "29335803",
+      "42935326",
+      "41430607",
+      "30697540",
+      "40874617",
+      "23536880",
+      "34981210",
+      "38048222",
+      "36003143",
+      "29972771",
+      "42032266",
+      "37209997",
+      "40391535",
+      "30031214",
+      "36573619",
+      "32088895",
+      "39638559",
+      "26518482",
+      "34099014",
+      "41616010",
+      "40014012",
+      "32639553",
+      "41491994",
+      "42641604",
+      "33720746",
+      "29503869",
+      "42566522",
+      "29967174",
+      "40384625",
+      "32759226",
+      "42757441",
+      "42234141",
+      "42117222",
+      "26499245",
+      "27634932",
+      "37592325",
+      "34217222",
+      "28902867",
+      "30872258",
+      "36075900",
+      "42534908",
+      "33155082",
+      "34208836",
+      "35413815",
+      "32154879"
+    ],
+    "review": [
+      "43078967",
+      "34957106",
+      "41910071",
+      "40513402",
+      "11186332",
+      "22013895",
+      "29981443",
+      "40391535",
+      "30031214",
+      "42757441"
+    ],
+    "pmc": [
+      "13796847"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s42003-026-10760-5",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43078967/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "identity": {
+    "pmid": "43074991",
+    "doi": "10.3389/fbinf.2026.1986674",
+    "title": "WLoops: appropriate background model in scale-space representation of Hi-C maps improves detection of chromatin loops."
+  },
+  "content": {
+    "abstract": "Local enrichment methods to detect chromatin loops assign peaks in Hi-C maps as loops which are local maxima with respect to the neighboring regions and statistically higher than a local background model. Among the methods, a preferred approach called Mustache which relies on multi-scale theory has emerged that can detect chromatin loops at different scales. In this paper, we determine that the background model this widely used tool adopts to represent the Hi-C maps as not optimal. We show that by simply using the optimal background model (the Weibull distribution), we can improve substantially the detection of chromatin loops from Hi-C maps while keeping the general loop detection algorithm. Previously uncovered loops (in the order of thousands) can be detected with the new background model. These loops are supported by strong enrichment in Hi-C maps compared to local neighborhood. Biological confidence in these loops is observed because of overlap with binding of CTCF, and the Cohesin complex. Finally, we also find correspondence between these loops and interactions uncovered by other methods such as CHIA-PET and HiChIP. This study shows that while using favorable loop detection algorithm, adopting the wrong background model can disregard potential chromatin loops. The modified approach is made available as WLoops.",
+    "keywords": [
+      "CTCF",
+      "Hi-C",
+      "WLoops",
+      "Weibull",
+      "background",
+      "chromatin loops"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Soibam, Benjamin"
+      ],
+      "short_names": [
+        "Soibam B"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Computer Science and Engineering Technology, University of Houston-Downtown, Houston, TX, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Soibam, Benjamin",
+        "short_name": "Soibam B",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Computer Science and Engineering Technology, University of Houston-Downtown, Houston, TX, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Frontiers in bioinformatics"
+    ],
+    "journal_abbrev": [
+      "Front Bioinform"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/24 05:34",
+    "fetched_at": "2026-11-30 09:55:39"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43074991",
+      "32998764",
+      "38758956",
+      "32127418",
+      "35274099",
+      "38770419",
+      "26499245",
+      "36206320",
+      "32647330",
+      "40082674",
+      "31629084",
+      "35809047",
+      "29685368",
+      "31653198",
+      "40950200",
+      "38940142",
+      "31504161",
+      "30120652",
+      "42464115",
+      "37440599",
+      "36544209",
+      "31118054",
+      "38281134",
+      "34415538",
+      "41984826",
+      "36325618",
+      "35749574",
+      "39543681",
+      "37133976",
+      "39283453",
+      "33109075",
+      "40036585",
+      "40170155",
+      "42277293",
+      "29077530",
+      "42521690",
+      "27004515",
+      "40186170",
+      "35997565",
+      "42635245",
+      "42881378",
+      "33545029",
+      "38643244",
+      "32611439",
+      "38755928",
+      "36567710",
+      "30296942",
+      "41648601",
+      "40437445",
+      "31530818",
+      "35073966",
+      "42493643",
+      "35595799",
+      "33975635",
+      "42380620",
+      "37816141",
+      "33381154",
+      "35817982",
+      "31028255",
+      "36321557",
+      "29967174",
+      "42282526",
+      "42466302",
+      "34963105",
+      "37280210",
+      "33594051",
+      "33407087",
+      "28826674",
+      "39605346",
+      "39935886",
+      "31980751",
+      "41224530",
+      "37961446",
+      "26001583",
+      "37745336",
+      "31442560",
+      "29036650",
+      "32631111",
+      "39931328",
+      "30591009",
+      "33160308",
+      "28890333",
+      "32084131",
+      "33737718",
+      "32003791",
+      "36444296",
+      "41074186",
+      "34480151",
+      "32065581",
+      "36993250",
+      "37851522",
+      "41499218",
+      "31742318",
+      "31522987",
+      "29217591",
+      "35456389",
+      "42323656",
+      "38903112",
+      "27526722",
+      "36335136"
+    ],
+    "review": [
+      "43074991",
+      "31629084",
+      "29685368",
+      "29077530",
+      "36321557",
+      "32631111"
+    ],
+    "pmc": [
+      "13789966"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43074991/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.3389/fbinf.2026.1986674",
+        "provider": "Frontiers Media SA",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

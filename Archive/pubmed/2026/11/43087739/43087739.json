@@ -1,0 +1,231 @@
+{
+  "identity": {
+    "pmid": "43087739",
+    "doi": "10.3390/biomedicines14112483",
+    "title": "Systematic Regulatory and Phenotypic Annotation of Candidate Chronic Post-Surgical Pain GWAS Loci."
+  },
+  "content": {
+    "abstract": "Background: Chronic post-surgical pain (CPSP) is a debilitating condition with evidence of genetic susceptibility. Most trait-associated variants identified by genome-wide association studies (GWASs) lie in non-coding regions, making functional interpretation challenging. Methods: This study systematically evaluated loci reported across five CPSP GWASs using linkage disequilibrium (LD) resolution, ENCODE4 candidate cis-regulatory element (cCRE) annotation, LD-proxy regulatory overlap analysis, CTCF motif scanning, and gene-level phenotypic association analysis. Results: Of 50 candidate lead genome-wide suggestive variants with a p-value < 10(-6), four non-independent clusters were identified, yielding 45 independent loci for downstream analysis. Distal enhancer-like signatures were the most frequent nearest cCRE annotation, occurring at 29/45 loci (64.4%), but no cCRE class was significantly enriched relative to that at 500 random autosomal background positions. Lead SNPs directly overlapped a cCRE at 12/45 loci (26.7%); inclusion of high-LD proxies increased this to 19/45 loci (42.2%), identifying regulatory overlap at seven additional loci not captured by lead-SNP annotation alone. Fifteen loci had a CTCF-bound nearest cCRE, but only one contained a high-confidence canonical CTCF motif. Gene-level PheWAS classification yielded two Strong, 12 Moderate, four Indirect, and 27 None assignments; however, the Moderate-or-above rate was nearly identical to that of 500 random protein-coding genes (31.1% vs. 32.4%; Fisher's exact p = 1.00). Conclusions: These findings indicate that currently reported CPSP loci do not show large-effect enrichment for a specific regulatory-element class or for genes previously associated with other pain phenotypes. The resulting catalog supports prioritizing individual loci for replication and functional validation, a prerequisite for any future use in preoperative risk stratification.",
+    "keywords": [
+      "chronic post-surgical pain",
+      "cis-regulatory elements",
+      "pain genetics",
+      "phenotype association"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Peres, Alexander",
+        "Salmon-Divon, Mali"
+      ],
+      "short_names": [
+        "Peres A",
+        "Salmon-Divon M"
+      ],
+      "auids": [
+        "ORCID: 0009-0003-9308-1750",
+        "ORCID: 0000-0002-7272-0846"
+      ],
+      "affiliations": [
+        "Department of Anesthesiology, Columbia University Medical Center, New York, NY 10032, USA.",
+        "School of Biomedical Sciences, Faculty of Medicine, Ariel University, Ariel 40700, Israel."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Peres, Alexander",
+        "short_name": "Peres A",
+        "identifiers": [
+          "0009-0003-9308-1750"
+        ],
+        "affiliations": [
+          "Department of Anesthesiology, Columbia University Medical Center, New York, NY 10032, USA."
+        ]
+      },
+      {
+        "full_name": "Salmon-Divon, Mali",
+        "short_name": "Salmon-Divon M",
+        "identifiers": [
+          "0000-0002-7272-0846"
+        ],
+        "affiliations": [
+          "School of Biomedical Sciences, Faculty of Medicine, Ariel University, Ariel 40700, Israel."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Biomedicines"
+    ],
+    "journal_abbrev": [
+      "Biomedicines"
+    ],
+    "pub_date": "2026 Oct 29",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:38",
+    "fetched_at": "2026-11-30 09:55:39"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43087739",
+      "42794823",
+      "40421528",
+      "35472084",
+      "42553536",
+      "29378629",
+      "42938289",
+      "42353127",
+      "24564736",
+      "41445618",
+      "36321557",
+      "29883757",
+      "42897663",
+      "42741480",
+      "37339141",
+      "42496099",
+      "40305433",
+      "42475469",
+      "38369936",
+      "39341862",
+      "41250111",
+      "37965371",
+      "42638083",
+      "42451056",
+      "40205616",
+      "24886216",
+      "39986329",
+      "42481940",
+      "34529725",
+      "28567521",
+      "31986256",
+      "27005890",
+      "30690781",
+      "41256372",
+      "24676469",
+      "29486777",
+      "42635531",
+      "40375105",
+      "28475862",
+      "28957321",
+      "42796832",
+      "42415294",
+      "42642720",
+      "24920305",
+      "26209787",
+      "26719772",
+      "30935378",
+      "19161620",
+      "33626337",
+      "32058259",
+      "16978413",
+      "39107801",
+      "43089367",
+      "31077144",
+      "40653482",
+      "38755558",
+      "29313708",
+      "33868360",
+      "42381324",
+      "32902410",
+      "28166722",
+      "38052102",
+      "35274129",
+      "42298576",
+      "40038788",
+      "24903263",
+      "30529582",
+      "38417377",
+      "34353775",
+      "42207309",
+      "25752597",
+      "41866418",
+      "34122511",
+      "38815977",
+      "42231240",
+      "43091885",
+      "42619906",
+      "42958578",
+      "34293285",
+      "42589667",
+      "41122295",
+      "32363570",
+      "34865855",
+      "25786114",
+      "38585875",
+      "40971882",
+      "31500627",
+      "42961611",
+      "38575936",
+      "41091826",
+      "42650071",
+      "35590387",
+      "30541564",
+      "37735349",
+      "30275893",
+      "33549134",
+      "37851522",
+      "25456346",
+      "35168626",
+      "43010121"
+    ],
+    "review": [
+      "43087739",
+      "35472084",
+      "36321557",
+      "37339141",
+      "42451056",
+      "39986329",
+      "31986256",
+      "24676469",
+      "26719772",
+      "38052102",
+      "35274129",
+      "30529582",
+      "34353775",
+      "42231240",
+      "34865855",
+      "40971882"
+    ],
+    "pmc": [
+      "13799351"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=biomedicines14112483",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43087739/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://antibodies.cancer.gov/detail/CPTC-FOXC2-1",
+        "provider": "NCI CPTC Antibody Characterization Program",
+        "category": "Research Materials",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

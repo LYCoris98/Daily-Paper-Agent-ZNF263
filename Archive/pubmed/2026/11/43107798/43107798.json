@@ -1,0 +1,198 @@
+{
+  "identity": {
+    "pmid": "43107798",
+    "doi": "10.1093/nar/gkag1286",
+    "title": "Viral hijacking of the host 3D genome establishes a pro-tumorigenic program."
+  },
+  "content": {
+    "abstract": "EBNA2 is an Epstein-Barr virus (EBV)-encoded oncoprotein essential for B-cell transformation and viral oncogenesis. As a master transcription factor, EBNA2 hijacks host machinery to regulate both viral and cellular gene expression; however, the underlying mechanisms remain incompletely understood. Using spatial multi-omics in an EBNA2-inducible system, we demonstrate that EBNA2 orchestrates multi-scale host chromatin organization to drive transcriptional reprogramming. In EBV-transformed lymphoblastoid cell lines (LCLs), EBNA2 maintains a global state of active host chromatin; its depletion triggers widespread A-to-B compartment transitions and disrupts topologically associating domains (TADs) and intra-TAD regulatory loops. Specifically, EBNA2 dynamically bridges distal enhancers to target promoters to regulate genes critical for oncogenesis-such as MYC-and genes involved in immune response. Mechanistically, we show that EBNA2 modulates the binding of the chromatin looping factor CTCF across the host genome. Rather than binding CTCF directly, EBNA2 remodels the local epigenome to stabilize a higher-order RBPJ-p300-CTCF complex, thereby driving targeted CTCF recruitment. Collectively, our findings elucidate the role of EBNA2 in reshaping host and viral 3D genomes to enforce a pro-tumorigenic program, providing a new paradigm for viral oncogenesis.",
+    "keywords": [],
+    "mesh_terms": [
+      "Humans",
+      "*Epstein-Barr Virus Nuclear Antigens/metabolism/genetics",
+      "*Herpesvirus 4, Human/genetics/pathogenicity",
+      "CCCTC-Binding Factor/metabolism/genetics",
+      "Chromatin/metabolism/genetics",
+      "*Viral Proteins/metabolism/genetics",
+      "Promoter Regions, Genetic",
+      "Cell Line",
+      "*Host-Pathogen Interactions/genetics",
+      "Genome, Human",
+      "B-Lymphocytes/virology/metabolism",
+      "*Cell Transformation, Viral/genetics",
+      "Chromatin Assembly and Disassembly",
+      "*Carcinogenesis/genetics",
+      "Enhancer Elements, Genetic"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Lyu, Likang",
+        "Ding, Weiyue",
+        "Li, Qian",
+        "Wang, Qingzhong",
+        "Liu, Xiang",
+        "Luo, Michael",
+        "Li, Xia",
+        "Teng, Mingxiang",
+        "Wang, Chong"
+      ],
+      "short_names": [
+        "Lyu L",
+        "Ding W",
+        "Li Q",
+        "Wang Q",
+        "Liu X",
+        "Luo M",
+        "Li X",
+        "Teng M",
+        "Wang C"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-0146-4870",
+        "ORCID: 0000-0001-7472-996X",
+        "ORCID: 0000-0002-7081-3694",
+        "ORCID: 0000-0002-8536-8941",
+        "ORCID: 0000-0002-5460-1958"
+      ],
+      "affiliations": [
+        "Department of Diagnostic and Biological Sciences, School of Dentistry, University of Minnesota, Minneapolis, MN 55455, United States.",
+        "Institute for Molecular Virology, University of Minnesota, Minneapolis, MN 55455, United States.",
+        "Division of Infectious Diseases, Brigham and Women's Hospital, Boston, MA 02115, United States.",
+        "Department of Diagnostic and Biological Sciences, School of Dentistry, University of Minnesota, Minneapolis, MN 55455, United States.",
+        "Institute for Molecular Virology, University of Minnesota, Minneapolis, MN 55455, United States.",
+        "Department of Psychiatry and Behavioral Neurobiology, Heersink School of Medicine, University of Alabama at Birmingham, Birmingham, AL 35233, United States.",
+        "Department of Biostatistics and Bioinformatics, H. Lee Moffitt Cancer Center and Research Institute, Tampa, FL 33612, United States.",
+        "Department of Diagnostic and Biological Sciences, School of Dentistry, University of Minnesota, Minneapolis, MN 55455, United States.",
+        "Department of Diagnostic and Biological Sciences, School of Dentistry, University of Minnesota, Minneapolis, MN 55455, United States.",
+        "Institute for Molecular Virology, University of Minnesota, Minneapolis, MN 55455, United States.",
+        "Department of Biostatistics and Bioinformatics, H. Lee Moffitt Cancer Center and Research Institute, Tampa, FL 33612, United States.",
+        "Department of Diagnostic and Biological Sciences, School of Dentistry, University of Minnesota, Minneapolis, MN 55455, United States.",
+        "Institute for Molecular Virology, University of Minnesota, Minneapolis, MN 55455, United States."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Lyu, Likang",
+        "short_name": "Lyu L",
+        "identifiers": [
+          "0000-0003-0146-4870"
+        ],
+        "affiliations": [
+          "Department of Diagnostic and Biological Sciences, School of Dentistry, University of Minnesota, Minneapolis, MN 55455, United States.",
+          "Institute for Molecular Virology, University of Minnesota, Minneapolis, MN 55455, United States."
+        ]
+      },
+      {
+        "full_name": "Ding, Weiyue",
+        "short_name": "Ding W",
+        "identifiers": [],
+        "affiliations": [
+          "Division of Infectious Diseases, Brigham and Women's Hospital, Boston, MA 02115, United States."
+        ]
+      },
+      {
+        "full_name": "Li, Qian",
+        "short_name": "Li Q",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Diagnostic and Biological Sciences, School of Dentistry, University of Minnesota, Minneapolis, MN 55455, United States.",
+          "Institute for Molecular Virology, University of Minnesota, Minneapolis, MN 55455, United States."
+        ]
+      },
+      {
+        "full_name": "Wang, Qingzhong",
+        "short_name": "Wang Q",
+        "identifiers": [
+          "0000-0001-7472-996X"
+        ],
+        "affiliations": [
+          "Department of Psychiatry and Behavioral Neurobiology, Heersink School of Medicine, University of Alabama at Birmingham, Birmingham, AL 35233, United States."
+        ]
+      },
+      {
+        "full_name": "Liu, Xiang",
+        "short_name": "Liu X",
+        "identifiers": [
+          "0000-0002-7081-3694"
+        ],
+        "affiliations": [
+          "Department of Biostatistics and Bioinformatics, H. Lee Moffitt Cancer Center and Research Institute, Tampa, FL 33612, United States."
+        ]
+      },
+      {
+        "full_name": "Luo, Michael",
+        "short_name": "Luo M",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Diagnostic and Biological Sciences, School of Dentistry, University of Minnesota, Minneapolis, MN 55455, United States."
+        ]
+      },
+      {
+        "full_name": "Li, Xia",
+        "short_name": "Li X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Diagnostic and Biological Sciences, School of Dentistry, University of Minnesota, Minneapolis, MN 55455, United States.",
+          "Institute for Molecular Virology, University of Minnesota, Minneapolis, MN 55455, United States."
+        ]
+      },
+      {
+        "full_name": "Teng, Mingxiang",
+        "short_name": "Teng M",
+        "identifiers": [
+          "0000-0002-8536-8941"
+        ],
+        "affiliations": [
+          "Department of Biostatistics and Bioinformatics, H. Lee Moffitt Cancer Center and Research Institute, Tampa, FL 33612, United States."
+        ]
+      },
+      {
+        "full_name": "Wang, Chong",
+        "short_name": "Wang C",
+        "identifiers": [
+          "0000-0002-5460-1958"
+        ],
+        "affiliations": [
+          "Department of Diagnostic and Biological Sciences, School of Dentistry, University of Minnesota, Minneapolis, MN 55455, United States.",
+          "Institute for Molecular Virology, University of Minnesota, Minneapolis, MN 55455, United States."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Nucleic acids research"
+    ],
+    "journal_abbrev": [
+      "Nucleic Acids Res"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/29 23:31",
+    "fetched_at": "2026-11-30 09:55:39"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43107798"
+    ],
+    "review": [
+      "43107798"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

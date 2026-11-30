@@ -1,0 +1,248 @@
+{
+  "identity": {
+    "pmid": "43089323",
+    "doi": "10.3390/genes17111327",
+    "title": "miR-221 Overexpression Alters Cell-Cycle Distribution and Reduces Myogenic Gene Expression in C2C12 Myoblasts."
+  },
+  "content": {
+    "abstract": "Background: Exercise improves skeletal muscle function in diabetic patients, although the underlying molecular mechanisms remain incompletely understood. Methods: Bioinformatic and molecular experiments were performed. Results: Published dataset analyses reported that miR-221 was upregulated in the skeletal muscle of diabetic patients after exercise and downregulated in an aged mouse skeletal muscle model. Target gene prediction and enrichment analysis suggested a potential association between miR-221 and myoblast proliferation. Overexpression of miR-221 in C2C12 myoblasts altered cell-cycle distribution, characterized by an increased G1 fraction and a decreased G2/M fraction, and reduced differentiation-associated gene expression. Through intersection analysis of predicted target genes with differentially expressed genes from a reported miR-221-overexpressing mouse model, Ctcf, a gene previously reported to be associated with myoblast proliferation and differentiation, was nominated as a candidate downstream target. However, Ctcf was not measured in this study; whether it is directly regulated by miR-221 and whether it mediates the observed effects remain to be experimentally validated, and a Ctcf rescue experiment would be required to establish functional mediation. Conclusions: this study suggests that miR-221 overexpression alters cell-cycle distribution and reduces differentiation-associated gene expression in C2C12 myoblasts. These findings may provide insights into the role of exercise-responsive skeletal muscle miRNAs in metabolic diseases.",
+    "keywords": [
+      "C2C12",
+      "Cell cycle",
+      "Ctcf",
+      "miR-221"
+    ],
+    "mesh_terms": [
+      "*MicroRNAs/genetics/metabolism",
+      "Animals",
+      "Mice",
+      "*Myoblasts/metabolism/cytology",
+      "*Cell Cycle/genetics",
+      "Cell Differentiation/genetics",
+      "Cell Proliferation/genetics",
+      "Cell Line",
+      "*Muscle Development/genetics",
+      "CCCTC-Binding Factor/genetics/metabolism",
+      "Gene Expression Regulation",
+      "Muscle, Skeletal/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Jing, Jing",
+        "Lu, Xian",
+        "Wang, Yunxiao",
+        "Wang, Siyan",
+        "Liu, Chuncheng"
+      ],
+      "short_names": [
+        "Jing J",
+        "Lu X",
+        "Wang Y",
+        "Wang S",
+        "Liu C"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Inner Mongolia Key Laboratory of Life Health and Bioinformatics, School of Life Science and Technology, Inner Mongolia University of Science & Technology, Baotou 014010, China.",
+        "Inner Mongolia Key Laboratory of Life Health and Bioinformatics, School of Life Science and Technology, Inner Mongolia University of Science & Technology, Baotou 014010, China.",
+        "Inner Mongolia Key Laboratory of Life Health and Bioinformatics, School of Life Science and Technology, Inner Mongolia University of Science & Technology, Baotou 014010, China.",
+        "Inner Mongolia Key Laboratory of Life Health and Bioinformatics, School of Life Science and Technology, Inner Mongolia University of Science & Technology, Baotou 014010, China.",
+        "Inner Mongolia Key Laboratory of Life Health and Bioinformatics, School of Life Science and Technology, Inner Mongolia University of Science & Technology, Baotou 014010, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Jing, Jing",
+        "short_name": "Jing J",
+        "identifiers": [],
+        "affiliations": [
+          "Inner Mongolia Key Laboratory of Life Health and Bioinformatics, School of Life Science and Technology, Inner Mongolia University of Science & Technology, Baotou 014010, China."
+        ]
+      },
+      {
+        "full_name": "Lu, Xian",
+        "short_name": "Lu X",
+        "identifiers": [],
+        "affiliations": [
+          "Inner Mongolia Key Laboratory of Life Health and Bioinformatics, School of Life Science and Technology, Inner Mongolia University of Science & Technology, Baotou 014010, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Yunxiao",
+        "short_name": "Wang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Inner Mongolia Key Laboratory of Life Health and Bioinformatics, School of Life Science and Technology, Inner Mongolia University of Science & Technology, Baotou 014010, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Siyan",
+        "short_name": "Wang S",
+        "identifiers": [],
+        "affiliations": [
+          "Inner Mongolia Key Laboratory of Life Health and Bioinformatics, School of Life Science and Technology, Inner Mongolia University of Science & Technology, Baotou 014010, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Chuncheng",
+        "short_name": "Liu C",
+        "identifiers": [],
+        "affiliations": [
+          "Inner Mongolia Key Laboratory of Life Health and Bioinformatics, School of Life Science and Technology, Inner Mongolia University of Science & Technology, Baotou 014010, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Genes"
+    ],
+    "journal_abbrev": [
+      "Genes (Basel)"
+    ],
+    "pub_date": "2026 Oct 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:38",
+    "fetched_at": "2026-11-30 09:55:39"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43089323",
+      "42316346",
+      "28255268",
+      "34685705",
+      "30323063",
+      "30763672",
+      "37194590",
+      "28529450",
+      "42360291",
+      "29161332",
+      "35951546",
+      "29588073",
+      "33148375",
+      "30230540",
+      "21520152",
+      "35875894",
+      "36902425",
+      "42638057",
+      "31985035",
+      "36988349",
+      "42509805",
+      "22595520",
+      "35054986",
+      "31212688",
+      "30336746",
+      "37240251",
+      "35000671",
+      "27661135",
+      "36835542",
+      "40072107",
+      "37218742",
+      "30895952",
+      "19859555",
+      "40819620",
+      "34573307",
+      "28904016",
+      "29910686",
+      "36233353",
+      "37894995",
+      "28125315",
+      "25032870",
+      "39773020",
+      "22195016",
+      "26215566",
+      "23764849",
+      "33043788",
+      "41254818",
+      "31661144",
+      "38561670",
+      "33548229",
+      "36362267",
+      "30999686",
+      "30216112",
+      "22129894",
+      "30080426",
+      "29508126",
+      "40745266",
+      "28422320",
+      "25869071",
+      "28775321",
+      "35960196",
+      "37488537",
+      "31214725",
+      "36555418",
+      "25958325",
+      "27461948",
+      "34944037",
+      "37565526",
+      "28637658",
+      "23597168",
+      "33322515",
+      "30796205",
+      "33826407",
+      "26521942",
+      "26498529",
+      "31791406",
+      "31792344",
+      "39117956",
+      "35092190",
+      "34681631",
+      "29044517",
+      "28981085",
+      "27315298",
+      "41121382",
+      "30235878",
+      "31218742",
+      "39289290",
+      "37980764",
+      "33282943",
+      "30422322",
+      "30317561",
+      "21827279",
+      "32438970",
+      "22771720",
+      "23606743",
+      "33187645",
+      "26567220",
+      "33441918",
+      "25547110",
+      "28148961"
+    ],
+    "review": [
+      "43089323"
+    ],
+    "pmc": [
+      "13803553"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=genes17111327",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43089323/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

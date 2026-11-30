@@ -1,0 +1,255 @@
+{
+  "identity": {
+    "pmid": "43086507",
+    "doi": "10.1007/s00109-026-02739-w",
+    "title": "Correction to: CTCF-FXN regulatory axis plays critical roles in clinical assessments and disease progression of primary open-angle glaucoma."
+  },
+  "content": {
+    "abstract": "",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Published Erratum"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Cai, Danrui",
+        "Yu, Yao",
+        "Ma, Junze",
+        "Li, Ting",
+        "Liu, Ziyao"
+      ],
+      "short_names": [
+        "Cai D",
+        "Yu Y",
+        "Ma J",
+        "Li T",
+        "Liu Z"
+      ],
+      "auids": [
+        "ORCID: 0009-0005-8719-6062"
+      ],
+      "affiliations": [
+        "Department of Ophthalmology, The Second Affiliated Hospital of Xi'an Jiaotong University, Xi'an, China.",
+        "Department of Ophthalmology, The affiliated Hospital of Southwest Medical University, Luzhou, China.",
+        "Department of Ophthalmology, The Second Affiliated Hospital of Xi'an Jiaotong University, Xi'an, China.",
+        "Department of Ophthalmology, The Second Affiliated Hospital of Xi'an Jiaotong University, Xi'an, China.",
+        "Department of Ophthalmology, The Second Affiliated Hospital of Xi'an Jiaotong University, Xi'an, China. ziyaoliu0121@sina.com.",
+        "Department of Ophthalmology, The Second Affiliated Hospital of Xi'an Jiaotong University, No. 157, West Five Road, Xi'an, 710004, Shaanxi, China. ziyaoliu0121@sina.com."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Cai, Danrui",
+        "short_name": "Cai D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Ophthalmology, The Second Affiliated Hospital of Xi'an Jiaotong University, Xi'an, China."
+        ]
+      },
+      {
+        "full_name": "Yu, Yao",
+        "short_name": "Yu Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Ophthalmology, The affiliated Hospital of Southwest Medical University, Luzhou, China."
+        ]
+      },
+      {
+        "full_name": "Ma, Junze",
+        "short_name": "Ma J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Ophthalmology, The Second Affiliated Hospital of Xi'an Jiaotong University, Xi'an, China."
+        ]
+      },
+      {
+        "full_name": "Li, Ting",
+        "short_name": "Li T",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Ophthalmology, The Second Affiliated Hospital of Xi'an Jiaotong University, Xi'an, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Ziyao",
+        "short_name": "Liu Z",
+        "identifiers": [
+          "0009-0005-8719-6062"
+        ],
+        "affiliations": [
+          "Department of Ophthalmology, The Second Affiliated Hospital of Xi'an Jiaotong University, Xi'an, China. ziyaoliu0121@sina.com.",
+          "Department of Ophthalmology, The Second Affiliated Hospital of Xi'an Jiaotong University, No. 157, West Five Road, Xi'an, 710004, Shaanxi, China. ziyaoliu0121@sina.com."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Journal of molecular medicine (Berlin, Germany)"
+    ],
+    "journal_abbrev": [
+      "J Mol Med (Berl)"
+    ],
+    "pub_date": "2026 Nov 26",
+    "pub_year": "2026",
+    "pub_types": [
+      "Published Erratum"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:38",
+    "fetched_at": "2026-11-30 09:55:39"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43086507",
+      "42803824",
+      "18301282",
+      "32758192",
+      "29508190",
+      "29482497",
+      "33867504",
+      "42575407",
+      "15953429",
+      "30242360",
+      "32366072",
+      "42761702",
+      "27125077",
+      "40411683",
+      "10875085",
+      "17479825",
+      "11020404",
+      "18850556",
+      "30594326",
+      "30808180",
+      "29953080",
+      "18640468",
+      "12912697",
+      "41353667",
+      "40015673",
+      "30175615",
+      "19038621",
+      "40866114",
+      "14520149",
+      "36529572",
+      "26095771",
+      "31930122",
+      "15370540",
+      "9098815",
+      "12466164",
+      "15635823",
+      "11004290",
+      "36004598",
+      "34536459",
+      "32808337",
+      "34575606",
+      "40458333",
+      "31688885",
+      "42769470",
+      "34410056",
+      "21476309",
+      "9683145",
+      "21875431",
+      "11802456",
+      "39337937",
+      "30643967",
+      "31786943",
+      "41006050",
+      "20549042",
+      "41370133",
+      "29044061",
+      "40753557",
+      "36715786",
+      "15522381",
+      "23218598",
+      "28030545",
+      "35416905",
+      "21275602",
+      "33725475",
+      "39419966",
+      "35035215",
+      "27348239",
+      "34854808",
+      "10766132",
+      "41370651",
+      "40186156",
+      "37278425",
+      "41626848",
+      "38129949",
+      "39506204",
+      "29450344",
+      "34669680",
+      "42464205",
+      "32071036",
+      "31496271",
+      "34431894",
+      "23566105",
+      "28621876",
+      "8684791",
+      "10720914",
+      "40978491",
+      "11438055",
+      "32015307",
+      "35340339",
+      "35686679",
+      "8155036",
+      "25709768",
+      "19668957",
+      "29911429",
+      "25232845",
+      "2056646",
+      "33710065",
+      "35450857",
+      "21896847",
+      "21779661"
+    ],
+    "review": [
+      "43086507",
+      "18301282",
+      "42761702",
+      "17479825",
+      "18850556",
+      "30594326",
+      "19038621",
+      "36529572",
+      "36004598",
+      "34536459",
+      "32808337",
+      "21476309",
+      "11802456",
+      "39337937",
+      "30643967",
+      "31786943",
+      "41370133",
+      "41626848",
+      "32071036",
+      "40978491"
+    ],
+    "pmc": [
+      "13809255"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43086507/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.1007/s00109-026-02739-w",
+        "provider": "Springer",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

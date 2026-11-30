@@ -1,0 +1,210 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.23.768571",
+  "title": "A naïve genome reveals the evolutionary dependence of CTCF functions",
+  "doi": "10.64898/2026.11.23.768571",
+  "abstract": "The functions of genome regulatory proteins often emerge through long-term coevolution with their genomic and nuclear environments, complicating the distinction between intrinsic protein properties and context-dependent activities. The DNA-binding protein CTCF is a multifunctional regulator that plays central roles in genome organization and gene regulation across animals. Here, we investigated the behaviour of human CTCF in a deeply heterologous system by expressing it in the budding yeast Saccharomyces cerevisiae , a lineage that diverged before the evolution of CTCF itself. Human CTCF was efficiently expressed, localized to the nucleus and associated with yeast chromatin, yet failed to establish robust sequence-specific binding or substantial transcriptional responses. Genome-wide analyses revealed no significant changes in chromatin accessibility, although modest footprinting and nucleosome-positioning effects were detected around predicted CTCF motifs. Together, our results suggest that chromatin association can occur independently of prior evolutionary history, whereas key aspects of CTCF target recognition and regulatory activity depend on long-term genome-protein coevolution.",
+  "authors": [
+    "Portela M",
+    "Pineda-Santaella A",
+    "Camacho-Cabañas S",
+    "Vázquez-Gutiérrez I",
+    "López-Fernández MJ",
+    "Jiménez-Martín A",
+    "Santos-Pereira JM",
+    "Fernández-Álvarez A",
+    "Maeso I"
+  ],
+  "published_date": "2026-11-24",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768571",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768571.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"CTCF\")",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1376802",
+    "raw_record": {
+      "id": "PPR1376802",
+      "source": "PPR",
+      "doi": "10.64898/2026.11.23.768571",
+      "title": "A naïve genome reveals the evolutionary dependence of CTCF functions",
+      "authorString": "Portela M, Pineda-Santaella A, Camacho-Cabañas S, Vázquez-Gutiérrez I, López-Fernández MJ, Jiménez-Martín A, Santos-Pereira JM, Fernández-Álvarez A, Maeso I.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Portela M",
+            "lastName": "Portela",
+            "firstName": "Marta",
+            "initials": "M"
+          },
+          {
+            "fullName": "Pineda-Santaella A",
+            "lastName": "Pineda-Santaella",
+            "firstName": "Alberto",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1156-8104"
+            }
+          },
+          {
+            "fullName": "Camacho-Cabañas S",
+            "lastName": "Camacho-Cabañas",
+            "firstName": "Sergio",
+            "initials": "S"
+          },
+          {
+            "fullName": "Vázquez-Gutiérrez I",
+            "lastName": "Vázquez-Gutiérrez",
+            "firstName": "Inmaculada",
+            "initials": "I"
+          },
+          {
+            "fullName": "López-Fernández MJ",
+            "lastName": "López-Fernández",
+            "firstName": "María José",
+            "initials": "MJ"
+          },
+          {
+            "fullName": "Jiménez-Martín A",
+            "lastName": "Jiménez-Martín",
+            "firstName": "Alberto",
+            "initials": "A"
+          },
+          {
+            "fullName": "Santos-Pereira JM",
+            "lastName": "Santos-Pereira",
+            "firstName": "José",
+            "initials": "JM",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3949-0644"
+            }
+          },
+          {
+            "fullName": "Fernández-Álvarez A",
+            "lastName": "Fernández-Álvarez",
+            "firstName": "Alfonso",
+            "initials": "A"
+          },
+          {
+            "fullName": "Maeso I",
+            "lastName": "Maeso",
+            "firstName": "Ignacio",
+            "initials": "I"
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1156-8104"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3949-0644"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "The functions of genome regulatory proteins often emerge through long-term coevolution with their genomic and nuclear environments, complicating the distinction between intrinsic protein properties and context-dependent activities. The DNA-binding protein CTCF is a multifunctional regulator that plays central roles in genome organization and gene regulation across animals. Here, we investigated the behaviour of human CTCF in a deeply heterologous system by expressing it in the budding yeast  Saccharomyces cerevisiae , a lineage that diverged before the evolution of CTCF itself. Human CTCF was efficiently expressed, localized to the nucleus and associated with yeast chromatin, yet failed to establish robust sequence-specific binding or substantial transcriptional responses. Genome-wide analyses revealed no significant changes in chromatin accessibility, although modest footprinting and nucleosome-positioning effects were detected around predicted CTCF motifs. Together, our results suggest that chromatin association can occur independently of prior evolutionary history, whereas key aspects of CTCF target recognition and regulatory activity depend on long-term genome-protein coevolution.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Consejo Superior de Investigaciones Científicas",
+            "grantId": "LifeHUB3_01, PIE 202120E047-Conexiones-Life",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovación y Universidades",
+            "grantId": "PID2023-147172NA-I00",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovación y Universidades",
+            "grantId": "PID2024-162761NB-I00",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovación y Universidades",
+            "grantId": "PID2021-128728NB-I00",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovación y Universidades",
+            "grantId": "CNS2023-143945",
+            "orderIn": 0
+          },
+          {
+            "agency": "Consejo Superior de Investigaciones Científicas",
+            "grantId": "JAEINT_19_02145",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovación y Universidades",
+            "grantId": "PID2025-174555NB-I00",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovación y Universidades",
+            "grantId": "PID2021-127232NB-I00",
+            "orderIn": 0
+          },
+          {
+            "agency": "Junta de Andalucía",
+            "grantId": "EMC21_00188",
+            "orderIn": 0
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.11.23.768571"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-11-25",
+      "firstPublicationDate": "2026-11-24",
+      "firstIndexDate": "2026-11-25",
+      "hasEvaluations": "N"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43107798",
+  "title": "Viral hijacking of the host 3D genome establishes a pro-tumorigenic program.",
+  "authors": "Lyu, Likang; Ding, Weiyue; Li, Qian; Wang, Qingzhong; Liu, Xiang; Luo, Michael; Li, Xia; Teng, Mingxiang; Wang, Chong",
+  "journal": "Nucleic acids research",
+  "published_date": "2026-11-29",
+  "window": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "score": 0,
+  "one_liner_zh": "该文研究EB病毒蛋白EBNA2重塑宿主3D基因组促进肿瘤发生，与cpcdh基因家族无直接关联。",
+  "abstract": "EBNA2 is an Epstein-Barr virus (EBV)-encoded oncoprotein essential for B-cell transformation and viral oncogenesis. As a master transcription factor, EBNA2 hijacks host machinery to regulate both viral and cellular gene expression; however, the underlying mechanisms remain incompletely understood. Using spatial multi-omics in an EBNA2-inducible system, we demonstrate that EBNA2 orchestrates multi-scale host chromatin organization to drive transcriptional reprogramming. In EBV-transformed lymphoblastoid cell lines (LCLs), EBNA2 maintains a global state of active host chromatin; its depletion triggers widespread A-to-B compartment transitions and disrupts topologically associating domains (TADs) and intra-TAD regulatory loops. Specifically, EBNA2 dynamically bridges distal enhancers to target promoters to regulate genes critical for oncogenesis-such as MYC-and genes involved in immune response. Mechanistically, we show that EBNA2 modulates the binding of the chromatin looping factor CTCF across the host genome. Rather than binding CTCF directly, EBNA2 remodels the local epigenome to stabilize a higher-order RBPJ-p300-CTCF complex, thereby driving targeted CTCF recruitment. Collectively, our findings elucidate the role of EBNA2 in reshaping host and viral 3D genomes to enforce a pro-tumorigenic program, providing a new paradigm for viral oncogenesis.",
+  "abstract_zh": "EBNA2是爱泼斯坦-巴尔病毒（Epstein-Barr virus, EBV）编码的癌蛋白，对B细胞转化和病毒致癌至关重要。作为一种主转录因子，EBNA2劫持宿主机制以调控病毒和细胞基因表达；然而，其潜在机制尚未完全阐明。利用EBNA2诱导系统中的空间多组学分析，我们证明EBNA2协调宿主染色质的多尺度组织结构以驱动转录重编程。在EBV转化的淋巴母细胞系（lymphoblastoid cell lines, LCLs）中，EBNA2维持宿主染色质的全局活性状态；其耗竭触发广泛的A-to-B区室转换，并破坏拓扑关联结构域（topologically associating domains, TADs）及TAD内调控环。具体而言，EBNA2动态桥接远端增强子与靶标启动子，以调控对致癌至关重要的基因（如MYC）及参与免疫应答的基因。机制上，我们显示EBNA2调节染色质环化因子CTCF在宿主基因组上的结合。EBNA2并非直接结合CTCF，而是重塑局部表观基因组以稳定高阶RBPJ-p300-CTCF复合物，从而驱动靶向CTCF招募。总体而言，我们的发现阐明了EBNA2在重塑宿主和病毒三维基因组以执行促肿瘤程序中的作用，为病毒致癌提供了新范式。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43107798/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43107798/",
+  "paper_page_path": "papers/pubmed/43107798/index.html"
+}

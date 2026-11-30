@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.11.23.768571",
+  "title": "A naïve genome reveals the evolutionary dependence of CTCF functions",
+  "authors": "Portela M; Pineda-Santaella A; Camacho-Cabañas S; Vázquez-Gutiérrez I; López-Fernández MJ; Jiménez-Martín A; Santos-Pereira JM; Fernández-Álvarez A; Maeso I",
+  "journal": "bioRxiv",
+  "published_date": "2026-11-24",
+  "window": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "score": 6,
+  "one_liner_zh": "该文通过异源表达人类CTCF于酵母，探究其功能进化依赖性，虽非直接研究cpcdh基因家族，但为基因家族功能与进化关系提供借鉴。",
+  "abstract": "The functions of genome regulatory proteins often emerge through long-term coevolution with their genomic and nuclear environments, complicating the distinction between intrinsic protein properties and context-dependent activities. The DNA-binding protein CTCF is a multifunctional regulator that plays central roles in genome organization and gene regulation across animals. Here, we investigated the behaviour of human CTCF in a deeply heterologous system by expressing it in the budding yeast Saccharomyces cerevisiae , a lineage that diverged before the evolution of CTCF itself. Human CTCF was efficiently expressed, localized to the nucleus and associated with yeast chromatin, yet failed to establish robust sequence-specific binding or substantial transcriptional responses. Genome-wide analyses revealed no significant changes in chromatin accessibility, although modest footprinting and nucleosome-positioning effects were detected around predicted CTCF motifs. Together, our results suggest that chromatin association can occur independently of prior evolutionary history, whereas key aspects of CTCF target recognition and regulatory activity depend on long-term genome-protein coevolution.",
+  "abstract_zh": "基因组调控蛋白的功能往往源于与其基因组和核环境的长期共进化，这使得区分蛋白质的内在特性与背景依赖性活动变得复杂。DNA结合蛋白CTCF是一种多功能调控因子，在动物基因组组织和基因调控中发挥核心作用。在此，我们通过将人类CTCF在芽殖酵母 *Saccharomyces cerevisiae* 中表达，研究其在深度异源系统中的行为，该谱系在CTCF自身进化之前就已分化。人类CTCF高效表达、定位于细胞核并与酵母染色质结合，但未能建立稳健的序列特异性结合或显著的转录响应。全基因组分析显示染色质可及性无显著变化，尽管在预测的CTCF基序周围检测到适度的足迹效应和核小体定位效应。综合来看，我们的结果表明染色质结合可独立于先前进化历史发生，而CTCF靶标识别和调控活性的关键方面则依赖于长期的基因组-蛋白质共进化。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768571",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768571",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.11.23.768571/index.html"
+}

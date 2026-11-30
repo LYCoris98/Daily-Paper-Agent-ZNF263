@@ -1,0 +1,401 @@
+{
+  "identity": {
+    "pmid": "43099742",
+    "doi": "10.1186/s13578-026-01639-3",
+    "title": "A CCCTC-binding factor (CTCF)-fatty acid desaturase 1 (FADS1) axis regulates oncogenic energy metabolism in hepatocellular carcinoma."
+  },
+  "content": {
+    "abstract": "CCCTC-binding factor (CTCF) is a highly conserved DNA-binding protein crucial for 3D genome organization and gene regulation. Previous studies have shown that CTCF overexpression in hepatocellular carcinoma (HCC) is associated with poor prognosis. This study aimed to elucidate the molecular mechanisms underlying CTCF's role in HCC pathogenesis and identify the downstream effectors that mediate its oncogenic functions. We generated CTCF knockout HCC cell lines (Huh7 and PLC5) using the CRISPR-Cas9 technology. CTCF knockout significantly reduced HCC cell proliferation, colony formation, migration, and invasion capabilities while inducing cellular senescence. Chromatin immunoprecipitation-sequencing analysis revealed that CTCF knockout in HCC cells preferentially affected its binding to promoters and enhancers rather than topologically associating domain boundaries. In contrast, genes that were commonly downregulated in the two CTCF knockout cell lines were significantly enriched in the energy metabolism pathway, and fatty acid desaturase 1 (FADS1) emerging as a key CTCF target gene. We further found that CTCF and FADS1 expression levels are highly correlated in clinical HCCs with high expression levels associated with poor patient survival. FADS1 knockdown recapitulated the CTCF knockout phenotypes, including reduced ATP levels, impaired glycolysis and oxidative phosphorylation, and decreased NAD(+)/NADH ratios. Re-expression of FADS1 in CTCF knockout cells significantly upregulated ATP level associated with enhanced glycolytic and respiratory capacity. In vivo xenograft studies confirmed that tumor growth was significantly inhibited by CTCF or FADS1 depletion. This study highlighted a CTCF-FADS1 axis that predominately regulates energy metabolism in HCC cells with profound prognostic and therapeutic implications for HCCs.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Zhang, Yajing",
+        "Leung, Allen Ming Fai",
+        "Ye, Xiang-Yang",
+        "Yeung, Martin Ho Yin",
+        "Zhang, Yaojun",
+        "Lin, Yao",
+        "Li, Ling",
+        "Wang, Yixiang",
+        "Zhu, Junyuan",
+        "Chen, Ruge",
+        "Wang, Jun-Cheng",
+        "Wang, Fang",
+        "Pardeshi, Lakhansing",
+        "Wong, Koon Ho",
+        "Wang, Shuling",
+        "Zhao, Yanxiang",
+        "Liu, Hang",
+        "Mu, Quanhua",
+        "Ko, Ben C B"
+      ],
+      "short_names": [
+        "Zhang Y",
+        "Leung AMF",
+        "Ye XY",
+        "Yeung MHY",
+        "Zhang Y",
+        "Lin Y",
+        "Li L",
+        "Wang Y",
+        "Zhu J",
+        "Chen R",
+        "Wang JC",
+        "Wang F",
+        "Pardeshi L",
+        "Wong KH",
+        "Wang S",
+        "Zhao Y",
+        "Liu H",
+        "Mu Q",
+        "Ko BCB"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-2027-5899"
+      ],
+      "affiliations": [
+        "Department of Life Sciences, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China.",
+        "Department of Life Sciences, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China.",
+        "Institute of Integration and Innovation for Chinese-Western Medicine, Hospital of Chengdu University of Traditional Chinese Medicine, Chengdu University of Traditional Chinese Medicine, Chengdu, Sichuan Province, People's Republic of China.",
+        "School of Pharmacy, Zhejiang Provincial Key Laboratory of Anti-Cancer Chinese Medicines and Natural Medicines, Hangzhou Normal University, Hangzhou, Zhejiang Province, People's Republic of China.",
+        "Department of Health Technology and Informatics, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China.",
+        "Department of Anatomical and Cellular Pathology, The Chinese University of Hong Kong, Prince of Wales Hospital, Shatin, Hong Kong SAR, China.",
+        "Department of Hepatobiliary Surgery, Sun Yat-Sen University Cancer Center, Guangzhou, China.",
+        "The Affiliated People's Hospital of Fujian University of Traditional Chinese Medicine, College of Integrative Medicine, Fujian-Macao Science and Technology Cooperation Base of Traditional Chinese Medicine-Oriented Chronic Disease Prevention and Treatment, Fujian-Hong Kong-Macau-Taiwan Collaborative Laboratory for the Inheritance and Innovation of Traditional Chinese Medicine, Fujian University of Traditional Chinese Medicine, Fuzhou, China.",
+        "Mengchao Hepatobiliary Hospital of Fujian Medical University, Fuzhou, China.",
+        "The First Clinical Medical College of Fujian Medical University, Fuzhou, China.",
+        "Department of Life Sciences, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China.",
+        "Department of Life Sciences, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China.",
+        "Department of Life Sciences, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China.",
+        "Department of Hepatobiliary Surgery, Sun Yat-Sen University Cancer Center, Guangzhou, China.",
+        "School of Life and Health Sciences, Hainan Province Key Laboratory of One Health, Collaborative Innovation Center of Life and Health, Hainan University, Hainan, China.",
+        "Faculty of Health Sciences, MoE Frontiers Science Center for Precision Oncology, University of Macau, Avenida da Universidade, Taipa, Macau SAR, People's Republic of China.",
+        "MoE Frontiers Science Center for Precision Oncology, Genomics and Bioinformatics Core, University of Macau, Avenida da Universidade, Taipa, Macau SAR, People's Republic of China.",
+        "Faculty of Health Sciences, MoE Frontiers Science Center for Precision Oncology, University of Macau, Avenida da Universidade, Taipa, Macau SAR, People's Republic of China.",
+        "Institute of Translational Medicine, Faculty of Health Sciences, MoE Frontiers Science Center for Precision Oncology, University of Macau, Avenida da Universidade, Taipa, Macau SAR, People's Republic of China.",
+        "MoE Frontiers Science Center for Precision Oncology, University of Macau, Avenida da Universidade, Taipa, Macau SAR, PR China.",
+        "School of Pharmacy, Zhejiang Provincial Key Laboratory of Anti-Cancer Chinese Medicines and Natural Medicines, Hangzhou Normal University, Hangzhou, Zhejiang Province, People's Republic of China.",
+        "Department of Life Sciences, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China.",
+        "University Research Facility in Chemical and Environmental Analysis, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China.",
+        "Department of Life Sciences, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China. quanhua.mu@polyu.edu.hk.",
+        "Department of Life Sciences, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China. ben.ko@polyu.edu.hk."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Zhang, Yajing",
+        "short_name": "Zhang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Life Sciences, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China."
+        ]
+      },
+      {
+        "full_name": "Leung, Allen Ming Fai",
+        "short_name": "Leung AMF",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Life Sciences, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China."
+        ]
+      },
+      {
+        "full_name": "Ye, Xiang-Yang",
+        "short_name": "Ye XY",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Integration and Innovation for Chinese-Western Medicine, Hospital of Chengdu University of Traditional Chinese Medicine, Chengdu University of Traditional Chinese Medicine, Chengdu, Sichuan Province, People's Republic of China.",
+          "School of Pharmacy, Zhejiang Provincial Key Laboratory of Anti-Cancer Chinese Medicines and Natural Medicines, Hangzhou Normal University, Hangzhou, Zhejiang Province, People's Republic of China."
+        ]
+      },
+      {
+        "full_name": "Yeung, Martin Ho Yin",
+        "short_name": "Yeung MHY",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Health Technology and Informatics, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China.",
+          "Department of Anatomical and Cellular Pathology, The Chinese University of Hong Kong, Prince of Wales Hospital, Shatin, Hong Kong SAR, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Yaojun",
+        "short_name": "Zhang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Hepatobiliary Surgery, Sun Yat-Sen University Cancer Center, Guangzhou, China."
+        ]
+      },
+      {
+        "full_name": "Lin, Yao",
+        "short_name": "Lin Y",
+        "identifiers": [],
+        "affiliations": [
+          "The Affiliated People's Hospital of Fujian University of Traditional Chinese Medicine, College of Integrative Medicine, Fujian-Macao Science and Technology Cooperation Base of Traditional Chinese Medicine-Oriented Chronic Disease Prevention and Treatment, Fujian-Hong Kong-Macau-Taiwan Collaborative Laboratory for the Inheritance and Innovation of Traditional Chinese Medicine, Fujian University of Traditional Chinese Medicine, Fuzhou, China."
+        ]
+      },
+      {
+        "full_name": "Li, Ling",
+        "short_name": "Li L",
+        "identifiers": [],
+        "affiliations": [
+          "Mengchao Hepatobiliary Hospital of Fujian Medical University, Fuzhou, China.",
+          "The First Clinical Medical College of Fujian Medical University, Fuzhou, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Yixiang",
+        "short_name": "Wang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Life Sciences, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China."
+        ]
+      },
+      {
+        "full_name": "Zhu, Junyuan",
+        "short_name": "Zhu J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Life Sciences, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Ruge",
+        "short_name": "Chen R",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Life Sciences, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Jun-Cheng",
+        "short_name": "Wang JC",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Hepatobiliary Surgery, Sun Yat-Sen University Cancer Center, Guangzhou, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Fang",
+        "short_name": "Wang F",
+        "identifiers": [],
+        "affiliations": [
+          "School of Life and Health Sciences, Hainan Province Key Laboratory of One Health, Collaborative Innovation Center of Life and Health, Hainan University, Hainan, China."
+        ]
+      },
+      {
+        "full_name": "Pardeshi, Lakhansing",
+        "short_name": "Pardeshi L",
+        "identifiers": [],
+        "affiliations": [
+          "Faculty of Health Sciences, MoE Frontiers Science Center for Precision Oncology, University of Macau, Avenida da Universidade, Taipa, Macau SAR, People's Republic of China.",
+          "MoE Frontiers Science Center for Precision Oncology, Genomics and Bioinformatics Core, University of Macau, Avenida da Universidade, Taipa, Macau SAR, People's Republic of China."
+        ]
+      },
+      {
+        "full_name": "Wong, Koon Ho",
+        "short_name": "Wong KH",
+        "identifiers": [],
+        "affiliations": [
+          "Faculty of Health Sciences, MoE Frontiers Science Center for Precision Oncology, University of Macau, Avenida da Universidade, Taipa, Macau SAR, People's Republic of China.",
+          "Institute of Translational Medicine, Faculty of Health Sciences, MoE Frontiers Science Center for Precision Oncology, University of Macau, Avenida da Universidade, Taipa, Macau SAR, People's Republic of China.",
+          "MoE Frontiers Science Center for Precision Oncology, University of Macau, Avenida da Universidade, Taipa, Macau SAR, PR China."
+        ]
+      },
+      {
+        "full_name": "Wang, Shuling",
+        "short_name": "Wang S",
+        "identifiers": [],
+        "affiliations": [
+          "School of Pharmacy, Zhejiang Provincial Key Laboratory of Anti-Cancer Chinese Medicines and Natural Medicines, Hangzhou Normal University, Hangzhou, Zhejiang Province, People's Republic of China."
+        ]
+      },
+      {
+        "full_name": "Zhao, Yanxiang",
+        "short_name": "Zhao Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Life Sciences, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Hang",
+        "short_name": "Liu H",
+        "identifiers": [],
+        "affiliations": [
+          "University Research Facility in Chemical and Environmental Analysis, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China."
+        ]
+      },
+      {
+        "full_name": "Mu, Quanhua",
+        "short_name": "Mu Q",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Life Sciences, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China. quanhua.mu@polyu.edu.hk."
+        ]
+      },
+      {
+        "full_name": "Ko, Ben C B",
+        "short_name": "Ko BCB",
+        "identifiers": [
+          "0000-0003-2027-5899"
+        ],
+        "affiliations": [
+          "Department of Life Sciences, The Hong Kong Polytechnic University, Kowloon, Hong Kong, China. ben.ko@polyu.edu.hk."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Cell & bioscience"
+    ],
+    "journal_abbrev": [
+      "Cell Biosci"
+    ],
+    "pub_date": "2026 Sep 6",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/27 05:38",
+    "fetched_at": "2026-11-30 09:55:39"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43099742",
+      "28862757",
+      "41388436",
+      "30513694",
+      "42486346",
+      "30738580",
+      "27687727",
+      "27614046",
+      "41281450",
+      "34358714",
+      "39984455",
+      "38008711",
+      "31127282",
+      "42322592",
+      "40552444",
+      "31727171",
+      "31678303",
+      "42885287",
+      "42565568",
+      "41943853",
+      "41293954",
+      "27956228",
+      "39506204",
+      "42754818",
+      "38017546",
+      "38859773",
+      "42716419",
+      "43048014",
+      "40708455",
+      "39746496",
+      "41430607",
+      "41918784",
+      "39501301",
+      "32334414",
+      "41839293",
+      "31188160",
+      "41935591",
+      "42227003",
+      "41277030",
+      "35184402",
+      "37840133",
+      "41797275",
+      "42288668",
+      "41353667",
+      "40875517",
+      "39971223",
+      "42053668",
+      "43076194",
+      "38292656",
+      "29760161",
+      "40707755",
+      "28583823",
+      "30516846",
+      "42812052",
+      "36273122",
+      "40958861",
+      "41776708",
+      "24725430",
+      "31878887",
+      "39814999",
+      "42062902",
+      "33522955",
+      "41208840",
+      "39984921",
+      "32680543",
+      "29266303",
+      "37381005",
+      "41664163",
+      "25936568",
+      "38722284",
+      "41843361",
+      "40715029",
+      "40697225",
+      "39069168",
+      "40155569",
+      "35686107",
+      "40121894",
+      "40887474",
+      "42689981",
+      "41790391",
+      "38104924",
+      "35875122",
+      "36471428",
+      "29712785",
+      "42490795",
+      "38742797",
+      "39215210",
+      "42169953",
+      "42595291",
+      "28374947",
+      "34643340",
+      "41993211",
+      "43012338",
+      "30459231",
+      "40747231",
+      "41454076",
+      "40855439",
+      "41559600",
+      "41572275",
+      "42244292"
+    ],
+    "review": [
+      "43099742",
+      "41277030"
+    ],
+    "pmc": [
+      "13813321"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://cellandbioscience.biomedcentral.com/articles/10.1186/s13578-026-01639-3",
+        "provider": "BioMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43099742/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

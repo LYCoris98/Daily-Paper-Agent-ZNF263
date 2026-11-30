@@ -1,0 +1,283 @@
+{
+  "identity": {
+    "pmid": "43089411",
+    "doi": "10.3390/genes17111413",
+    "title": "Integrating CTCF and Histone Modification Profiles Identifies Distinct Chromatin Signatures in Human Cancer Cell Lines."
+  },
+  "content": {
+    "abstract": "Background/Objectives: Chromatin organization reflects the coordinated activities of histone modifications and chromatin-associated proteins. Inspired by single-cell genomics, we investigated whether genomic bins could be treated as multidimensional observations to identify biologically interpretable chromatin-associated signatures and characterize their genomic patterns across cell types. Methods: We integrated genome-wide profiles of CTCF occupancy and four histone modifications (H3K27ac, H3K9ac, H3K27me3, and H3K9me3) at 1 kb resolution in HCT116 and K562 cells. Unsupervised dimensionality reduction and clustering were used to characterize chromatin-associated signatures. Principal component analysis (PCA) and integration with Hi-C data were used to examine differences between cell lines and associations with local genome architecture. Results: Five clusters of genomic bins were identified, characterized by H3K9me3-enriched, CTCF-enriched, acetylation-enriched, mixed repressive, and H3K27me3-enriched signatures. Among the selected features, H3K27me3 exhibited the greatest separation between HCT116 and K562 in the first two principal components, followed by CTCF. Integration with Hi-C data showed that CTCF-enriched regions were preferentially associated with previously annotated CTCF-CTCF chromatin loop anchors in both cell lines, consistent with the established architectural role of CTCF. Together, these findings highlight distinct chromatin-associated signatures and their relationships with higher-order genome architecture across the two cancer cell lines. Conclusions: Treating genomic bins as multidimensional observations provides a complementary exploratory approach for characterizing chromatin-associated signatures. Our findings illustrate its potential for comparing chromatin-feature organization between cell types and examining relationships with established features of three-dimensional (3D) genome architecture.",
+    "keywords": [
+      "3D genomics",
+      "CTCF",
+      "ChIP-seq",
+      "Hi-C",
+      "epigenomics"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*CCCTC-Binding Factor/metabolism/genetics",
+      "*Chromatin/genetics/metabolism",
+      "*Histones/metabolism/genetics",
+      "K562 Cells",
+      "*Histone Code/genetics",
+      "HCT116 Cells",
+      "Cell Line, Tumor",
+      "*Neoplasms/genetics/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Martini, Joseph",
+        "Williams, Ryan A",
+        "Smith, Rebecca G",
+        "Zhou, Yan",
+        "Liu, Yu"
+      ],
+      "short_names": [
+        "Martini J",
+        "Williams RA",
+        "Smith RG",
+        "Zhou Y",
+        "Liu Y"
+      ],
+      "auids": [
+        "ORCID: 0009-0008-3116-3562",
+        "ORCID: 0000-0001-8359-6732"
+      ],
+      "affiliations": [
+        "Lewis Katz School of Medicine, Temple University, Philadelphia, PA 19122, USA.",
+        "Cancer Epigenetics Institute, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+        "Nuclear Dynamics and Cancer Program, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+        "Institute for Cancer Research, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+        "Biostatistics and Bioinformatics Facility, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+        "Cancer Epigenetics Institute, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+        "Nuclear Dynamics and Cancer Program, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+        "Institute for Cancer Research, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+        "Department of Biology, College of Science and Technology, Temple University, Philadelphia, PA 19122, USA.",
+        "Institute for Cancer Research, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+        "Biostatistics and Bioinformatics Facility, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+        "Cancer Epigenetics Institute, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+        "Nuclear Dynamics and Cancer Program, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+        "Institute for Cancer Research, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+        "Biostatistics and Bioinformatics Facility, Fox Chase Cancer Center, Philadelphia, PA 19111, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Martini, Joseph",
+        "short_name": "Martini J",
+        "identifiers": [],
+        "affiliations": [
+          "Lewis Katz School of Medicine, Temple University, Philadelphia, PA 19122, USA."
+        ]
+      },
+      {
+        "full_name": "Williams, Ryan A",
+        "short_name": "Williams RA",
+        "identifiers": [],
+        "affiliations": [
+          "Cancer Epigenetics Institute, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+          "Nuclear Dynamics and Cancer Program, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+          "Institute for Cancer Research, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+          "Biostatistics and Bioinformatics Facility, Fox Chase Cancer Center, Philadelphia, PA 19111, USA."
+        ]
+      },
+      {
+        "full_name": "Smith, Rebecca G",
+        "short_name": "Smith RG",
+        "identifiers": [
+          "0009-0008-3116-3562"
+        ],
+        "affiliations": [
+          "Cancer Epigenetics Institute, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+          "Nuclear Dynamics and Cancer Program, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+          "Institute for Cancer Research, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+          "Department of Biology, College of Science and Technology, Temple University, Philadelphia, PA 19122, USA."
+        ]
+      },
+      {
+        "full_name": "Zhou, Yan",
+        "short_name": "Zhou Y",
+        "identifiers": [],
+        "affiliations": [
+          "Institute for Cancer Research, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+          "Biostatistics and Bioinformatics Facility, Fox Chase Cancer Center, Philadelphia, PA 19111, USA."
+        ]
+      },
+      {
+        "full_name": "Liu, Yu",
+        "short_name": "Liu Y",
+        "identifiers": [
+          "0000-0001-8359-6732"
+        ],
+        "affiliations": [
+          "Cancer Epigenetics Institute, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+          "Nuclear Dynamics and Cancer Program, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+          "Institute for Cancer Research, Fox Chase Cancer Center, Philadelphia, PA 19111, USA.",
+          "Biostatistics and Bioinformatics Facility, Fox Chase Cancer Center, Philadelphia, PA 19111, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Genes"
+    ],
+    "journal_abbrev": [
+      "Genes (Basel)"
+    ],
+    "pub_date": "2026 Nov 8",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/11/26 05:38",
+    "fetched_at": "2026-11-30 09:55:39"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43089411",
+      "42539080",
+      "39202349",
+      "41074186",
+      "42648476",
+      "30060743",
+      "34769020",
+      "41482819",
+      "42070015",
+      "30598100",
+      "42832579",
+      "36696451",
+      "41430607",
+      "42960724",
+      "30296942",
+      "32924169",
+      "40806343",
+      "21282187",
+      "29581440",
+      "27219007",
+      "38643244",
+      "37302762",
+      "40437445",
+      "27067545",
+      "42464115",
+      "31653198",
+      "31547883",
+      "42696576",
+      "32022856",
+      "40025499",
+      "40764058",
+      "31177910",
+      "41042842",
+      "25294833",
+      "23102236",
+      "29137603",
+      "30717603",
+      "37699658",
+      "42068378",
+      "40225268",
+      "32499403",
+      "29199022",
+      "41125591",
+      "39738353",
+      "31491936",
+      "34192544",
+      "41448493",
+      "33187878",
+      "42939444",
+      "33232622",
+      "29949986",
+      "32933554",
+      "34429148",
+      "17968314",
+      "29976663",
+      "42925159",
+      "40874617",
+      "24170599",
+      "42072669",
+      "31533978",
+      "29706538",
+      "22675074",
+      "42639792",
+      "41622199",
+      "35127534",
+      "38961490",
+      "30738580",
+      "29561703",
+      "22537144",
+      "40099944",
+      "30031214",
+      "33634313",
+      "39374265",
+      "40022213",
+      "35456389",
+      "36997534",
+      "34981210",
+      "33626344",
+      "24362533",
+      "19056695",
+      "27391817",
+      "38565950",
+      "27582050",
+      "32680543",
+      "18927605",
+      "31878887",
+      "33479238",
+      "36011294",
+      "22115494",
+      "24335803",
+      "25135475",
+      "43067829",
+      "38950902",
+      "28676122",
+      "39312688",
+      "34209337",
+      "30086769",
+      "15684400",
+      "40628528",
+      "30996085"
+    ],
+    "review": [
+      "43089411",
+      "33187878",
+      "30031214",
+      "35456389"
+    ],
+    "pmc": [
+      "13804044"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=genes17111413",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://medlineplus.gov/cancer.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Cancer"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43089411/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

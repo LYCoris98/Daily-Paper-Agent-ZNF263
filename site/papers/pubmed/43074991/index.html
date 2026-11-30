@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WLoops: appropriate background model in scale-space representation of Hi-C maps improves detection of chromatin loops. · PCDH gene</title>
+  <link rel="stylesheet" href="/Daily-Paper-Agent-ZNF263/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/Daily-Paper-Agent-ZNF263/">PCDH gene</a>
+    <nav>
+      <a href="/Daily-Paper-Agent-ZNF263/">本周</a>
+      <a href="/Daily-Paper-Agent-ZNF263/archive.html">归档</a>
+      <a href="/Daily-Paper-Agent-ZNF263/search.html">搜索</a>
+    </nav>
+  </header>
+  <main>
+<article class="paper">
+  <div class="paper-head">
+    <span class="score score-mid">6</span>
+    <div>
+      <h1>WLoops: appropriate background model in scale-space representation of Hi-C maps improves detection of chromatin loops.</h1>
+      <div class="meta">Soibam, Benjamin</div>
+      <div class="meta muted">
+        
+        <span class="journal">Frontiers in bioinformatics</span>
+        · 2026-11-24
+         · 全文(pmc)
+         · <a href="https://pubmed.ncbi.nlm.nih.gov/43074991/">原文</a>
+      </div>
+      <p class="one-liner">该文改进Hi-C图谱中染色质环检测的背景模型，虽不直接研究cpcdh基因家族，但其方法学可借鉴用于相关基因的环状结构分析。</p>
+    </div>
+  </div>
+  
+  <section>
+    <h2>摘要</h2>
+    <div class="md">Local enrichment methods to detect chromatin loops assign peaks in Hi-C maps as loops which are local maxima with respect to the neighboring regions and statistically higher than a local background model. Among the methods, a preferred approach called Mustache which relies on multi-scale theory has emerged that can detect chromatin loops at different scales. In this paper, we determine that the background model this widely used tool adopts to represent the Hi-C maps as not optimal. We show that by simply using the optimal background model (the Weibull distribution), we can improve substantially the detection of chromatin loops from Hi-C maps while keeping the general loop detection algorithm. Previously uncovered loops (in the order of thousands) can be detected with the new background model. These loops are supported by strong enrichment in Hi-C maps compared to local neighborhood. Biological confidence in these loops is observed because of overlap with binding of CTCF, and the Cohesin complex. Finally, we also find correspondence between these loops and interactions uncovered by other methods such as CHIA-PET and HiChIP. This study shows that while using favorable loop detection algorithm, adopting the wrong background model can disregard potential chromatin loops. The modified approach is made available as WLoops.</div>
+  </section>
+  
+  
+  <section>
+    <h2>摘要翻译</h2>
+    <div class="md">用于检测染色质环的局部富集方法将Hi-C图谱中的峰分配为环，这些环是相对于邻近区域的局部最大值，并且在统计上高于局部背景模型。在这些方法中，一种称为Mustache的优选方法基于多尺度理论出现，能够在不同尺度下检测染色质环。在本文中，我们确定这种广泛使用的工具所采用的背景模型在表示Hi-C图谱时并非最优。我们表明，通过简单地使用最优背景模型（Weibull分布），我们可以在保持一般环检测算法的同时，显著提高从Hi-C图谱中检测染色质环的能力。使用新的背景模型可以检测到先前未发现的环（数量级为数千个）。这些环在Hi-C图谱中相对于局部邻域表现出强烈的富集支持。由于与CTCF和Cohesin复合物的结合重叠，观察到这些环的生物学可信度。最后，我们还发现这些环与其他方法（如CHIA-PET和HiChIP）揭示的相互作用之间存在对应关系。这项研究表明，在使用有利的环检测算法时，采用错误的背景模型可能会忽略潜在的染色质环。修改后的方法以WLoops形式提供。</div>
+  </section>
+  
+  
+  <section>
+    <h2>Paper Card</h2>
+    <div class="md"><h2>01 基本信息</h2>
+<ul>
+<li><strong>标题</strong>：WLoops: appropriate background model in scale-space representation of Hi-C maps improves detection of chromatin loops</li>
+<li><strong>作者</strong>：Soibam, Benjamin</li>
+<li><strong>单位</strong>：未提供</li>
+<li><strong>期刊/平台</strong>：Frontiers in Bioinformatics</li>
+<li><strong>年份</strong>：2026</li>
+<li><strong>论文类型</strong>：方法学改进论文（算法改进 + 实证验证）</li>
+<li><strong>领域</strong>：三维基因组学 / Hi-C 数据分析 / 染色质环检测</li>
+<li><strong>关键词</strong>：Hi-C、染色质环、尺度空间、背景模型、Weibull 分布、Mustache</li>
+<li><strong>DOI</strong>：10.3389/fbinf.2026.1986674</li>
+<li><strong>代码</strong>：https://github.com/lncRNAAddict/WLoops</li>
+<li><strong>数据</strong>：GM12878、K562 Hi-C（Rao et al., 2014）；HUVEC Hi-C；小鼠 ESC micro-C；CTCF ChIP-seq（GSE30263）；RAD3/SMC3 ChIP-seq（GSM803416, GSM935376）；CHIA-PET（GSM1872886）；HiChIP（GSE80820）</li>
+<li><strong>阅读日期</strong>：未提供</li>
+<li><strong>在 cpdch 基因家族方向中的位置</strong>：该文与 cpdch 基因家族无直接关联，属于染色质环检测算法改进方向。对本课题的可借鉴之处在于：Hi-C 数据分析中背景模型选择对检测结果的影响逻辑，可迁移至 cpdch 基因相关染色质互作分析中。</li>
+</ul>
+<h2>02 一句话总结</h2>
+<p>本文发现 Mustache 工具在尺度空间表示 Hi-C 图谱时使用的指数分布并非最优背景模型，通过改用 Weibull 分布作为背景模型，在不改变环检测算法的情况下，在 GM12878 和 K562 细胞系中额外检测到数千个此前遗漏的染色质环，并通过 APA 富集、CTCF/黏连蛋白结合及 CHIA-PET/HiChIP 数据交叉验证了这些新环的生物学可信度。</p>
+<h2>03 研究问题</h2>
+<ul>
+<li><strong>具体问题</strong>：在基于尺度空间（scale-space）的 Hi-C 染色质环检测方法中，背景模型的选择是否影响检测结果？Mustache 使用的指数分布是否为最优背景模型？</li>
+<li><strong>为什么重要</strong>：染色质环的准确检测是理解基因组功能（如增强子-启动子互作、基因调控）的基础。如果背景模型不恰当，会导致大量真实环被遗漏或假阳性环被保留，影响下游生物学结论。</li>
+<li><strong>现有方法为何不足</strong>：Mustache 是当前主流的基于尺度空间的环检测工具，但其论文中缺乏对背景分布选择的实证依据——即为何选择指数分布而非其他分布，没有系统比较。</li>
+<li><strong>精确研究问题</strong>：Can replacing the exponential background model with a Weibull distribution in the scale-space representation of Hi-C maps improve the detection of chromatin loops?</li>
+</ul>
+<h2>04 背景与发展脉络</h2>
+<p><em>（标注：以下脉络为「经外部核验」——基于本文引用及领域常识）</em></p>
+<ol>
+<li>
+<p><strong>第一代：固定分辨率局部富集方法</strong>（HICCUPS, Rao et al., 2014；SIP, Rowley et al., 2020；cLoops, Cao et al., 2020）
+   - 优点：无需标记数据，无监督检测
+   - 局限：使用固定分辨率表示 Hi-C 图谱，不同大小/尺度的环无法被统一正确评估</p>
+</li>
+<li>
+<p><strong>第二代：尺度空间方法</strong>（Mustache, Roayaei Ardakany et al., 2020）
+   - 优点：引入 Difference-of-Gaussians (DoG) 多尺度响应，可检测不同尺度的环；将环视为图像特征而非计数离群值
+   - 局限：背景模型（指数分布）缺乏实证支持，可能影响显著性评估</p>
+</li>
+<li>
+<p><strong>本文位置</strong>：在 Mustache 框架内，不改动环检测算法，仅替换背景模型为 Weibull 分布，验证背景模型选择的重要性，并发布改进工具 WLoops。</p>
+</li>
+</ol>
+<h2>05 核心痛点</h2>
+<table>
+<thead>
+<tr>
+<th>痛点</th>
+<th>表现</th>
+<th>成因或作者解释</th>
+<th>文中证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>背景模型选择缺乏实证</td>
+<td>Mustache 论文未提供选择指数分布作为背景模型的实验依据</td>
+<td>作者推测可能是默认选择或未系统比较多种分布</td>
+<td>Results 节 "the Mustache paper lacks empirical evidence on the choice of background distribution"</td>
+</tr>
+<tr>
+<td>指数分布拟合不佳</td>
+<td>在 GM12878 和 K562 的 Hi-C 数据中，指数分布对 DoG 响应的拟合劣于 Weibull 分布</td>
+<td>Weibull 分布具有额外形状参数，能更灵活地适配数据</td>
+<td>Results 节 图 1：Weibull 分布平均 RSS 最低；Supplementary Table S1：AIC 和 Anderson-Darling 统计量均支持 Weibull</td>
+</tr>
+<tr>
+<td>真实环被遗漏</td>
+<td>使用指数分布时，部分真实环因显著性被低估而被过滤</td>
+<td>不合适的背景模型导致 p 值计算偏差</td>
+<td>Results 节 图 2：Weibull 分布额外检测到 7,405（GM12878）和 2,770（K562）个环</td>
+</tr>
+<tr>
+<td>新检测环的可信度存疑</td>
+<td>新检测到的环需要独立证据支持</td>
+<td>需要 APA 富集、蛋白结合、其他互作实验数据验证</td>
+<td>Results 节 图 3、CTCF/Cohesin 重叠分析、CHIA-PET/HiChIP 比较</td>
+</tr>
+</tbody>
+</table>
+<h2>06 核心思想</h2>
+<p><strong>1) 表面方法</strong>：
+保持 Mustache 的尺度空间环检测算法不变，仅将背景模型从指数分布替换为 Weibull 分布，重新计算每个候选环（blob）的 p 值，然后应用相同的 FDR 阈值筛选环。</p>
+<p><strong>2) 核心洞察</strong>：
+在尺度空间表示中，DoG 响应的背景分布并非天然服从指数分布。Weibull 分布因具有形状参数（shape parameter）和尺度参数，能更灵活地拟合不同局部区域的背景 DoG 响应分布。当背景模型更准确时，p 值计算更精确，从而能保留此前被错误低估显著性的真实环。</p>
+<p><strong>3) 可能的普适教训</strong> [Analysis]：
+- 在计算生物学中，统计模型的"默认选择"（如指数分布、正态分布）往往缺乏实证检验。当算法性能受限时，检查基础统计假设是否成立，可能比更换整个算法更有效。
+- 背景模型的选择对下游检测结果的影响可能被低估——本文仅替换背景模型就发现了数千个新环，说明统计建模细节在生物信息学工具中的重要性。
+- 对 cpdch 基因家族研究而言，若涉及 Hi-C 互作分析，背景模型的选择同样可能影响 cpdch 相关互作位点的检测灵敏度。</p>
+<h2>07 方法总览</h2>
+<ul>
+<li><strong>输入</strong>：Hi-C 接触矩阵（5 kb 或 10 kb 分辨率），来自 Rao et al. (2014) 的 GM12878、K562 数据，以及 HUVEC Hi-C 和小鼠 ESC micro-C 数据</li>
+<li><strong>输出</strong>：检测到的染色质环列表（含坐标、p 值、FDR）</li>
+<li><strong>核心模块</strong>：
+  1. 尺度空间表示：对 Hi-C 图谱应用 DoG 变换，检测多尺度 blob
+  2. 背景模型拟合：在局部区域拟合 Weibull 分布（替代指数分布）到 DoG 响应绝对值
+  3. 显著性计算：基于 Weibull 分布计算每个 blob 的 p 值
+  4. 多重检验校正：Benjamini-Hochberg 过程控制 FDR</li>
+<li><strong>训练</strong>：无监督方法，无训练阶段</li>
+<li><strong>工具</strong>：Python（distfit 包用于分布拟合）；blob 检测算法直接取自 Mustache</li>
+<li><strong>反馈回路</strong>：无（静态分析流程）</li>
+<li><strong>文字流程</strong>：Hi-C 图谱 → 分块 → 每块应用 DoG 多尺度变换 → 检测局部极大值作为候选环 → 在候选环邻域拟合 Weibull 分布到 DoG 响应绝对值 → 计算 p 值 → BH 校正 → FDR &lt; 0.1 的候选环作为最终输出</li>
+</ul>
+<h2>08 核心模块拆解</h2>
+<table>
+<thead>
+<tr>
+<th>模块</th>
+<th>功能</th>
+<th>为何需要</th>
+<th>输入输出</th>
+<th>支撑证据</th>
+<th>移除后的已知或预期影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>尺度空间 blob 检测（继承自 Mustache）</td>
+<td>在多尺度 DoG 响应中检测局部极大值作为候选环</td>
+<td>环在不同尺度下呈现不同大小的 blob，多尺度检测可捕获不同尺寸的环</td>
+<td>输入：Hi-C 图谱；输出：候选环坐标</td>
+<td>原文引用 Mustache 论文</td>
+<td>移除后无法检测环（整个方法失效）</td>
+</tr>
+<tr>
+<td>背景模型拟合（Weibull 分布）</td>
+<td>对候选环邻域的 DoG 响应绝对值拟合 Weibull 分布</td>
+<td>需要精确的背景分布来计算 p 值</td>
+<td>输入：候选环邻域 DoG 响应值；输出：Weibull 分布参数（形状、尺度）</td>
+<td>Results 图 1：Weibull 拟合 RSS 最低；Supplementary Table S1：AIC 和 Anderson-Darling 统计量支持</td>
+<td>替换回指数分布后，检测到的环数量减少（GM12878 少 7,405 个，K562 少 2,770 个）——实测效应</td>
+</tr>
+<tr>
+<td>p 值计算与 FDR 校正</td>
+<td>基于背景分布计算每个候选环的显著性，并用 BH 过程控制 FDR</td>
+<td>需要统计阈值来区分真实环与噪声</td>
+<td>输入：Weibull 分布参数 + 候选环 DoG 值；输出：校正后 p 值、FDR &lt; 0.1 的环集</td>
+<td>Results 图 2</td>
+<td>移除 FDR 校正会导致大量假阳性；移除 Weibull 背景则回到 Mustache 结果——实测效应</td>
+</tr>
+<tr>
+<td>APA 验证</td>
+<td>聚合所有检测环的 Hi-C 信号，评估中心富集程度</td>
+<td>独立验证检测环是否真实富集互作信号</td>
+<td>输入：检测环列表 + Hi-C 图谱；输出：APA 分数、热图</td>
+<td>Results 图 2、图 3</td>
+<td>无此模块则无法评估检测环质量——预期效应</td>
+</tr>
+<tr>
+<td>生物学特征重叠分析</td>
+<td>与 CTCF/Cohesin 结合位点、CHIA-PET/HiChIP 互作比较</td>
+<td>建立检测环的生物学可信度</td>
+<td>输入：环列表 + ChIP-seq/CHIA-PET/HiChIP 数据；输出：重叠百分比</td>
+<td>Results 节 "Chromatin loops show significant overlap..."</td>
+<td>无此模块则缺乏生物学验证——预期效应</td>
+</tr>
+</tbody>
+</table>
+<h2>09 关键公式符号</h2>
+<p>本文核心公式为 p 值计算框架（继承自 Mustache 并替换背景分布）：</p>
+<ol>
+<li>
+<p><strong>p 值定义</strong>（Mustache 原始框架）：
+   P_σk(x,y) = Pr(X &gt; D(x,y))
+   其中 D(x,y) 为位置 (x,y) 的 DoG 响应值，X 为背景分布随机变量</p>
+</li>
+<li>
+<p><strong>指数分布</strong>（Mustache 原始背景模型）：
+   f(x; λ) = λe^(-λx)，x ≥ 0
+   其中 λ 为速率参数</p>
+</li>
+<li>
+<p><strong>Weibull 分布</strong>（本文替换的背景模型）：
+   f(x; k, λ) = (k/λ)(x/λ)^(k-1) e^(-(x/λ)^k)，x ≥ 0
+   其中 k 为形状参数，λ 为尺度参数
+   - 当 k = 1 时，Weibull 分布退化为指数分布，说明指数分布是 Weibull 分布的特例</p>
+</li>
+<li>
+<p><strong>RSS（残差平方和）</strong>：用于比较不同分布对 DoC 响应数据的拟合优度
+   RSS = Σ(y_i - f(x_i))²</p>
+</li>
+<li>
+<p><strong>AIC（赤池信息准则）</strong>：考虑模型复杂度的拟合比较
+   AIC = 2k - 2ln(L)，其中 k 为参数数量，L 为似然函数值</p>
+</li>
+<li>
+<p><strong>Anderson-Darling 统计量</strong>：加权尾部差异的拟合优度检验</p>
+</li>
+<li>
+<p><strong>BH 校正</strong>（Benjamini-Hochberg）：控制 FDR 的多重检验校正
+   FDR = E[V/R]，其中 V 为假阳性数，R 为拒绝数</p>
+</li>
+</ol>
+<h2>10 实验设计与证据链</h2>
+<p><strong>数据集与群体</strong>：
+- GM12878 人淋巴母细胞系 Hi-C（5 kb 和 10 kb 分辨率）
+- K562 人红白血病细胞系 Hi-C（5 kb 和 10 kb 分辨率）
+- HUVEC 人脐静脉内皮细胞 Hi-C（分辨率未明确）
+- 小鼠 ESC micro-C 数据
+- CTCF ChIP-seq（GM12878、K562，GSE30263）
+- RAD21/SMC3 ChIP-seq（GM12878、K562）
+- CHIA-PET CTCF 互作数据（GM12878，GSM1872886）
+- HiChIP Cohesin 互作数据（GM12878，GSE80820）</p>
+<p><strong>指标</strong>：RSS、AIC、Anderson-Darling 统计量（分布拟合比较）；APA 分数（环富集强度）；与 CTCF/Cohesin 结合位点重叠百分比；与 CHIA-PET/HiChIP 互作重叠百分比</p>
+<p><strong>基线</strong>：Mustache（指数分布背景模型）、HICCUPS 检测结果</p>
+<p><strong>预算/资源</strong>：未提供</p>
+<p><strong>骨干/仪器</strong>：未提供（计算平台未说明）</p>
+<p><strong>oracle 输入</strong>：无（无监督方法）</p>
+<p><strong>评测协议</strong>：将 WLoops 检测的环与 Mustache 检测的环进行比较，统计重叠与差异；对差异环进行 APA 分析和生物学特征重叠验证</p>
+<table>
+<thead>
+<tr>
+<th>实验</th>
+<th>检验的 claim</th>
+<th>对比与条件</th>
+<th>结果</th>
+<th>支持的结论</th>
+<th>不支持更强的结论</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>分布拟合比较</td>
+<td>Weibull 分布比指数分布更适合作为背景模型</td>
+<td>在 GM12878、K562 的局部区域拟合 4 种分布（指数、Weibull、Pareto、对数正态），比较 RSS/AIC/AD</td>
+<td>Weibull 分布平均 RSS 最低，AIC 和 AD 统计量均支持 Weibull</td>
+<td>Weibull 是更优的背景模型</td>
+<td>未说明所有局部区域是否一致支持 Weibull</td>
+<td>Results 图 1、Supplementary Table S1</td>
+</tr>
+<tr>
+<td>环检测数量比较</td>
+<td>Weibull 背景模型能检测到更多环</td>
+<td>WLoops vs Mustache，FDR &lt; 0.1，GM12878 和 K562</td>
+<td>GM12878：WLoops 检测 23,159 个环，其中 7,405 个为 Weibull 独有；K562：WLoops 检测 12,859 个环，其中 2,770 个为 Weibull 独有</td>
+<td>背景模型替换能发现新环</td>
+<td>新环的生物学功能未深入验证</td>
+<td>Results 图 2</td>
+</tr>
+<tr>
+<td>APA 分析</td>
+<td>WLoops 独有环具有 Hi-C 信号富集</td>
+<td>对 Weibull 独有环 vs 指数独有环进行 APA</td>
+<td>Weibull 独有环 APA 分数略高，富集更尖锐</td>
+<td>新检测环受 Hi-C 数据支持</td>
+<td>差异幅度未给出统计显著性检验</td>
+<td>Results 图 3</td>
+</tr>
+<tr>
+<td>CTCF/Cohesin 重叠</td>
+<td>WLoops 独有环具有生物学意义</td>
+<td>与 CTCF ChIP-seq、RAD21/SMC3 ChIP-seq 重叠分析</td>
+<td>GM12878：Weibull 独有环 88% 重叠 CTCF；K562：85% 重叠 CTCF；Cohesin 重叠率也较高</td>
+<td>新环与环形成相关蛋白结合位点高度重叠</td>
+<td>与 Mustache 独有环的重叠率差异未做统计检验</td>
+<td>Results 节 "Chromatin loops show significant overlap..."</td>
+</tr>
+<tr>
+<td>CHIA-PET/HiChIP 交叉验证</td>
+<td>WLoops 独有环与其他互作实验一致</td>
+<td>GM12878 中与 CHIA-PET CTCF、HiChIP Cohesin 数据比较</td>
+<td>34% 和 24% 的 Weibull 独有环分别与 CHIA-PET 和 HiChIP 重叠</td>
+<td>部分新环有独立实验支持</td>
+<td>重叠率不高，可能反映不同实验方法的差异</td>
+<td>Results 节 "Chromatin loops show significant overlap..."</td>
+</tr>
+<tr>
+<td>额外数据验证</td>
+<td>观察不限于特定细胞系</td>
+<td>HUVEC Hi-C、小鼠 ESC micro-C</td>
+<td>Weibull 恢复 93%–96% 的指数分布环，同时检测到 1,219 和 1,156 个独有环</td>
+<td>结论具有跨细胞系/跨物种普适性</td>
+<td>未在更多细胞系/条件下验证</td>
+<td>Results 节 "Analysis of additional Hi-C data and micro-C data"</td>
+</tr>
+<tr>
+<td>分辨率影响</td>
+<td>结论在较低分辨率下仍成立</td>
+<td>GM12878、K562 的 10 kb 分辨率数据</td>
+<td>Weibull 恢复 94%–95% 的指数分布环，独有环数量减少（1,175 和 1,864）</td>
+<td>低分辨率下仍有改进</td>
+<td>独有环数量随分辨率降低而减少</td>
+<td>Results 节 "Analysis of additional Hi-C data and micro-C data"</td>
+</tr>
+</tbody>
+</table>
+<h2>11 结论正确解读</h2>
+<ul>
+<li><strong>任务范围</strong>：本文仅针对基于尺度空间（DoG blob 检测）的 Hi-C 环检测方法，不涉及其他类型的环检测算法（如基于隐马尔可夫模型、基于随机森林等）。</li>
+<li><strong>oracle/真值输入</strong>：无。本文没有使用模拟数据或人工标注的 gold standard 环集合，所有验证均基于统计富集和生物学特征重叠。</li>
+<li><strong>端到端状态</strong>：WLoops 是端到端可用的环检测工具，但仅修改了背景模型，未改动 blob 检测核心算法。</li>
+<li><strong>算力成本</strong>：未提供具体计算时间或资源消耗数据。</li>
+<li><strong>历史数据依赖</strong>：依赖 Rao et al. (2014) 的 Hi-C 数据，未测试其他 Hi-C 数据生成协议。</li>
+<li><strong>模型依赖</strong>：依赖 Mustache 的 blob 检测算法，若该算法存在其他缺陷，WLoops 无法弥补。</li>
+<li><strong>最难情形</strong>：低分辨率（10 kb）下独有环数量显著减少，说明 Weibull 背景模型的优势在高分辨率数据中更明显。</li>
+<li><strong>群体/领域边界</strong>：仅在人类细胞系（GM12878、K562、HUVEC）和小鼠 ESC 中验证，未测试其他物种或病理样本。</li>
+<li><strong>不确定性</strong>：Weibull 独有环与 CHIA-PET/HiChIP 的重叠率仅 24%–34%，说明这些新环中仍有大量未获独立实验验证。</li>
+<li><strong>有边界的复述</strong>：在 Mustache 的尺度空间框架内，将背景模型从指数分布替换为 Weibull 分布，可以在保持相同 FDR 阈值的情况下检测到更多受 Hi-C 数据富集支持的染色质环，这些环与 CTCF/Cohesin 结合位点有较高重叠，但与 CHIA-PET/HiChIP 的交叉验证率有限。</li>
+</ul>
+<h2>12 作者自认局限</h2>
+<table>
+<thead>
+<tr>
+<th>局限</th>
+<th>具体表现</th>
+<th>作者提出的未来方向</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>背景模型可能因区域而异</td>
+<td>作者指出不同局部区域可能遵循不同分布，统一使用 Weibull 分布可能不是最优</td>
+<td>为每个区域找到最佳背景模型</td>
+<td>Discussion 节</td>
+</tr>
+<tr>
+<td>计算时间可能增加</td>
+<td>为每个区域拟合 Weibull 分布（含参数估计）比固定指数分布更耗时</td>
+<td>未提供具体方案</td>
+<td>Discussion 节</td>
+</tr>
+<tr>
+<td>未测试所有可能的分布</td>
+<td>仅比较了 4 种分布（指数、Weibull、Pareto、对数正态）</td>
+<td>可探索其他分布族</td>
+<td>Results 节</td>
+</tr>
+<tr>
+<td>新环的独立验证有限</td>
+<td>CHIA-PET/HiChIP 重叠率不高</td>
+<td>需要更多独立实验验证</td>
+<td>Results 节</td>
+</tr>
+</tbody>
+</table>
+<h2>13 批判性分析</h2>
+<table>
+<thead>
+<tr>
+<th>[Analysis] 观察</th>
+<th>潜在问题或替代解释</th>
+<th>为何重要</th>
+<th>如何检验</th>
+<th>依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>仅比较 4 种分布</td>
+<td>可能存在比 Weibull 更好的分布（如 Gamma、广义极值分布等）</td>
+<td>若存在更优分布，WLoops 的改进可能不是最优解</td>
+<td>扩展分布候选集，系统比较拟合优度</td>
+<td>Results 节仅列出 4 种分布</td>
+</tr>
+<tr>
+<td>无模拟数据验证</td>
+<td>没有使用已知 ground truth 的模拟 Hi-C 数据来评估检测精度（precision/recall）</td>
+<td>无法区分"多检测到真实环"与"多检测到假阳性"</td>
+<td>使用模拟 Hi-C 数据（如 Sim3C、HiCsim）进行基准测试</td>
+<td>全文未提及模拟数据</td>
+</tr>
+<tr>
+<td>APA 分数差异未做统计检验</td>
+<td>Weibull 独有环 APA 分数"略高"，但未给出置信区间或 p 值</td>
+<td>无法判断差异是否显著</td>
+<td>对 APA 分数进行 bootstrap 或置换检验</td>
+<td>Results 图 3 描述为 "slightly higher"</td>
+</tr>
+<tr>
+<td>CTCF 重叠率差异未做统计检验</td>
+<td>Weibull 独有环 88% vs 指数独有环 95%（GM12878），差异方向不一致</td>
+<td>需要判断 Weibull 独有环是否真的更具生物学意义</td>
+<td>进行 Fisher 精确检验或超几何检验</td>
+<td>Results 节数据</td>
+</tr>
+<tr>
+<td>未报告 FDR 校正后的独有环数量</td>
+<td>7,405 个独有环是 FDR &lt; 0.1 的结果，但未报告这些环的 p 值分布</td>
+<td>部分独有环可能处于 FDR 阈值边缘</td>
+<td>报告独有环的 p 值分布和 FDR 值</td>
+<td>Results 图 2 仅给出总数</td>
+</tr>
+<tr>
+<td>未与其他非尺度空间方法比较</td>
+<td>未与 HICCUPS、peakachu 等非尺度空间方法进行系统比较</td>
+<td>无法判断 WLoops 相对其他方法族的优劣</td>
+<td>在相同数据集上运行多种方法并比较</td>
+<td>全文仅与 Mustache 和 HICCUPS 部分比较</td>
+</tr>
+<tr>
+<td>作者仅一人</td>
+<td>缺乏独立复现和交叉验证</td>
+<td>方法可能存在实现细节偏差</td>
+<td>独立团队复现</td>
+<td>作者贡献声明</td>
+</tr>
+</tbody>
+</table>
+<h2>14 学到什么</h2>
+<p><em>（Agent 提炼的知识候选）</em></p>
+<ol>
+<li>
+<p><strong>背景模型选择的重要性</strong>：在基于图像处理框架（如尺度空间）的生物数据检测中，背景分布的选择可能比算法本身更影响结果。对 cpdch 基因家族研究：若涉及 ChIP-seq 峰检测、Hi-C 互作分析等，应检验默认统计分布假设是否适合数据。</p>
+</li>
+<li>
+<p><strong>"小改动、大收益"的方法学策略</strong>：本文未发明新算法，仅替换统计分布就带来数千个新检测结果。对 cpdch 研究：当现有工具检测结果不理想时，优先检查统计假设而非重写算法。</p>
+</li>
+<li>
+<p><strong>多维度验证框架</strong>：本文的验证策略（APA 富集 → 蛋白结合位点重叠 → 独立实验交叉验证）是染色质互作研究的标准验证流程，可直接迁移至 cpdch 基因相关互作验证。</p>
+</li>
+<li>
+<p><strong>Weibull 分布的适用性</strong>：Weibull 分布因形状参数可退化为指数分布，适合作为"更灵活"的默认选择。在 cpdch 相关数据分析中，若数据呈重尾分布，可考虑 Weibull 替代指数或正态分布。</p>
+</li>
+<li>
+<p><strong>分辨率对检测灵敏度的影响</strong>：高分辨率数据下背景模型差异更明显。对 cpdch 研究：若关注特定基因座的精细互作，应优先使用高分辨率 Hi-C 数据。</p>
+</li>
+<li>
+<p><strong>交叉实验验证的必要性</strong>：即使统计富集显著，也需要独立实验（如 CHIA-PET、HiChIP）验证。对 cpdch 研究：预测的互作应尽量用多种方法验证。</p>
+</li>
+</ol>
+<h2>15 与已有知识连接</h2>
+<ul>
+<li><strong>Mustache 原始方法</strong>：Roayaei Ardakany et al. (2020) 提出尺度空间环检测框架，本文直接在其基础上改进。若读者熟悉 Mustache，可快速理解 WLoops 的增量贡献。</li>
+<li><strong>Hi-C 环检测方法谱系</strong>：HICCUPS（Rao et al., 2014）、SIP（Rowley et al., 2020）、cLoops（Cao et al., 2020）等局部富集方法，本文属于该谱系的改进分支。</li>
+<li><strong>CTCF/Cohesin 与环形成</strong>：Sanborn et al. (2016)、Fudenberg et al. (2016)、Banigan and Mirny (2020) 的 loop extrusion 模型，本文用 CTCF/Cohesin 结合验证环的生物学意义。</li>
+<li><strong>分布拟合方法</strong>：distfit 包（Erdogan Taskesen, 2020）用于分布比较；AIC、Anderson-Darling 统计量为标准模型选择工具。</li>
+<li><strong>与 cpdch 基因家族的潜在连接</strong> [Analysis]：cpdch 基因若涉及染色质互作调控，本文的环检测改进可直接用于分析 cpdch 所在位点的染色质环；若 cpdch 研究涉及 ChIP-seq 峰检测，本文"检验背景分布假设"的思路同样适用。</li>
+</ul>
+<h2>16 研究想法</h2>
+<p><em>（Agent 生成的研究候选）</em></p>
+<p><strong>候选 1：cpdch 基因座染色质环精细图谱构建</strong>
+- <strong>来源局限/观察</strong>：WLoops 在 5 kb 分辨率下检测到更多环，但未在特定基因座深入分析
+- <strong>核心假设</strong>：cpdch 基因座存在 WLoops 可检测但 Mustache 遗漏的染色质环，且这些环与 cpdch 表达调控相关
+- <strong>增量</strong>：将 WLoops 应用于 cpdch 相关细胞系的 Hi-C 数据，构建 cpdch 基因座的高分辨率环图谱
+- <strong>初步方法</strong>：使用 WLoops 检测 cpdch 基因座 ±2 Mb 范围内的环，与 Mustache/HICCUPS 结果比较，用 CTCF/Cohesin ChIP-seq 验证
+- <strong>验证方式</strong>：APA 富集、CTCF motif 方向性分析、与 eQTL 或 GWAS 位点共定位
+- <strong>创新状态</strong>：unverified</p>
+<p><strong>候选 2：cpdch 相关细胞类型中背景模型的自适应选择</strong>
+- <strong>来源局限/观察</strong>：本文用统一 Weibull 分布，但作者承认不同区域可能适合不同分布
+- <strong>核心假设</strong>：cpdch 高表达与低表达细胞类型中，Hi-C 背景 DoC 响应分布不同，自适应背景模型可提高环检测准确性
+- <strong>增量</strong>：开发"按区域选择最优背景分布"的扩展方法，应用于 cpdch 相关疾病/正常样本比较
+- <strong>初步方法</strong>：对每个局部区域计算多种分布（指数、Weibull、Gamma、对数正态）的拟合优度，选择最优者计算 p 值
+- <strong>验证方式</strong>：模拟数据基准测试 + 真实数据中与 ChIP-seq 重叠率比较
+- <strong>创新状态</strong>：unverified</p>
+<p><strong>候选 3：cpdch 互作网络的跨方法一致性分析</strong>
+- <strong>来源局限/观察</strong>：WLoops 与 CHIA-PET/HiChIP 重叠率仅 24%–34%，说明不同方法捕获的互作集合差异大
+- <strong>核心假设</strong>：cpdch 基因的"高置信互作"（多方法一致）与"方法特异互作"具有不同生物学功能
+- <strong>增量</strong>：建立 cpdch 互作的多方法一致性评分体系
+- <strong>初步方法</strong>：对 cpdch 基因座分别用 WLoops、Mustache、HICCUPS、CHIA-PET、HiChIP 检测互作，计算一致性评分，分析高置信互作涉及的生物学通路
+- <strong>验证方式</strong>：功能富集分析、CRISPR 干扰验证特定互作的功能
+- <strong>创新状态</strong>：unverified</p>
+<p><strong>候选 4：背景模型对 cpdch 相关增强子-启动子互作检测的影响</strong>
+- <strong>来源局限/观察</strong>：本文发现背景模型影响环检测数量，但未聚焦增强子-启动子互作
+- <strong>核心假设</strong>：cpdch 的增强子-启动子互作在指数分布背景下被系统性低估
+- <strong>增量</strong>：量化背景模型对 cpdch 调控互作检测的敏感性影响
+- <strong>初步方法</strong>：在 cpdch 基因座比较两种背景模型下检测到的增强子-启动子环，结合组蛋白修饰（H3K27ac、H3K4me1）数据验证
+- <strong>验证方式</strong>：报告基因实验验证预测的增强子-启动子互作
+- <strong>创新状态</strong>：unverified</p></div>
+  </section>
+  
+  
+  <section>
+    <h2>审稿人评审</h2>
+    <div class="md"><h2>Review setup</h2>
+<ul>
+<li><strong>Input scope</strong> Full manuscript text (Abstract, Introduction, Results, Discussion, Methods, Data availability)</li>
+<li><strong>Assessment boundary</strong> Scientific and technical evaluation of the claims, methods, and evidence as presented; no external replication or code execution performed</li>
+<li><strong>Shared manuscript claim summary</strong> The manuscript claims that the exponential background model used by Mustache for assigning statistical significance to chromatin loop candidates in scale-space Hi-C analysis is suboptimal, and that replacing it with a Weibull distribution improves loop detection, uncovering thousands of additional loops supported by enrichment analyses and biological features.</li>
+<li><strong>Visible evidence base</strong> Results sections with figures referenced (Figures 1–4), supplementary figures and tables referenced, Methods section describing distribution fitting and significance calculation, data availability statement</li>
+<li><strong>Missing materials affecting confidence</strong> Figures and supplementary materials not provided; exact numerical values for many reported percentages and counts not given in text; code repository not inspected; details of Mustache implementation adaptation not fully specified</li>
+</ul>
+<h2>Reviewer</h2>
+<ul>
+<li>
+<p><strong>Overall assessment</strong> The manuscript addresses a relevant and potentially impactful question in chromatin loop detection, namely the choice of background distribution in the scale-space approach implemented by Mustache. The core observation that the Weibull distribution fits background DoG responses better than the exponential distribution is plausible and worth investigating. However, the manuscript as presented has several technical gaps that prevent full evaluation of the claims. The lack of figures and supplementary materials, incomplete methodological details, and some inconsistencies in the text make it difficult to assess the robustness of the results. The biological validation is reasonable but not comprehensive. The work is likely of interest to the computational genomics community, but the current evidence does not fully establish that the Weibull background is universally superior.</p>
+</li>
+<li>
+<p><strong>Who would be interested in the results, and why</strong> Computational biologists and bioinformaticians working on 3D genome organization, specifically those developing or using Hi-C analysis tools. The results are also relevant to researchers applying loop calling methods in their studies, as the choice of background model could affect the set of loops identified. The paper may also interest method developers working on scale-space approaches in other imaging or signal processing contexts.</p>
+</li>
+<li>
+<p><strong>Major strengths</strong>
+  1. The question is well-motivated and addresses a specific, testable limitation of a widely used tool (Mustache).
+  2. The approach of keeping the detection algorithm fixed while changing only the background model is a clean experimental design that isolates the effect of the distribution choice.
+  3. Multiple validation strategies are employed, including APA, CTCF/Cohesin overlap, and comparison with orthogonal interaction capture methods.
+  4. The software is made available, which facilitates reproducibility and further testing by the community.</p>
+</li>
+<li>
+<p><strong>Major Concerns</strong></p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-M1</p>
+</li>
+<li><strong>Severity</strong> Major</li>
+<li><strong>Blocking</strong> Yes</li>
+<li><strong>Axis</strong> Technical soundness</li>
+<li><strong>Claim pointer</strong> "We found that the Weibull distribution describes the local background DoC responses the best with the least average Residual Sum of Squares (RSS) value followed by the exponential distribution"</li>
+<li><strong>Evidence pointer</strong> Figure 1, Supplementary Table S1</li>
+<li><strong>Concern</strong> The manuscript reports that the Weibull distribution fits best based on RSS, AIC, and Anderson-Darling statistics, but the actual figures and supplementary tables are not provided in the submitted material. Without seeing the distribution fits, the magnitude of differences, or the variability across local regions, it is impossible to assess whether the improvement is substantial or marginal. Furthermore, the text states that "the averaged RSS analysis" was used, but no details are given on how many local regions were tested, how representative they are, or whether the improvement is consistent across regions or driven by a subset.</li>
+<li><strong>Why it matters</strong> The entire premise of the paper rests on the claim that the Weibull distribution is a better background model. If the improvement is marginal or inconsistent, the subsequent claims about improved loop detection are weakened. The reader needs to see the actual fit comparisons to judge the significance of the finding.</li>
+<li>
+<p><strong>Resolution test</strong> Provide the figures and supplementary tables, including quantitative summaries of RSS, AIC, and Anderson-Darling statistics across all tested regions, with measures of variability. Show representative examples of fits for each distribution.</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-M2</p>
+</li>
+<li><strong>Severity</strong> Major</li>
+<li><strong>Blocking</strong> Yes</li>
+<li><strong>Axis</strong> Technical soundness</li>
+<li><strong>Claim pointer</strong> "In GM13078 cell line, adopting exponential background distribution yielded 16,350 loops... switching to the Weibull distribution uncovered 23,159 loops, out of which 7,405 loops were unique to the Weibull distribution and 15,754 common with the exponential background"</li>
+<li><strong>Evidence pointer</strong> Figure 2</li>
+<li><strong>Concern</strong> The manuscript reports specific loop counts but does not provide the actual Venn diagrams or bar plots referenced as Figure 2. More critically, the text does not explain how the significance threshold was applied when switching from exponential to Weibull. The FDR correction procedure is mentioned, but it is unclear whether the same raw p-value threshold, the same FDR threshold, or the same number of loops was used for both distributions. If the thresholding approach differs, the comparison may not be fair. Additionally, the statement "We also verified that none of the loops unique to the Weibull distribution overlapped with the loops reported in one of the earliest results of detection of chromatin loops using the tool HICCUPS" is confusing, as it seems to contradict the later statement that the Weibull background found 3,321 previously unreported loops while recovering 9,538 of 10,089 exponential loops. The relationship between the HICCUPS comparison and the exponential/Weibull comparison needs clarification.</li>
+<li><strong>Why it matters</strong> The claim of uncovering thousands of new loops is central to the paper. If the thresholding is not comparable, the additional loops may simply be an artifact of a more lenient threshold. The HICCUPS comparison is also unclear and could confuse readers about the actual novelty of the findings.</li>
+<li>
+<p><strong>Resolution test</strong> Clarify the thresholding procedure for both distributions. Provide the actual Figure 2 with Venn diagrams and APA plots. Explain the HICCUPS comparison more clearly, specifying whether the 3,321 loops are those not found by either HICCUPS or exponential background, and how the overlap was defined.</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-M3</p>
+</li>
+<li><strong>Severity</strong> Major</li>
+<li><strong>Blocking</strong> No</li>
+<li><strong>Axis</strong> Reproducibility</li>
+<li><strong>Claim pointer</strong> "We used the blob detection algorithm directly from Mustache... We adapted the code from Mustache and modified it to allow the choice of Weibull or exponential distribution as the background model"</li>
+<li><strong>Evidence pointer</strong> Methods section, Data availability statement</li>
+<li><strong>Concern</strong> The Methods section states that the blob detection algorithm from Mustache was used directly, but the description of how the Weibull distribution was integrated is incomplete. Specifically, the manuscript does not explain how the Weibull parameters are estimated for each local region, whether the same estimation procedure (minimizing RSS) is used for both distributions, or how the p-value calculation differs between the two models. The reference to the "distfit" package is helpful, but the exact fitting procedure and any differences from the Mustache implementation are not described. Additionally, the code is said to be available on GitHub, but the repository was not inspected as part of this review.</li>
+<li><strong>Why it matters</strong> For the results to be reproducible and for other researchers to adopt the Weibull background, the methodological details must be complete. If the implementation has any subtle differences from Mustache beyond the distribution choice, the comparison may not be clean.</li>
+<li>
+<p><strong>Resolution test</strong> Provide a detailed description of the Weibull fitting procedure, including parameter estimation, p-value calculation, and any modifications to the Mustache code. Ensure the GitHub repository contains clear documentation and is publicly accessible.</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-M4</p>
+</li>
+<li><strong>Severity</strong> Major</li>
+<li><strong>Blocking</strong> No</li>
+<li><strong>Axis</strong> Statistical rigor</li>
+<li><strong>Claim pointer</strong> "The APA scores were comparable for both the background distributions and like previously reported APA scores for chromatin loops by other methods"</li>
+<li><strong>Evidence pointer</strong> Figure 2, Figure 3, Supplementary Figures S1–S4</li>
+<li><strong>Concern</strong> The manuscript reports APA scores as a measure of enrichment but does not provide the actual numerical values or statistical comparisons between the exponential and Weibull unique loop sets. The text states that the Weibull-unique loops show "sharper enrichment" and "slightly higher APA score," but no statistical test is reported to determine whether these differences are significant. Furthermore, the APA analysis is performed on a 21×21 window, but the choice of window size and the handling of distance-dependent background are not discussed.</li>
+<li><strong>Why it matters</strong> The claim that Weibull-unique loops are supported by enrichment relies on the APA analysis. Without statistical comparison, the reader cannot determine whether the observed differences are meaningful or within the range of noise.</li>
+<li>
+<p><strong>Resolution test</strong> Report the numerical APA scores for each loop set, with appropriate statistical tests (e.g., permutation test or bootstrap) comparing the distributions. Provide details on the APA window size selection and any normalization procedures.</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-M5</p>
+</li>
+<li><strong>Severity</strong> Major</li>
+<li><strong>Blocking</strong> No</li>
+<li><strong>Axis</strong> Biological validation</li>
+<li><strong>Claim pointer</strong> "High percentage of the detected loops using both background models were found to overlap with CTCF peaks... The loops which were unique to the Weibull distribution showed 88% and 85% overlap with CTCF peaks in GM13078, and K562 lines, respectively"</li>
+<li><strong>Evidence pointer</strong> Results section, no specific figure or table referenced</li>
+<li><strong>Concern</strong> The manuscript reports high overlap percentages with CTCF and Cohesin binding, but the analysis is described only in text without a dedicated figure or table. The text does not specify how the overlap was defined (e.g., fraction of loops with at least one anchor overlapping a peak, or both anchors), how the background expectation was calculated, or whether the overlap is significantly higher than expected by chance. The comparison with CHIA-PET and HiChIP data is also presented without quantitative details or statistical assessment.</li>
+<li><strong>Why it matters</strong> The biological validation is a key component of the claim that the newly discovered loops are real. Without a clear definition of overlap and a comparison to a null expectation, the high percentages may be misleading.</li>
+<li>
+<p><strong>Resolution test</strong> Provide a dedicated figure or table showing the overlap analysis, with clear definitions of overlap criteria, background expectations, and statistical significance. Include the CHIA-PET and HiChIP comparisons with quantitative results.</p>
+</li>
+<li>
+<p><strong>Minor Comments</strong></p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-m1</p>
+</li>
+<li><strong>Severity</strong> Minor</li>
+<li><strong>Axis</strong> Clarity</li>
+<li><strong>Affected element</strong> Abstract</li>
+<li><strong>Evidence pointer</strong> Abstract</li>
+<li><strong>Issue</strong> The abstract states "Previously uncovered loops (in the order of thousands) can be detected with the new background model" but does not specify the total number of loops detected or the proportion that are new. The phrase "in the order of thousands" is vague.</li>
+<li>
+<p><strong>Required correction</strong> Provide specific numbers in the abstract, e.g., "7,405 additional loops in GM13078 and 2,770 in K562."</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-m2</p>
+</li>
+<li><strong>Severity</strong> Minor</li>
+<li><strong>Axis</strong> Consistency</li>
+<li><strong>Affected element</strong> Results section, Discussion section</li>
+<li><strong>Evidence pointer</strong> Results, Discussion</li>
+<li><strong>Issue</strong> The manuscript uses "Mustache" and "MUSTACHE" interchangeably. The original tool is published as "Mustache" and should be referred to consistently.</li>
+<li>
+<p><strong>Required correction</strong> Use a consistent capitalization throughout the manuscript.</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-m3</p>
+</li>
+<li><strong>Severity</strong> Minor</li>
+<li><strong>Axis</strong> Completeness</li>
+<li><strong>Affected element</strong> Methods section</li>
+<li><strong>Evidence pointer</strong> Methods, Data availability</li>
+<li><strong>Issue</strong> The Methods section mentions "the Hi-C contact map is divided into smaller regions" but does not specify the size of these regions or how they are defined. This is relevant for reproducibility.</li>
+<li>
+<p><strong>Required correction</strong> Provide the region size and any overlap or sliding window parameters used.</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-m4</p>
+</li>
+<li><strong>Severity</strong> Minor</li>
+<li><strong>Axis</strong> Statistical reporting</li>
+<li><strong>Affected element</strong> Results section</li>
+<li><strong>Evidence pointer</strong> Results, "Chromatin loops show significant overlap with features involved in loop formation"</li>
+<li><strong>Issue</strong> The text reports percentages of overlap with CTCF and Cohesin but does not report the number of loops in each category (e.g., total loops, unique loops) alongside the percentages.</li>
+<li>
+<p><strong>Required correction</strong> Report the absolute numbers alongside percentages for all overlap analyses.</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-m5</p>
+</li>
+<li><strong>Severity</strong> Minor</li>
+<li><strong>Axis</strong> Interpretation</li>
+<li><strong>Affected element</strong> Discussion section</li>
+<li><strong>Evidence pointer</strong> Discussion</li>
+<li><strong>Issue</strong> The Discussion states "The loops unique to the exponential background are recommended not be completely discarded since they were also supported by chromatin features even though they had lower APA enrichment score." This is a reasonable suggestion, but the manuscript does not provide a clear framework for how users should integrate or prioritize loops from different background models.</li>
+<li>
+<p><strong>Required correction</strong> Provide a practical recommendation or decision tree for users of WLoops, e.g., which loop set to use as primary and which as supplementary.</p>
+</li>
+<li>
+<p><strong>Technical failings that need to be addressed before the case is established</strong></p>
+</li>
+<li>R1-M1: The core claim of Weibull being a better fit is not verifiable without the actual figures and quantitative comparisons.</li>
+<li>R1-M2: The thresholding procedure for comparing loop sets between distributions is unclear, which could invalidate the claim of uncovering new loops.</li>
+<li>R1-M3: The implementation details of the Weibull integration are incomplete, affecting reproducibility.</li>
+<li>R1-M4: The APA analysis lacks statistical comparison between loop sets.</li>
+<li>
+<p>R1-M5: The biological validation lacks clear definitions and statistical assessment.</p>
+</li>
+<li>
+<p><strong>Assessment against Nature-style criteria</strong></p>
+</li>
+<li><strong>Originality</strong>: Moderate. The idea of testing alternative background distributions in scale-space Hi-C analysis is a reasonable incremental contribution, but it is not conceptually novel. The manuscript does not introduce a new algorithm or a new biological insight, but rather a modification to an existing tool.</li>
+<li><strong>Scientific importance</strong>: Moderate. The results could be useful for the community, as they suggest that a simple change in background model can uncover additional loops. However, the broader biological significance of these additional loops is not deeply explored.</li>
+<li><strong>Interdisciplinary readership</strong>: Limited. The manuscript is primarily of interest to computational biologists working on Hi-C analysis. It is unlikely to attract readers from outside this niche.</li>
+<li><strong>Technical soundness</strong>: Currently insufficient. The main technical claims are not fully supported by the provided evidence, and several methodological details are missing.</li>
+<li>
+<p><strong>Readability for nonspecialists</strong>: Acceptable. The manuscript is generally well-written and the concepts are explained clearly, but some parts (e.g., the description of the Weibull fitting) may be challenging for readers without a statistical background.</p>
+</li>
+<li>
+<p><strong>Recommendation posture</strong> Currently not established from the provided evidence. The manuscript addresses a relevant question and the preliminary results are suggestive, but the missing figures, incomplete methodological details, and unclear statistical comparisons prevent a full evaluation. The authors should be encouraged to resubmit after addressing the major concerns, particularly providing the actual data and clarifying the thresholding and statistical procedures.</p>
+</li>
+</ul>
+<h2>Risk / unsupported claims</h2>
+<ul>
+<li>The claim that the Weibull distribution is the "optimal" background model is not supported by the evidence presented, as only four distributions were tested and the comparison is not fully shown.</li>
+<li>The claim that "previously uncovered loops (in the order of thousands)" are detected is not fully supported without clarifying the thresholding procedure and showing the actual loop counts.</li>
+<li>The claim that the newly detected loops have "strong biological evidence" is based on overlap analyses that are not fully described or statistically assessed.</li>
+<li>The statement that "the Weibull background has 2 to 3 times more unique loops than the exponential distribution" in the supplementary analyses is not verifiable without the supplementary figures.</li>
+<li>The claim that the results "may have biological relevance" is speculative and not directly tested in this manuscript.</li>
+</ul></div>
+  </section>
+  
+</article>
+</main>
+</body>
+</html>

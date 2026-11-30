@@ -1,0 +1,112 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.11.24.768880",
+  "title": "Transcriptional activation forms insulation boundaries through cohesin-independent decompaction and cohesin-dependent barrier formation",
+  "doi": "10.64898/2026.11.24.768880",
+  "abstract": "How 3D genome structure regulates transcription has been intensely studied, but how transcription regulates 3D genome structure remains poorly understood. To elucidate this relationship, we integrate Region Capture Micro-C and simultaneous live-cell imaging of CTCF chromatin looping and inducible nascent transcription at the Fbn2 locus with 3D polymer modeling and perturbation experiments. We find that transcription activation induces cohesin-independent insulation boundary formation at the Fbn2 promoter, locus decompaction, and faster chromatin dynamics. We also show that transcriptional bursts interfere with CTCF loop formation in living cells. Using 3D polymer modeling to distinguish plausible mechanistic models, we find that transcription-induced gene body decompaction can explain increased mobility and cohesin-independent insulation, while a polymerase-associated barrier to loop extrusion can explain transcription-linked looping changes. Together, these results reveal cohesin-dependent and -independent mechanisms through which transcription can establish insulation and regulate 3D genome structure.",
+  "authors": [
+    "Drayton JA",
+    "Jha A",
+    "Toppen J",
+    "Manley S",
+    "Hansen AS"
+  ],
+  "published_date": "2026-11-25",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768880",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.11.24.768880.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"CTCF\")",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1378175",
+    "raw_record": {
+      "id": "PPR1378175",
+      "source": "PPR",
+      "doi": "10.64898/2026.11.24.768880",
+      "title": "Transcriptional activation forms insulation boundaries through cohesin-independent decompaction and cohesin-dependent barrier formation",
+      "authorString": "Drayton JA, Jha A, Toppen J, Manley S, Hansen AS.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Drayton JA",
+            "lastName": "Drayton",
+            "firstName": "Jamie Anne",
+            "initials": "JA"
+          },
+          {
+            "fullName": "Jha A",
+            "lastName": "Jha",
+            "firstName": "Asmita",
+            "initials": "A"
+          },
+          {
+            "fullName": "Toppen J",
+            "lastName": "Toppen",
+            "firstName": "Jack",
+            "initials": "J"
+          },
+          {
+            "fullName": "Manley S",
+            "lastName": "Manley",
+            "firstName": "Sean",
+            "initials": "S"
+          },
+          {
+            "fullName": "Hansen AS",
+            "lastName": "Hansen",
+            "firstName": "Anders",
+            "initials": "AS"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "How 3D genome structure regulates transcription has been intensely studied, but how transcription regulates 3D genome structure remains poorly understood. To elucidate this relationship, we integrate Region Capture Micro-C and simultaneous live-cell imaging of CTCF chromatin looping and inducible nascent transcription at the Fbn2 locus with 3D polymer modeling and perturbation experiments. We find that transcription activation induces cohesin-independent insulation boundary formation at the Fbn2 promoter, locus decompaction, and faster chromatin dynamics. We also show that transcriptional bursts interfere with CTCF loop formation in living cells. Using 3D polymer modeling to distinguish plausible mechanistic models, we find that transcription-induced gene body decompaction can explain increased mobility and cohesin-independent insulation, while a polymerase-associated barrier to loop extrusion can explain transcription-linked looping changes. Together, these results reveal cohesin-dependent and -independent mechanisms through which transcription can establish insulation and regulate 3D genome structure.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.11.24.768880"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "N",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-11-26",
+      "firstPublicationDate": "2026-11-25",
+      "firstIndexDate": "2026-11-26",
+      "hasEvaluations": "N"
+    }
+  }
+}
