@@ -1,0 +1,314 @@
+{
+  "identity": {
+    "pmid": "43131195",
+    "doi": "10.1371/journal.pgen.1012394",
+    "title": "DeHierTAD: A novel algorithm for decoding deeply hierarchical TADs using Hi-C data."
+  },
+  "content": {
+    "abstract": "Understanding the hierarchical organization of Topologically Associating Domains (TADs) is crucial for deciphering genome regulation. However, accurately resolving deeply nested TAD structures and elucidating the underlying regulatory mechanisms remain significant challenges. To address this, we present DeHierTAD, a robust algorithm that employs a hierarchical iterative strategy to decode complex TAD architectures and output TAD hierarchy from Hi-C contact matrices in a single run. Applying DeHierTAD to the human genome across six cell lines, we identified 21,811-24,210 TADs reaching up to 14 hierarchical levels. The biological fidelity of these boundaries was rigorously validated by distinct epigenetic signal enrichment, further revealing that CTCF dependency dynamically transitions across different hierarchical levels. Notably, DeHierTAD identified highly nested TADs (level >/= 8) across multiple cell types, most of which exhibited low gene expression, whereas a subset showed higher chromatin accessibility and gene expression. These findings highlight the functional heterogeneity of highly nested TADs and underscore the complex interplay between TAD hierarchy, chromatin accessibility, and transcriptional activity. While benchmarking against 33 TAD callers via TADShop confirms DeHierTAD's stable performance across multiple metrics, further comparisons with four specific methods show that it maintains competitive performance while resolving deeper TAD hierarchies in several datasets. By advancing the computational detection of hierarchical chromatin domains, our study implies the interplay between intricate multi-level organization and regulatory functions, providing fresh perspectives on the functional heterogeneity embedded within the three-dimensional genome.",
+    "keywords": [],
+    "mesh_terms": [
+      "Humans",
+      "*Algorithms",
+      "*Chromatin/genetics",
+      "Genome, Human/genetics",
+      "CCCTC-Binding Factor/genetics",
+      "Epigenesis, Genetic",
+      "Cell Line",
+      "Chromatin Assembly and Disassembly/genetics",
+      "Gene Expression Regulation"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Li, Zihan",
+        "Ba, Teer",
+        "Chai, Lu",
+        "Gao, Jie",
+        "Guo, Tinghe",
+        "Zhuang, Yushuo",
+        "Liu, Junjie",
+        "Zuo, Yongchun",
+        "Zhang, Lirong"
+      ],
+      "short_names": [
+        "Li Z",
+        "Ba T",
+        "Chai L",
+        "Gao J",
+        "Guo T",
+        "Zhuang Y",
+        "Liu J",
+        "Zuo Y",
+        "Zhang L"
+      ],
+      "auids": [
+        "ORCID: 0009-0008-2926-9579",
+        "ORCID: 0000-0001-5366-4837"
+      ],
+      "affiliations": [
+        "Inner Mongolia Key Laboratory of Biophysics and Bioinformatics, Inner Mongolia University, Hohhot, China.",
+        "School of Physical Science and Technology, Inner Mongolia University, Hohhot, China.",
+        "Inner Mongolia Key Laboratory of Biophysics and Bioinformatics, Inner Mongolia University, Hohhot, China.",
+        "School of Physical Science and Technology, Inner Mongolia University, Hohhot, China.",
+        "Inner Mongolia Key Laboratory of Biophysics and Bioinformatics, Inner Mongolia University, Hohhot, China.",
+        "School of Physical Science and Technology, Inner Mongolia University, Hohhot, China.",
+        "Inner Mongolia Key Laboratory of Biophysics and Bioinformatics, Inner Mongolia University, Hohhot, China.",
+        "School of Physical Science and Technology, Inner Mongolia University, Hohhot, China.",
+        "Inner Mongolia Key Laboratory of Biophysics and Bioinformatics, Inner Mongolia University, Hohhot, China.",
+        "School of Physical Science and Technology, Inner Mongolia University, Hohhot, China.",
+        "Inner Mongolia Key Laboratory of Biophysics and Bioinformatics, Inner Mongolia University, Hohhot, China.",
+        "School of Physical Science and Technology, Inner Mongolia University, Hohhot, China.",
+        "Inner Mongolia Key Laboratory of Biophysics and Bioinformatics, Inner Mongolia University, Hohhot, China.",
+        "School of Physical Science and Technology, Inner Mongolia University, Hohhot, China.",
+        "Inner Mongolia Key Laboratory of Biophysics and Bioinformatics, Inner Mongolia University, Hohhot, China.",
+        "State Key Laboratory of Reproductive Regulation and Breeding of Grassland Livestock, Institutes of Biomedical Sciences, College of Life Sciences, Inner Mongolia University, Hohhot, China.",
+        "Inner Mongolia Key Laboratory of Biophysics and Bioinformatics, Inner Mongolia University, Hohhot, China.",
+        "School of Physical Science and Technology, Inner Mongolia University, Hohhot, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Li, Zihan",
+        "short_name": "Li Z",
+        "identifiers": [],
+        "affiliations": [
+          "Inner Mongolia Key Laboratory of Biophysics and Bioinformatics, Inner Mongolia University, Hohhot, China.",
+          "School of Physical Science and Technology, Inner Mongolia University, Hohhot, China."
+        ]
+      },
+      {
+        "full_name": "Ba, Teer",
+        "short_name": "Ba T",
+        "identifiers": [
+          "0009-0008-2926-9579"
+        ],
+        "affiliations": [
+          "Inner Mongolia Key Laboratory of Biophysics and Bioinformatics, Inner Mongolia University, Hohhot, China.",
+          "School of Physical Science and Technology, Inner Mongolia University, Hohhot, China."
+        ]
+      },
+      {
+        "full_name": "Chai, Lu",
+        "short_name": "Chai L",
+        "identifiers": [],
+        "affiliations": [
+          "Inner Mongolia Key Laboratory of Biophysics and Bioinformatics, Inner Mongolia University, Hohhot, China.",
+          "School of Physical Science and Technology, Inner Mongolia University, Hohhot, China."
+        ]
+      },
+      {
+        "full_name": "Gao, Jie",
+        "short_name": "Gao J",
+        "identifiers": [],
+        "affiliations": [
+          "Inner Mongolia Key Laboratory of Biophysics and Bioinformatics, Inner Mongolia University, Hohhot, China.",
+          "School of Physical Science and Technology, Inner Mongolia University, Hohhot, China."
+        ]
+      },
+      {
+        "full_name": "Guo, Tinghe",
+        "short_name": "Guo T",
+        "identifiers": [],
+        "affiliations": [
+          "Inner Mongolia Key Laboratory of Biophysics and Bioinformatics, Inner Mongolia University, Hohhot, China.",
+          "School of Physical Science and Technology, Inner Mongolia University, Hohhot, China."
+        ]
+      },
+      {
+        "full_name": "Zhuang, Yushuo",
+        "short_name": "Zhuang Y",
+        "identifiers": [],
+        "affiliations": [
+          "Inner Mongolia Key Laboratory of Biophysics and Bioinformatics, Inner Mongolia University, Hohhot, China.",
+          "School of Physical Science and Technology, Inner Mongolia University, Hohhot, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Junjie",
+        "short_name": "Liu J",
+        "identifiers": [],
+        "affiliations": [
+          "Inner Mongolia Key Laboratory of Biophysics and Bioinformatics, Inner Mongolia University, Hohhot, China.",
+          "School of Physical Science and Technology, Inner Mongolia University, Hohhot, China."
+        ]
+      },
+      {
+        "full_name": "Zuo, Yongchun",
+        "short_name": "Zuo Y",
+        "identifiers": [],
+        "affiliations": [
+          "Inner Mongolia Key Laboratory of Biophysics and Bioinformatics, Inner Mongolia University, Hohhot, China.",
+          "State Key Laboratory of Reproductive Regulation and Breeding of Grassland Livestock, Institutes of Biomedical Sciences, College of Life Sciences, Inner Mongolia University, Hohhot, China."
+        ]
+      },
+      {
+        "full_name": "Zhang, Lirong",
+        "short_name": "Zhang L",
+        "identifiers": [
+          "0000-0001-5366-4837"
+        ],
+        "affiliations": [
+          "Inner Mongolia Key Laboratory of Biophysics and Bioinformatics, Inner Mongolia University, Hohhot, China.",
+          "School of Physical Science and Technology, Inner Mongolia University, Hohhot, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "PLoS genetics"
+    ],
+    "journal_abbrev": [
+      "PLoS Genet"
+    ],
+    "pub_date": "2026 Dec",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/03 17:38",
+    "fetched_at": "2026-12-07 09:54:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43131195",
+      "42475469",
+      "35413815",
+      "26315910",
+      "32689928",
+      "35104223",
+      "38449288",
+      "40097199",
+      "39727192",
+      "33545030",
+      "39457417",
+      "42144428",
+      "38935071",
+      "34415530",
+      "28057745",
+      "36609218",
+      "33838653",
+      "38782890",
+      "41579554",
+      "28742097",
+      "36894325",
+      "40131313",
+      "40866611",
+      "35639502",
+      "42650125",
+      "26150425",
+      "38502563",
+      "42665445",
+      "42602395",
+      "42068378",
+      "31847870",
+      "40390127",
+      "39008525",
+      "42106409",
+      "30086749",
+      "39638559",
+      "37162225",
+      "33494803",
+      "40666074",
+      "32083658",
+      "33284803",
+      "35725901",
+      "40597210",
+      "33407087",
+      "40063813",
+      "35090532",
+      "28977529",
+      "41904395",
+      "39999165",
+      "41910071",
+      "35741810",
+      "42847540",
+      "38218905",
+      "30871473",
+      "29137603",
+      "34749781",
+      "29914971",
+      "32968472",
+      "40375066",
+      "33897976",
+      "29335803",
+      "40235997",
+      "41446082",
+      "43060517",
+      "36333787",
+      "37254161",
+      "35181793",
+      "39190242",
+      "26748519",
+      "30157915",
+      "26518482",
+      "31881832",
+      "40764590",
+      "39047029",
+      "25274727",
+      "37302180",
+      "37139561",
+      "35867573",
+      "30260021",
+      "41366351",
+      "43108472",
+      "42334155",
+      "41257569",
+      "41983545",
+      "34217222",
+      "42602397",
+      "41430607",
+      "41726976",
+      "38062027",
+      "30526631",
+      "33724986",
+      "42893948",
+      "25409831",
+      "29503869",
+      "40391535",
+      "42468531",
+      "36201625",
+      "29416042",
+      "40384625",
+      "42465397"
+    ],
+    "review": [
+      "43131195",
+      "40666074",
+      "41910071",
+      "39190242",
+      "30157915",
+      "37302180"
+    ],
+    "pmc": [
+      "13832998"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://dx.plos.org/10.1371/journal.pgen.1012394",
+        "provider": "Public Library of Science",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43131195/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

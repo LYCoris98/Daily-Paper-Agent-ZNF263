@@ -1,0 +1,295 @@
+{
+  "identity": {
+    "pmid": "43116732",
+    "doi": "10.1038/s41598-026-68545-z",
+    "title": "Transient topological entanglement of chromatin fiber in human cells during interphase."
+  },
+  "content": {
+    "abstract": "Topological entanglement of the chromatin polymer may influence its three-dimensional organization in ways that are not captured by pairwise chromatin contacts. We propose a practical method for detecting linking between Cohesin-mediated chromatin loops based on pairwise interaction data from ChIA-PET experiments. Our algorithm analyzes chromatin interaction networks and detects complete graph (K(6)) graph minors that guarantee linking of the corresponding chromatin interaction graph. This implies the presence of linked chromatin loops provided that the interactions required to realize the minor coexist in a cell. We applied our algorithm to in situ ChIA-PET datasets from the GM12878, H1-hESC, HFFc6, and WTC11 cell lines, as well as to long-read ChIA-PET data for GM12878, with analyses performed separately for individual chromatin contact domains (CCDs). We found that 1-17% of CCDs contain K(6) minors, indicating potential linking. In GM12878, linked CCDs are enriched for multiplex ChIA-Drop interactions, 63% of which support the simultaneous spatial proximity of at least four loci. Loop extrusion simulations show an increased propensity for link formation in linked CCDs. Finally, linked CCDs are enriched at compartment boundaries and exhibit distinct compartment organization, lower CTCF occupancy, and slightly later replication timing.",
+    "keywords": [
+      "Biological techniques",
+      "Computational biology and bioinformatics"
+    ],
+    "mesh_terms": [
+      "Humans",
+      "*Chromatin/metabolism/chemistry/genetics",
+      "*Interphase",
+      "Algorithms",
+      "Cell Line",
+      "Cohesins",
+      "Cell Cycle Proteins/metabolism",
+      "Chromosomal Proteins, Non-Histone/metabolism"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Borodzik, Maciej",
+        "Denkiewicz, Michal",
+        "Spalinski, Krzysztof",
+        "Winnicka-Sztachelska, Kamila",
+        "Pilipczuk, Marcin",
+        "Pilipczuk, Michal",
+        "Ruan, Yijun",
+        "Plewczynski, Dariusz"
+      ],
+      "short_names": [
+        "Borodzik M",
+        "Denkiewicz M",
+        "Spalinski K",
+        "Winnicka-Sztachelska K",
+        "Pilipczuk M",
+        "Pilipczuk M",
+        "Ruan Y",
+        "Plewczynski D"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-3840-7610"
+      ],
+      "affiliations": [
+        "Institute of Mathematics, University of Warsaw, ul. Banacha 2, Warsaw, 02-097 Poland. ROR: https://ror.org/039bjqg32. GRID: grid.12847.38. ISNI: 0000 0004 1937 1290",
+        "Faculty of Mathematics and Information Science, Warsaw University of Technology, Warsaw, Poland. ROR: https://ror.org/00y0xnp53. GRID: grid.1035.7. ISNI: 0000 0000 9921 4842",
+        "Faculty of Mathematics and Information Science, Warsaw University of Technology, Warsaw, Poland. ROR: https://ror.org/00y0xnp53. GRID: grid.1035.7. ISNI: 0000 0000 9921 4842",
+        "Institute of Mathematics, University of Warsaw, ul. Banacha 2, Warsaw, 02-097 Poland. ROR: https://ror.org/039bjqg32. GRID: grid.12847.38. ISNI: 0000 0004 1937 1290",
+        "Centre of New Technologies, University of Warsaw, ul. Banacha 2c, Warsaw, 02-097 Poland. ROR: https://ror.org/039bjqg32. GRID: grid.12847.38. ISNI: 0000 0004 1937 1290",
+        "Institute of Informatics, University of Warsaw, ul. Banacha 2, Warsaw, 02-097 Poland. ROR: https://ror.org/039bjqg32. GRID: grid.12847.38. ISNI: 0000 0004 1937 1290",
+        "Institute of Informatics, University of Warsaw, ul. Banacha 2, Warsaw, 02-097 Poland. ROR: https://ror.org/039bjqg32. GRID: grid.12847.38. ISNI: 0000 0004 1937 1290",
+        "Life Sciences Institute, Zhejiang University, Hangzhou, Zhejiang Province P. R. China. ROR: https://ror.org/00a2xv884. GRID: grid.13402.34. ISNI: 0000 0004 1759 700X",
+        "Faculty of Mathematics and Information Science, Warsaw University of Technology, Warsaw, Poland. ROR: https://ror.org/00y0xnp53. GRID: grid.1035.7. ISNI: 0000 0000 9921 4842",
+        "Centre of New Technologies, University of Warsaw, ul. Banacha 2c, Warsaw, 02-097 Poland. ROR: https://ror.org/039bjqg32. GRID: grid.12847.38. ISNI: 0000 0004 1937 1290"
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Borodzik, Maciej",
+        "short_name": "Borodzik M",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Mathematics, University of Warsaw, ul. Banacha 2, Warsaw, 02-097 Poland."
+        ]
+      },
+      {
+        "full_name": "Denkiewicz, Michał",
+        "short_name": "Denkiewicz M",
+        "identifiers": [],
+        "affiliations": [
+          "Faculty of Mathematics and Information Science, Warsaw University of Technology, Warsaw, Poland."
+        ]
+      },
+      {
+        "full_name": "Spaliński, Krzysztof",
+        "short_name": "Spaliński K",
+        "identifiers": [],
+        "affiliations": [
+          "Faculty of Mathematics and Information Science, Warsaw University of Technology, Warsaw, Poland."
+        ]
+      },
+      {
+        "full_name": "Winnicka-Sztachelska, Kamila",
+        "short_name": "Winnicka-Sztachelska K",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Mathematics, University of Warsaw, ul. Banacha 2, Warsaw, 02-097 Poland.",
+          "Centre of New Technologies, University of Warsaw, ul. Banacha 2c, Warsaw, 02-097 Poland."
+        ]
+      },
+      {
+        "full_name": "Pilipczuk, Marcin",
+        "short_name": "Pilipczuk M",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Informatics, University of Warsaw, ul. Banacha 2, Warsaw, 02-097 Poland."
+        ]
+      },
+      {
+        "full_name": "Pilipczuk, Michał",
+        "short_name": "Pilipczuk M",
+        "identifiers": [],
+        "affiliations": [
+          "Institute of Informatics, University of Warsaw, ul. Banacha 2, Warsaw, 02-097 Poland."
+        ]
+      },
+      {
+        "full_name": "Ruan, Yijun",
+        "short_name": "Ruan Y",
+        "identifiers": [],
+        "affiliations": [
+          "Life Sciences Institute, Zhejiang University, Hangzhou, Zhejiang Province P. R. China."
+        ]
+      },
+      {
+        "full_name": "Plewczynski, Dariusz",
+        "short_name": "Plewczynski D",
+        "identifiers": [
+          "0000-0002-3840-7610"
+        ],
+        "affiliations": [
+          "Faculty of Mathematics and Information Science, Warsaw University of Technology, Warsaw, Poland.",
+          "Centre of New Technologies, University of Warsaw, ul. Banacha 2c, Warsaw, 02-097 Poland."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Scientific reports"
+    ],
+    "journal_abbrev": [
+      "Sci Rep"
+    ],
+    "pub_date": "2026",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/01 11:32",
+    "fetched_at": "2026-12-07 09:54:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43116732",
+      "38753513",
+      "33975635",
+      "34429265",
+      "40011778",
+      "32065581",
+      "38217027",
+      "25299688",
+      "42476989",
+      "38670416",
+      "32728247",
+      "42921657",
+      "41622199",
+      "40374602",
+      "39543681",
+      "41009406",
+      "41111115",
+      "36182691",
+      "42323656",
+      "28467304",
+      "29757144",
+      "25228660",
+      "41984826",
+      "26499245",
+      "42639792",
+      "20133600",
+      "37076620",
+      "41380688",
+      "32631111",
+      "38773126",
+      "18550811",
+      "24335803",
+      "30875678",
+      "22278832",
+      "39093600",
+      "39160275",
+      "40082674",
+      "40181539",
+      "29217591",
+      "38636335",
+      "31177910",
+      "42050930",
+      "40452075",
+      "30733374",
+      "42771525",
+      "22155130",
+      "32396063",
+      "40118039",
+      "34309513",
+      "21159821",
+      "30125668",
+      "30778195",
+      "33170773",
+      "41974991",
+      "30414923",
+      "36897969",
+      "42981188",
+      "41511335",
+      "32680543",
+      "38808662",
+      "26686651",
+      "33574602",
+      "23975099",
+      "33545664",
+      "42464115",
+      "39827577",
+      "31331360",
+      "27210764",
+      "31204999",
+      "26527277",
+      "34321070",
+      "27414788",
+      "32250245",
+      "40208986",
+      "21948239",
+      "39173638",
+      "39566504",
+      "35420890",
+      "38206813",
+      "30865881",
+      "32620890",
+      "35710836",
+      "32067018",
+      "28475897",
+      "29593713",
+      "29695489",
+      "35440598",
+      "31685986",
+      "25081205",
+      "29217590",
+      "36898992",
+      "31937660",
+      "39709822",
+      "38295892",
+      "41111100",
+      "41699137",
+      "36325618",
+      "29967174",
+      "35676475",
+      "40063813"
+    ],
+    "review": [
+      "43116732",
+      "34429265",
+      "32631111",
+      "30875678",
+      "22278832",
+      "38636335",
+      "30733374",
+      "22155130",
+      "40118039",
+      "30125668",
+      "41511335",
+      "33545664",
+      "39827577"
+    ],
+    "pmc": [
+      "13808872"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://doi.org/10.1038/s41598-026-68545-z",
+        "provider": "Nature Publishing Group",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43116732/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

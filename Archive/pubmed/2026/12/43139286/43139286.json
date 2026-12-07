@@ -1,0 +1,324 @@
+{
+  "identity": {
+    "pmid": "43139286",
+    "doi": "10.1016/j.nbd.2026.107704",
+    "title": "Functional variant rs4151680 in 5q31.3 confers major depressive disorder risk by regulating CTCF/SMC3 binding and PCDHA8 expression."
+  },
+  "content": {
+    "abstract": "The pathogenesis of major depressive disorder (MDD) is unknown, and several genome-wide association studies (GWASs) have found associations between the 5q31.3 region and MDD. Here, we identified a functional variant (rs4151680) at 5q31.3 that altered transcription factor (TF) binding. Expression quantitative trait loci (eQTL) analysis showed that rs4151680 was the most significant association with PCDHA8 expression in the human brain. We firstly conducted a series of experiments to validate the regulatory effects of rs4151680, including reporter gene assays, CUT&RUN, CRISPR-Cas9-mediated genome editing, and TF knockdown. We then verified that the gene participates in the pathogenic risk of depression by stereotactic injection of AAV virus to knock down PCDHA8 within the prefrontal cortex of rats. To explore the mechanism of PCDHA8 in MDD, we knocked down PCDHA8 in rat primary neurons to investigate its effects on dendritic spine density, dendritic arborization, and the transcriptome. The results revealed that the MDD risk allele of rs4151680 differentially decreased both transcriptional activity and CTCF/SMC3 binding, thereby reducing PCDHA8 expression. Knockdown of Pcdha8 in rats resulted in depressive-like behaviors. Transcriptomic analysis revealed significant dysregulation of synaptic organization and ion transport pathways. The knockdown of Pcdha8 in rat primary neurons reduced dendritic arborization and spine density. Our findings delineate a mechanistic pathway wherein rs4151680 confers MDD risk by modulating SMC3 binding and PCDHA8 expression, ultimately driving depressive-like phenotypes through defects in synaptic structure and function.",
+    "keywords": [
+      "5q31.3",
+      "Dendritic spines",
+      "Genetics",
+      "Major depressive disorder",
+      "PCDHA8"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Hou, Zhuoliang",
+        "Mu, Changgai",
+        "Cheng, Zhen",
+        "Chen, Rui",
+        "Li, Shiwu",
+        "Wang, Junyang",
+        "Li, Danyang",
+        "Guo, Wenbin",
+        "Luo, Xiongjian",
+        "Liu, Xiaoyun",
+        "Li, Yifan",
+        "Yuan, Yonggui"
+      ],
+      "short_names": [
+        "Hou Z",
+        "Mu C",
+        "Cheng Z",
+        "Chen R",
+        "Li S",
+        "Wang J",
+        "Li D",
+        "Guo W",
+        "Luo X",
+        "Liu X",
+        "Li Y",
+        "Yuan Y"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Department of Psychosomatics and Psychiatry, Zhongda Hospital, School of Medicine, Jiangsu Provincial Key Laboratory of Brain Science and Medicine, Southeast University, Nanjing, Jiangsu 210009, China.",
+        "Department of Psychosomatics and Psychiatry, Zhongda Hospital, School of Medicine, Jiangsu Provincial Key Laboratory of Brain Science and Medicine, Advanced Institute for Life and Health, Southeast University, Nanjing, Jiangsu 210096, China.",
+        "Department of Psychosomatics and Psychiatry, Zhongda Hospital, School of Medicine, Jiangsu Provincial Key Laboratory of Brain Science and Medicine, Southeast University, Nanjing, Jiangsu 210009, China.",
+        "Key Laboratory of Animal Models and Human Disease Mechanisms of the Chinese Academy of Sciences and Yunnan Province, Kunming Institute of Zoology, Chinese Academy of Sciences, Kunming, Yunnan 650201, China.",
+        "Key Laboratory of Animal Models and Human Disease Mechanisms of the Chinese Academy of Sciences and Yunnan Province, Kunming Institute of Zoology, Chinese Academy of Sciences, Kunming, Yunnan 650201, China.",
+        "Department of Human Anatomy, School of Basic Medical Sciences, Zhengzhou University, Zhengzhou, Henan, 450001, China.",
+        "Department of Psychosomatics and Psychiatry, Zhongda Hospital, School of Medicine, Jiangsu Provincial Key Laboratory of Brain Science and Medicine, Advanced Institute for Life and Health, Southeast University, Nanjing, Jiangsu 210096, China.",
+        "Department of Psychiatry, National Clinical Research Center for Mental Disorders, and National Center for Mental Disorders, the Second Xiangya Hospital of Central South University, Changsha. Hunan, 410011, China.",
+        "Department of Psychosomatics and Psychiatry, Zhongda Hospital, School of Medicine, Jiangsu Provincial Key Laboratory of Brain Science and Medicine, Advanced Institute for Life and Health, Southeast University, Nanjing, Jiangsu 210096, China.",
+        "Department of Psychosomatics and Psychiatry, Zhongda Hospital, School of Medicine, Jiangsu Provincial Key Laboratory of Brain Science and Medicine, Southeast University, Nanjing, Jiangsu 210009, China. Electronic address: 1360809788@qq.com.",
+        "Department of Psychosomatics and Psychiatry, Zhongda Hospital, School of Medicine, Jiangsu Provincial Key Laboratory of Brain Science and Medicine, Advanced Institute for Life and Health, Southeast University, Nanjing, Jiangsu 210096, China. Electronic address: liyifan1993@qq.com.",
+        "Department of Psychosomatics and Psychiatry, Zhongda Hospital, School of Medicine, Jiangsu Provincial Key Laboratory of Brain Science and Medicine, Southeast University, Nanjing, Jiangsu 210009, China. Electronic address: 101011406@seu.edu.cn."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Hou, Zhuoliang",
+        "short_name": "Hou Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Psychosomatics and Psychiatry, Zhongda Hospital, School of Medicine, Jiangsu Provincial Key Laboratory of Brain Science and Medicine, Southeast University, Nanjing, Jiangsu 210009, China."
+        ]
+      },
+      {
+        "full_name": "Mu, Changgai",
+        "short_name": "Mu C",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Psychosomatics and Psychiatry, Zhongda Hospital, School of Medicine, Jiangsu Provincial Key Laboratory of Brain Science and Medicine, Advanced Institute for Life and Health, Southeast University, Nanjing, Jiangsu 210096, China."
+        ]
+      },
+      {
+        "full_name": "Cheng, Zhen",
+        "short_name": "Cheng Z",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Psychosomatics and Psychiatry, Zhongda Hospital, School of Medicine, Jiangsu Provincial Key Laboratory of Brain Science and Medicine, Southeast University, Nanjing, Jiangsu 210009, China."
+        ]
+      },
+      {
+        "full_name": "Chen, Rui",
+        "short_name": "Chen R",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Animal Models and Human Disease Mechanisms of the Chinese Academy of Sciences and Yunnan Province, Kunming Institute of Zoology, Chinese Academy of Sciences, Kunming, Yunnan 650201, China."
+        ]
+      },
+      {
+        "full_name": "Li, Shiwu",
+        "short_name": "Li S",
+        "identifiers": [],
+        "affiliations": [
+          "Key Laboratory of Animal Models and Human Disease Mechanisms of the Chinese Academy of Sciences and Yunnan Province, Kunming Institute of Zoology, Chinese Academy of Sciences, Kunming, Yunnan 650201, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Junyang",
+        "short_name": "Wang J",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Human Anatomy, School of Basic Medical Sciences, Zhengzhou University, Zhengzhou, Henan, 450001, China."
+        ]
+      },
+      {
+        "full_name": "Li, Danyang",
+        "short_name": "Li D",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Psychosomatics and Psychiatry, Zhongda Hospital, School of Medicine, Jiangsu Provincial Key Laboratory of Brain Science and Medicine, Advanced Institute for Life and Health, Southeast University, Nanjing, Jiangsu 210096, China."
+        ]
+      },
+      {
+        "full_name": "Guo, Wenbin",
+        "short_name": "Guo W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Psychiatry, National Clinical Research Center for Mental Disorders, and National Center for Mental Disorders, the Second Xiangya Hospital of Central South University, Changsha. Hunan, 410011, China."
+        ]
+      },
+      {
+        "full_name": "Luo, Xiongjian",
+        "short_name": "Luo X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Psychosomatics and Psychiatry, Zhongda Hospital, School of Medicine, Jiangsu Provincial Key Laboratory of Brain Science and Medicine, Advanced Institute for Life and Health, Southeast University, Nanjing, Jiangsu 210096, China."
+        ]
+      },
+      {
+        "full_name": "Liu, Xiaoyun",
+        "short_name": "Liu X",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Psychosomatics and Psychiatry, Zhongda Hospital, School of Medicine, Jiangsu Provincial Key Laboratory of Brain Science and Medicine, Southeast University, Nanjing, Jiangsu 210009, China. Electronic address: 1360809788@qq.com."
+        ]
+      },
+      {
+        "full_name": "Li, Yifan",
+        "short_name": "Li Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Psychosomatics and Psychiatry, Zhongda Hospital, School of Medicine, Jiangsu Provincial Key Laboratory of Brain Science and Medicine, Advanced Institute for Life and Health, Southeast University, Nanjing, Jiangsu 210096, China. Electronic address: liyifan1993@qq.com."
+        ]
+      },
+      {
+        "full_name": "Yuan, Yonggui",
+        "short_name": "Yuan Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Psychosomatics and Psychiatry, Zhongda Hospital, School of Medicine, Jiangsu Provincial Key Laboratory of Brain Science and Medicine, Southeast University, Nanjing, Jiangsu 210009, China. Electronic address: 101011406@seu.edu.cn."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Neurobiology of disease"
+    ],
+    "journal_abbrev": [
+      "Neurobiol Dis"
+    ],
+    "pub_date": "2026 Dec 4",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/04 23:31",
+    "fetched_at": "2026-12-07 09:54:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43139286",
+      "35590387",
+      "40442660",
+      "32214206",
+      "35168626",
+      "34978167",
+      "37452335",
+      "35094059",
+      "32090785",
+      "40382479",
+      "34581804",
+      "42697494",
+      "30449530",
+      "34294677",
+      "27643475",
+      "39950180",
+      "37235790",
+      "40685012",
+      "33483466",
+      "34393704",
+      "31723243",
+      "36056013",
+      "42477639",
+      "34931016",
+      "30771789",
+      "29056226",
+      "32193514",
+      "42579238",
+      "42892769",
+      "22885997",
+      "41956029",
+      "39796169",
+      "32987454",
+      "40301990",
+      "41096822",
+      "35128865",
+      "30771788",
+      "42630054",
+      "37491937",
+      "41796773",
+      "39029669",
+      "40311809",
+      "28990594",
+      "40295477",
+      "41693594",
+      "28284898",
+      "41601671",
+      "38664360",
+      "38553866",
+      "36803612",
+      "33866329",
+      "40764843",
+      "36966195",
+      "42271086",
+      "38663672",
+      "35467532",
+      "27219347",
+      "42529685",
+      "42887658",
+      "28460316",
+      "30716615",
+      "41723432",
+      "41739484",
+      "40225733",
+      "39713769",
+      "24608543",
+      "41073668",
+      "29745862",
+      "41665627",
+      "42202912",
+      "40088626",
+      "42198960",
+      "26519557",
+      "37443018",
+      "38777132",
+      "39276178",
+      "39558356",
+      "42199426",
+      "42763294",
+      "32366953",
+      "42242429",
+      "37321346",
+      "41912493",
+      "25192638",
+      "41825795",
+      "41792457",
+      "39966626",
+      "32723400",
+      "43076960",
+      "25162540",
+      "34161882",
+      "41475557",
+      "34021117",
+      "39214374",
+      "38824563",
+      "39960648",
+      "32563935",
+      "39062507",
+      "27177089",
+      "38858783"
+    ],
+    "review": [
+      "43139286",
+      "27643475",
+      "28990594",
+      "28460316",
+      "41723432",
+      "41739484",
+      "41665627"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://linkinghub.elsevier.com/retrieve/pii/S0969-9961(26)00450-X",
+        "provider": "Elsevier Science",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-1157",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://www.clinicalkey.com/content/playBy/pii?v=S0969-9961(26)00450-X",
+        "provider": "ClinicalKey",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

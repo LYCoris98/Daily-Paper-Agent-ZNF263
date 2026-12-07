@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43131195",
+  "title": "DeHierTAD: A novel algorithm for decoding deeply hierarchical TADs using Hi-C data.",
+  "authors": "Li, Zihan; Ba, Teer; Chai, Lu; Gao, Jie; Guo, Tinghe; Zhuang, Yushuo; Liu, Junjie; Zuo, Yongchun; Zhang, Lirong",
+  "journal": "PLoS genetics",
+  "published_date": "2026-12-03",
+  "window": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "score": 6,
+  "one_liner_zh": "该文提出DeHierTAD算法解码Hi-C数据中的深层层级TAD结构，虽不直接研究cpcdh基因家族，但其层级基因组组织与调控分析可为该家族基因的染色质环境研究提供方法借鉴。",
+  "abstract": "Understanding the hierarchical organization of Topologically Associating Domains (TADs) is crucial for deciphering genome regulation. However, accurately resolving deeply nested TAD structures and elucidating the underlying regulatory mechanisms remain significant challenges. To address this, we present DeHierTAD, a robust algorithm that employs a hierarchical iterative strategy to decode complex TAD architectures and output TAD hierarchy from Hi-C contact matrices in a single run. Applying DeHierTAD to the human genome across six cell lines, we identified 21,811-24,210 TADs reaching up to 14 hierarchical levels. The biological fidelity of these boundaries was rigorously validated by distinct epigenetic signal enrichment, further revealing that CTCF dependency dynamically transitions across different hierarchical levels. Notably, DeHierTAD identified highly nested TADs (level >/= 8) across multiple cell types, most of which exhibited low gene expression, whereas a subset showed higher chromatin accessibility and gene expression. These findings highlight the functional heterogeneity of highly nested TADs and underscore the complex interplay between TAD hierarchy, chromatin accessibility, and transcriptional activity. While benchmarking against 33 TAD callers via TADShop confirms DeHierTAD's stable performance across multiple metrics, further comparisons with four specific methods show that it maintains competitive performance while resolving deeper TAD hierarchies in several datasets. By advancing the computational detection of hierarchical chromatin domains, our study implies the interplay between intricate multi-level organization and regulatory functions, providing fresh perspectives on the functional heterogeneity embedded within the three-dimensional genome.",
+  "abstract_zh": "理解拓扑关联结构域（TADs）的层级组织对于解析基因组调控至关重要。然而，精确解析深度嵌套的TAD结构并阐明其潜在调控机制仍是重大挑战。为此，我们提出了DeHierTAD，一种稳健的算法，采用层级迭代策略来解码复杂的TAD架构，并在单次运行中从Hi-C接触矩阵输出TAD层级。将DeHierTAD应用于六种细胞系的人类基因组，我们识别出21,811-24,210个TAD，层级深度达14级。这些边界的生物学保真度通过不同的表观遗传信号富集得到严格验证，进一步揭示CTCF依赖性在不同层级水平间动态转变。值得注意的是，DeHierTAD在多种细胞类型中识别出高度嵌套的TAD（层级≥8），其中大多数表现出低基因表达，而部分子集则显示较高的染色质可及性和基因表达。这些发现突显了高度嵌套TAD的功能异质性，并强调了TAD层级、染色质可及性和转录活性之间的复杂相互作用。通过TADShop对33种TAD调用器进行基准测试，确认DeHierTAD在多个指标上表现稳定，进一步与四种特定方法的比较显示，它在多个数据集中解析更深层TAD层级的同时保持竞争性性能。通过推进层级染色质域的计算检测，我们的研究暗示了复杂多层次组织与调控功能之间的相互作用，为三维基因组中嵌入的功能异质性提供了新视角。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43131195/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43131195/",
+  "paper_page_path": "papers/pubmed/43131195/index.html"
+}

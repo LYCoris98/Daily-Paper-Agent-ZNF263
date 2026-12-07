@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43119903",
+  "title": "ZBTB7A and ZBTB7B Play Opposing Roles to Rheostat CTCF-Mediated Chromatin Looping.",
+  "authors": "Wei, Hanhan; Bai, Juan; Xu, Chenhuan",
+  "journal": "Genomics, proteomics & bioinformatics",
+  "published_date": "2026-12-01",
+  "window": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "score": 6,
+  "one_liner_zh": "该文研究ZBTB7A和ZBTB7B通过竞争结合位点调控CTCF介导的染色质环，虽不直接涉及cpcdh基因家族，但其转录因子调控染色质结构的机制可借鉴。",
+  "abstract": "The eukaryotic genome folds into a three-dimensional conformation within the cell nucleus. The Cohesin complex and CCCTC-binding factor (CTCF) organize chromatin loop structures by bringing two distal cis regulatory elements into nuclear spatial proximity. How transcription factors (TFs) other than CTCF contribute to chromatin loop formation is largely unknown. Using acute protein degradation technologies, here we show that two paralogous TFs, ZBTB7A and ZBTB7B, compete for occupancy at a set of shared motifs, many of which are juxtaposed with a CTCF motif. Loss of ZBTB7A or ZBTB7B alone turns up or down nearby CTCF occupancy level, respectively. Such competitions converge at the same group of ZBTB7-CTCF motif duos. As a consequence, ZBTB7A and ZBTB7B play opposing roles in tuning CTCF-mediated chromatin looping frequency and nearby gene transcription level. The acute depletion of both ZBTB7A and ZBTB7B neutralizes their opposite effects on CTCF occupancy and chromatin looping. Our results provide a paradigm of how competitions between two paralogous TFs for the same binding sites can serve as rheostats for nearby target protein functions, further indicating that the three-dimensionally wired genome organization is under active homeostatic regulation.",
+  "abstract_zh": "真核基因组在细胞核内折叠成三维构象。Cohesin复合物和CCCTC结合因子（CTCF）通过将两个远端顺式调控元件置于核空间邻近位置来组织染色质环结构。除CTCF外的转录因子（TFs）如何参与染色质环形成，目前 largely 未知。利用急性蛋白降解技术，我们在此表明两个旁系同源转录因子ZBTB7A和ZBTB7B竞争占据一组共享基序，其中许多基序与CTCF基序并列。单独缺失ZBTB7A或ZBTB7B分别上调或下调邻近CTCF占据水平。这种竞争汇聚于同一组ZBTB7-CTCF基序对。因此，ZBTB7A和ZBTB7B在调节CTCF介导的染色质环频率及邻近基因转录水平中发挥相反作用。同时急性耗竭ZBTB7A和ZBTB7B会中和它们对CTCF占据和染色质环的相反效应。我们的结果提供了一个范式，说明两个旁系同源转录因子对同一结合位点的竞争如何充当邻近靶蛋白功能的调节器，进一步表明三维连接的基因组组织处于活跃的稳态调控之下。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43119903/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43119903/",
+  "paper_page_path": "papers/pubmed/43119903/index.html"
+}

@@ -1,0 +1,237 @@
+{
+  "identity": {
+    "pmid": "43119903",
+    "doi": "10.1093/gpbjnl/qzag115",
+    "title": "ZBTB7A and ZBTB7B Play Opposing Roles to Rheostat CTCF-Mediated Chromatin Looping."
+  },
+  "content": {
+    "abstract": "The eukaryotic genome folds into a three-dimensional conformation within the cell nucleus. The Cohesin complex and CCCTC-binding factor (CTCF) organize chromatin loop structures by bringing two distal cis regulatory elements into nuclear spatial proximity. How transcription factors (TFs) other than CTCF contribute to chromatin loop formation is largely unknown. Using acute protein degradation technologies, here we show that two paralogous TFs, ZBTB7A and ZBTB7B, compete for occupancy at a set of shared motifs, many of which are juxtaposed with a CTCF motif. Loss of ZBTB7A or ZBTB7B alone turns up or down nearby CTCF occupancy level, respectively. Such competitions converge at the same group of ZBTB7-CTCF motif duos. As a consequence, ZBTB7A and ZBTB7B play opposing roles in tuning CTCF-mediated chromatin looping frequency and nearby gene transcription level. The acute depletion of both ZBTB7A and ZBTB7B neutralizes their opposite effects on CTCF occupancy and chromatin looping. Our results provide a paradigm of how competitions between two paralogous TFs for the same binding sites can serve as rheostats for nearby target protein functions, further indicating that the three-dimensionally wired genome organization is under active homeostatic regulation.",
+    "keywords": [
+      "CTCF",
+      "Chromatin loop",
+      "Three-dimensional genome",
+      "Transcriptional regulation",
+      "ZBTB7A/ZBTB7B"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wei, Hanhan",
+        "Bai, Juan",
+        "Xu, Chenhuan"
+      ],
+      "short_names": [
+        "Wei H",
+        "Bai J",
+        "Xu C"
+      ],
+      "auids": [
+        "ORCID: 0009-0000-3003-5325",
+        "ORCID: 0009-0007-1516-6141",
+        "ORCID: 0000-0002-3186-494X"
+      ],
+      "affiliations": [
+        "Department of Computational Biology, China National Center for Bioinformation, Beijing 100101, China.",
+        "Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China.",
+        "University of Chinese Academy of Sciences, Beijing 100049, China.",
+        "Department of Computational Biology, China National Center for Bioinformation, Beijing 100101, China.",
+        "Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China.",
+        "Department of Computational Biology, China National Center for Bioinformation, Beijing 100101, China.",
+        "Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China.",
+        "University of Chinese Academy of Sciences, Beijing 100049, China."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wei, Hanhan",
+        "short_name": "Wei H",
+        "identifiers": [
+          "0009-0000-3003-5325"
+        ],
+        "affiliations": [
+          "Department of Computational Biology, China National Center for Bioinformation, Beijing 100101, China.",
+          "Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China.",
+          "University of Chinese Academy of Sciences, Beijing 100049, China."
+        ]
+      },
+      {
+        "full_name": "Bai, Juan",
+        "short_name": "Bai J",
+        "identifiers": [
+          "0009-0007-1516-6141"
+        ],
+        "affiliations": [
+          "Department of Computational Biology, China National Center for Bioinformation, Beijing 100101, China.",
+          "Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China."
+        ]
+      },
+      {
+        "full_name": "Xu, Chenhuan",
+        "short_name": "Xu C",
+        "identifiers": [
+          "0000-0002-3186-494X"
+        ],
+        "affiliations": [
+          "Department of Computational Biology, China National Center for Bioinformation, Beijing 100101, China.",
+          "Beijing Institute of Genomics, Chinese Academy of Sciences, Beijing 100101, China.",
+          "University of Chinese Academy of Sciences, Beijing 100049, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Genomics, proteomics & bioinformatics"
+    ],
+    "journal_abbrev": [
+      "Genomics Proteomics Bioinformatics"
+    ],
+    "pub_date": "2026 Dec 1",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/01 23:32",
+    "fetched_at": "2026-12-07 09:54:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43119903",
+      "32680543",
+      "25081205",
+      "38206813",
+      "31491387",
+      "42925159",
+      "37536339",
+      "33187878",
+      "31127282",
+      "41978381",
+      "29593713",
+      "40874617",
+      "31177910",
+      "25703332",
+      "27004515",
+      "30213272",
+      "28536180",
+      "30086769",
+      "40900123",
+      "36325618",
+      "33594051",
+      "33626344",
+      "33232622",
+      "30039577",
+      "27582050",
+      "36997534",
+      "38745107",
+      "34429148",
+      "31666380",
+      "42065963",
+      "32249388",
+      "28424523",
+      "32286261",
+      "32393311",
+      "33545664",
+      "38643244",
+      "31937660",
+      "24335803",
+      "40374602",
+      "30120652",
+      "32294452",
+      "32933554",
+      "31653198",
+      "22952237",
+      "37000624",
+      "33091336",
+      "41676599",
+      "27569350",
+      "34931241",
+      "35993175",
+      "28137913",
+      "34245617",
+      "35456389",
+      "35710842",
+      "33512425",
+      "35180428",
+      "33255744",
+      "26527277",
+      "43067829",
+      "30717603",
+      "27219007",
+      "19322193",
+      "30948729",
+      "26268681",
+      "22705794",
+      "25299688",
+      "39993185",
+      "37077544",
+      "40490791",
+      "41980771",
+      "29949986",
+      "36011294",
+      "42939444",
+      "39709822",
+      "38408244",
+      "28467304",
+      "39605491",
+      "35691341",
+      "42648476",
+      "30031214",
+      "37602215",
+      "42642479",
+      "32065581",
+      "37813869",
+      "34413016",
+      "37961446",
+      "40806572",
+      "22780989",
+      "42258543",
+      "32631111",
+      "24659782",
+      "42177279",
+      "29561703",
+      "22347474",
+      "20133600",
+      "28475897",
+      "27067545",
+      "30456521",
+      "26045254",
+      "40022213"
+    ],
+    "review": [
+      "43119903",
+      "33187878",
+      "33545664",
+      "22952237",
+      "35993175",
+      "35456389",
+      "36011294",
+      "39709822",
+      "35691341",
+      "30031214",
+      "32631111",
+      "30456521",
+      "26045254"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://academic.oup.com/gpb/article-lookup/doi/10.1093/gpbjnl/qzag115",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

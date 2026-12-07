@@ -2,6 +2,141 @@
   "version": 1,
   "documents": [
     {
+      "id": "pubmed:43142658",
+      "title": "A systematic benchmark of Hi-C enhancement deep learning models reveals discordance between contact-map similarity and 3D genome feature recovery.",
+      "subtitle": "",
+      "url": "/Daily-Paper-Agent-ZNF263/papers/pubmed/43142658/index.html",
+      "meta": [
+        "Mo, Hye-Lim; Ha, Yoon; Rhee, Je-Keun",
+        "Briefings in bioinformatics",
+        "2026-12-06"
+      ],
+      "tags": [],
+      "summary": "该文系统评估Hi-C增强深度学习模型，发现接触图相似度与3D基因组特征恢复不一致，虽不直接涉及cpcdh基因家族，但其方法学框架可借鉴用于评估相关基因家族的结构特征。",
+      "abstract": "Deep learning models for Hi-C matrix enhancement are typically evaluated with contact-map similarity metrics such as the Pearson correlation coefficient (PCC) and structural similarity index (SSIM). Whether these metrics reflect the recovery of biologically meaningful chromatin structure has not been systematically tested. Here we benchmark eight representative models, DeepHiC, DFHiC, HiCARN1, HiCARN2, HiCNN2, HiCPlus, iEnhance, and SRHiC, across eight similarity metrics spanning pixel to whole-map scales, hierarchical three-dimensional (3D) genome features [A/B compartments, topologically associating domains (TADs), and chromatin loops], three cell lines (GM12878, K562, and CH12-LX), and nine sequencing depths (30M to 540M reads), with five subsampling replicates per condition. Similarity metrics ranked the models inconsistently. Most metrics compressed the models into narrow ranges, while SSIM and directionality index correlation separated them widely, and one model reached a PCC above 0.87 while producing TAD directionality essentially uncorrelated with the reference. 3D genomic feature recovery followed a scale-dependent pattern. A/B compartments were recovered above the unenhanced baseline by most models; TAD-scale recovery diverged across models and hierarchical levels. Loop detection separated models most sharply, with F1 from near zero to nearly 0.5. In particular, at the loop scale, most models increased the number of CTCF dual-supported loops, but also expanded single-supported and unsupported loop calls. Beyond the trained depth, the unenhanced baseline surpassed every model in loop F1 at 300M reads and above. Model sizes and computational costs showed no clear relationship with biological recovery. These findings reveal a substantial discordance between contact-map similarity and 3D genome feature recovery. 深度学习模型在Hi-C矩阵增强中的评估通常采用接触图相似性指标，如皮尔逊相关系数（PCC）和结构相似性指数（SSIM）。这些指标是否能反映具有生物学意义的染色质结构的恢复情况，尚未得到系统性测试。在此，我们对八个代表性模型——DeepHiC、DFHiC、HiCARN1、HiCARN2、HiCNN2、HiCPlus、iEnhance和SRHiC——进行了基准测试，涵盖八个相似性指标（从像素级到全图尺度）、层级三维（3D）基因组特征[ A/B区室、拓扑关联域（TADs）和染色质环]、三种细胞系（GM12878、K562和CH12-LX）以及九种测序深度（30M至540M读数），每种条件下有五个子采样重复。相似性指标对模型的排名不一致。大多数指标将模型压缩到狭窄范围内，而SSIM和方向性指数相关性则将其广泛分离，且一个模型的PCC超过0.87，但其产生的TAD方向性与参考几乎不相关。3D基因组特征恢复遵循尺度依赖模式。大多数模型在A/B区室恢复上高于未增强基线；TAD尺度恢复在不同模型和层级水平间存在差异。环检测最能区分模型，F1分数从接近零到接近0.5。特别是在环尺度上，大多数模型增加了CTCF双支持的环数量，但也扩大了单支持和无支持的环调用。超出训练深度后，在300M读数及以上，未增强基线在环F1上超过了所有模型。模型大小和计算成本与生物学恢复之间无明显关系。这些发现揭示了接触图相似性与3D基因组特征恢复之间的显著不一致性。",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "pubmed:43134245",
+      "title": "A Framework for Identifying Determinants of Epigenomic State: Decoding Variable CTCF Occupancy and Contact Frequency.",
+      "subtitle": "",
+      "url": "/Daily-Paper-Agent-ZNF263/papers/pubmed/43134245/index.html",
+      "meta": [
+        "Yang, Yunxiao; Beer, Michael A",
+        "bioRxiv : the preprint server for biology",
+        "2026-12-04"
+      ],
+      "tags": [],
+      "summary": "该文研究CTCF结合位点的可变性及其对染色质结构和基因表达的影响，与cpcdh基因家族无直接关联，但提供了表观遗传调控和基因表达分析的框架，可借鉴其方法。",
+      "abstract": "CTCF binding is essential for delineating topologically associated domains, constraining enhancer-promoter interactions, and controlling gene expression. Many CTCF peaks are bound in all cell-types, but the mechanisms regulating cell-type-specific CTCF occupancy are not fully understood. Here, we present a general framework to comprehensively discover factors driving variable epigenomic state and TF occupancy. We apply this framework to CTCF ChIP-seq binding across hundreds of cell/tissues, and we identify five distinct mechanisms regulating CTCF occupancy. In addition to known mechanisms of DNA methylation and cell-type-specific TF co-binding, we find that the largest set of variable-occupancy sites is modulated by CTCF expression levels. Variable peaks have weaker-affinity, and their occupancy is modulated by either higher CTCF levels or flanking TFs. We evaluate the predictive power on CTCF occupancy in held-out samples. Finally, we show that variable CTCF binding predicts differential contact frequency, chromatin loop structure, and upregulation of gene expression. CTCF结合对于界定拓扑关联结构域、限制增强子-启动子相互作用以及控制基因表达至关重要。许多CTCF峰在所有细胞类型中均被结合，但调控细胞类型特异性CTCF占据的机制尚未完全阐明。在此，我们提出一个通用框架，以全面发现驱动表观基因组状态和转录因子占据变异的因素。我们将此框架应用于跨数百种细胞/组织的CTCF ChIP-seq结合数据，并识别出五种调控CTCF占据的不同机制。除已知的DNA甲基化和细胞类型特异性TF共结合机制外，我们发现最大的一组可变占据位点受CTCF表达水平调控。可变峰具有较弱的亲和力，其占据受较高CTCF水平或侧翼TFs调节。我们在留出样本中评估了对CTCF占据的预测能力。最后，我们表明可变CTCF结合可预测差异接触频率、染色质环结构及基因表达上调。",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "pubmed:43134297",
+      "title": "Nuclear confinement from matrix stiffness drives epigenomic reprogramming of gingival fibroblasts.",
+      "subtitle": "",
+      "url": "/Daily-Paper-Agent-ZNF263/papers/pubmed/43134297/index.html",
+      "meta": [
+        "Makkar, Hardik; Vinayak, Vinayak; Ko, Kang; Wells, Rebecca G; Shenoy, Vivek; Vining, Kyle H",
+        "bioRxiv : the preprint server for biology",
+        "2026-12-04"
+      ],
+      "tags": [],
+      "summary": "该文研究基质刚度对牙龈成纤维细胞核表观遗传重编程的影响，与cpcdh基因家族无直接关联。",
+      "abstract": "Stromal fibroblasts reside in a three-dimensional (3D) extracellular matrix (ECM) that physically confines the cell and its nucleus. Nuclear mechanobiology studies have relied largely on two-dimensional substrates, on which cells spread freely without confinement. Therefore, it remains largely unknown how confinement in 3D stiff tissues regulates the fibroblast epigenome. Healthy human gingiva is characterized by a dense, stiff collagen ECM that undergoes softening in periodontal disease. A reduction in collagen in human gingiva correlated with elevated stromal H3K27 acetylation. In 3D hydrogels with stiffness matched to healthy and diseased gingiva, stiffness-dependent matrix confinement compacted the fibroblast nucleus, folded the nuclear envelope, and maintained low H3K27 acetylation through DNA methyltransferase activity, independently of actomyosin contractility. Stiff-matrix confinement increased DNA methylation at pericentromeric satellite repeats and decreased it at CTCF motifs. A stochastic chromatin model showed that broadening the range of chromatin contacts is sufficient to increase methylation in highly methylated regions and decrease it in less methylated regions, with changes concentrated at methylation-domain boundaries in both the model and the data. Stiff-matrix confinement also reduced CTCF occupancy uniformly across the genome, independent of CTCF expression and local DNA methylation. These changes led to hypomethylation of collagen gene promoter sequences, whereas hypermethylation of the MAP3K14 promoter attenuated non-canonical NF-kappaB inflammatory signaling. These findings establish stiffness-dependent 3D confinement as a physical regulator of the stromal epigenome and inflammatory states and motivate new mechanotherapies that restore tissue stiffness to resolve stromal cell states in chronic inflammatory diseases. 基质成纤维细胞存在于三维（3D）细胞外基质（ECM）中，该基质在物理上限制细胞及其细胞核。核力学生物学研究主要依赖于二维基底，在此类基底上细胞可自由铺展而不受限制。因此，在3D僵硬组织中，限制如何调控成纤维细胞表观基因组仍 largely 未知。健康人牙龈以致密、僵硬的胶原ECM为特征，而在牙周病中该基质发生软化。人牙龈中胶原减少与基质H3K27乙酰化水平升高相关。在与健康和病变牙龈刚度匹配的3D水凝胶中，刚度依赖性基质限制压缩成纤维细胞核，折叠核膜，并通过DNA甲基转移酶活性维持低H3K27乙酰化，此过程不依赖肌动蛋白收缩性。僵硬基质限制增加了着丝粒周围卫星重复序列的DNA甲基化，并降低了CTCF基序处的甲基化。随机染色质模型表明，拓宽染色质接触范围足以在高甲基化区域增加甲基化，在低甲基化区域减少甲基化，且变化集中在甲基化域边界，这在模型和数据中均一致。僵硬基质限制还均匀降低了全基因组的CTCF占据率，此效应不依赖CTCF表达和局部DNA甲基化。这些变化导致胶原基因启动子序列低甲基化，而MAP3K14启动子的高甲基化减弱了非经典NF-kappaB炎症信号传导。这些发现确立了刚度依赖性3D限制作为基质表观基因组和炎症状态的物理调控因子，并推动了新型机械疗法的发展，通过恢复组织刚度以解决慢性炎症疾病中的基质细胞状态。",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "pubmed:43134481",
+      "title": "Transcriptional activation forms insulation boundaries through cohesin-independent decompaction and cohesin-dependent barrier formation.",
+      "subtitle": "",
+      "url": "/Daily-Paper-Agent-ZNF263/papers/pubmed/43134481/index.html",
+      "meta": [
+        "Drayton, Jamie A; Jha, Asmita; Toppen, Jack; Manley, Sean; Hansen, Anders S",
+        "bioRxiv : the preprint server for biology",
+        "2026-12-04"
+      ],
+      "tags": [],
+      "summary": "该文研究转录激活如何通过cohesin依赖和非依赖机制形成绝缘边界，与cpcdh基因家族无直接关联，但3D基因组结构调控机制可借鉴。",
+      "abstract": "How 3D genome structure regulates transcription has been intensely studied, but how transcription regulates 3D genome structure remains poorly understood. To elucidate this relationship, we integrate Region Capture Micro-C and simultaneous live-cell imaging of CTCF chromatin looping and inducible nascent transcription at the Fbn2 locus with 3D polymer modeling and perturbation experiments. We find that transcription activation induces cohesin-independent insulation boundary formation at the Fbn2 promoter, locus decompaction, and faster chromatin dynamics. We also show that transcriptional bursts interfere with CTCF loop formation in living cells. Using 3D polymer modeling to distinguish plausible mechanistic models, we find that transcription-induced gene body decompaction can explain increased mobility and cohesin-independent insulation, while a polymerase-associated barrier to loop extrusion can explain transcription-linked looping changes. Together, these results reveal cohesin-dependent and -independent mechanisms through which transcription can establish insulation and regulate 3D genome structure. 3D基因组结构如何调控转录已被深入研究，但转录如何调控3D基因组结构仍知之甚少。为阐明这一关系，我们整合了Region Capture Micro-C、CTCF染色质环化的活细胞同步成像、Fbn2基因座的可诱导新生转录，以及3D聚合物建模和扰动实验。我们发现，转录激活在Fbn2启动子处诱导形成不依赖cohesin的绝缘边界、基因座解压缩以及更快的染色质动力学。我们还表明，转录爆发在活细胞中干扰CTCF环的形成。利用3D聚合物建模区分可能的机制模型，我们发现转录诱导的基因体解压缩可解释增强的移动性和不依赖cohesin的绝缘，而聚合酶相关的环挤压屏障可解释转录相关的环化变化。综合来看，这些结果揭示了cohesin依赖性和非依赖性机制，通过这些机制，转录可建立绝缘并调控3D基因组结构。",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "pubmed:43139286",
+      "title": "Functional variant rs4151680 in 5q31.3 confers major depressive disorder risk by regulating CTCF/SMC3 binding and PCDHA8 expression.",
+      "subtitle": "",
+      "url": "/Daily-Paper-Agent-ZNF263/papers/pubmed/43139286/index.html",
+      "meta": [
+        "Hou, Zhuoliang; Mu, Changgai; Cheng, Zhen; Chen, Rui; Li, Shiwu; Wang, Junyang; Li, Danyang; Guo, Wenbin; Luo, Xiongjian; Liu, Xiaoyun; Li, Yifan; Yuan, Yonggui",
+        "Neurobiology of disease",
+        "2026-12-04"
+      ],
+      "tags": [],
+      "summary": "该文研究PCDHA8基因与抑郁症风险，与cpcdh基因家族课题无关。",
+      "abstract": "The pathogenesis of major depressive disorder (MDD) is unknown, and several genome-wide association studies (GWASs) have found associations between the 5q31.3 region and MDD. Here, we identified a functional variant (rs4151680) at 5q31.3 that altered transcription factor (TF) binding. Expression quantitative trait loci (eQTL) analysis showed that rs4151680 was the most significant association with PCDHA8 expression in the human brain. We firstly conducted a series of experiments to validate the regulatory effects of rs4151680, including reporter gene assays, CUT&RUN, CRISPR-Cas9-mediated genome editing, and TF knockdown. We then verified that the gene participates in the pathogenic risk of depression by stereotactic injection of AAV virus to knock down PCDHA8 within the prefrontal cortex of rats. To explore the mechanism of PCDHA8 in MDD, we knocked down PCDHA8 in rat primary neurons to investigate its effects on dendritic spine density, dendritic arborization, and the transcriptome. The results revealed that the MDD risk allele of rs4151680 differentially decreased both transcriptional activity and CTCF/SMC3 binding, thereby reducing PCDHA8 expression. Knockdown of Pcdha8 in rats resulted in depressive-like behaviors. Transcriptomic analysis revealed significant dysregulation of synaptic organization and ion transport pathways. The knockdown of Pcdha8 in rat primary neurons reduced dendritic arborization and spine density. Our findings delineate a mechanistic pathway wherein rs4151680 confers MDD risk by modulating SMC3 binding and PCDHA8 expression, ultimately driving depressive-like phenotypes through defects in synaptic structure and function. 重度抑郁症（MDD）的发病机制尚不明确，多项全基因组关联研究（GWASs）已发现5q31.3区域与MDD之间存在关联。在此，我们鉴定出5q31.3处的一个功能性变异（rs4151680），该变异改变了转录因子（TF）的结合。表达数量性状位点（eQTL）分析显示，rs4151680与人类大脑中PCDHA8表达的关联最为显著。我们首先开展了一系列实验来验证rs4151680的调控效应，包括报告基因检测、CUT&RUN、CRISPR-Cas9介导的基因组编辑以及TF敲低。随后，我们通过立体定向注射AAV病毒在大鼠前额叶皮层内敲低PCDHA8，验证了该基因参与抑郁症的致病风险。为探究PCDHA8在MDD中的作用机制，我们在大鼠原代神经元中敲低PCDHA8，以研究其对树突棘密度、树突分支化及转录组的影响。结果显示，rs4151680的MDD风险等位基因差异性地降低了转录活性及CTCF/SMC3结合，从而减少了PCDHA8表达。大鼠中Pcdha8的敲低导致了抑郁样行为。转录组分析揭示了突触组织和离子转运通路的显著失调。大鼠原代神经元中Pcdha8的敲低减少了树突分支化和棘密度。我们的研究结果描绘了一条机制通路，其中rs4151680通过调节SMC3结合和PCDHA8表达赋予MDD风险，最终通过突触结构和功能的缺陷驱动抑郁样表型。",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.12.03.771019",
+      "title": "Protein pull-down from nuclear extracts yields functional cohesin and CTCF for single-molecule experiments",
+      "subtitle": "",
+      "url": "/Daily-Paper-Agent-ZNF263/papers/biorxiv/10.64898_2026.12.03.771019/index.html",
+      "meta": [
+        "Malinski B; Caldwell CC; Selkova P; Cortone G; Pisani FM; Simonetta M; Wuite GJ",
+        "bioRxiv",
+        "2026-12-03"
+      ],
+      "tags": [],
+      "summary": "该文研究cohesin和CTCF蛋白的提取方法，与cpcdh基因家族无关。",
+      "abstract": "Single-molecule techniques like correlative optical tweezers fluorescence microscopy provide detailed insights into protein-DNA interactions but often rely on purified proteins, which require extensive time-consuming optimization. Protocols based on preparations from nuclear extracts offer rapid access to fluorescent proteins, but a potential drawback derives from the presence in these samples of unlabelled \"dark\" proteins that complicate data interpretation. Here, we introduce a pull-down workflow from nuclear extracts to isolate fluorescently labelled human cohesin and CTCF proteins, minimizing the presence of \"dark\" proteins. Using an optical tweezers fluorescence microscope setup, we demonstrate that cohesin and CTCF from pull-down samples exhibit diffusive behaviour and different DNA residence times compared to the same proteins derived from nuclear extracts, which have been found to remain mainly static. \"Dark\" proteins present in nuclear extracts alter dynamics and DNA binding properties of the proteins of interest, affecting experimental outcomes. Our method bridges the gap between purified proteins and nuclear extracts, providing a fast and controlled approach to obtain functional proteins for single-molecule studies, enhancing the physiological relevance and interpretability of single molecule experiments based on optical tweezer fluorescence microscopy. 单分子技术，如相关光镊荧光显微镜，为蛋白质-DNA相互作用提供了详细见解，但通常依赖纯化蛋白质，这需要大量耗时的优化。基于核提取物制备的方案能快速获取荧光蛋白，但一个潜在缺点源于这些样品中存在未标记的“暗”蛋白，使数据解读复杂化。在此，我们介绍一种从核提取物中进行的下拉工作流程，用于分离荧光标记的人源cohesin和CTCF蛋白，从而最小化“暗”蛋白的存在。利用光镊荧光显微镜装置，我们证明，与源自核提取物的相同蛋白（已发现主要保持静态）相比，下拉样品中的cohesin和CTCF表现出扩散行为和不同的DNA停留时间。核提取物中存在的“暗”蛋白会改变目标蛋白的动态和DNA结合特性，影响实验结果。我们的方法弥合了纯化蛋白与核提取物之间的差距，提供了一种快速且可控的途径来获取用于单分子研究的功能蛋白，增强了基于光镊荧光显微镜的单分子实验的生理相关性和可解释性。",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "pubmed:43131195",
+      "title": "DeHierTAD: A novel algorithm for decoding deeply hierarchical TADs using Hi-C data.",
+      "subtitle": "",
+      "url": "/Daily-Paper-Agent-ZNF263/papers/pubmed/43131195/index.html",
+      "meta": [
+        "Li, Zihan; Ba, Teer; Chai, Lu; Gao, Jie; Guo, Tinghe; Zhuang, Yushuo; Liu, Junjie; Zuo, Yongchun; Zhang, Lirong",
+        "PLoS genetics",
+        "2026-12-03"
+      ],
+      "tags": [],
+      "summary": "该文提出DeHierTAD算法解码Hi-C数据中的深层层级TAD结构，虽不直接研究cpcdh基因家族，但其层级基因组组织与调控分析可为该家族基因的染色质环境研究提供方法借鉴。",
+      "abstract": "Understanding the hierarchical organization of Topologically Associating Domains (TADs) is crucial for deciphering genome regulation. However, accurately resolving deeply nested TAD structures and elucidating the underlying regulatory mechanisms remain significant challenges. To address this, we present DeHierTAD, a robust algorithm that employs a hierarchical iterative strategy to decode complex TAD architectures and output TAD hierarchy from Hi-C contact matrices in a single run. Applying DeHierTAD to the human genome across six cell lines, we identified 21,811-24,210 TADs reaching up to 14 hierarchical levels. The biological fidelity of these boundaries was rigorously validated by distinct epigenetic signal enrichment, further revealing that CTCF dependency dynamically transitions across different hierarchical levels. Notably, DeHierTAD identified highly nested TADs (level >/= 8) across multiple cell types, most of which exhibited low gene expression, whereas a subset showed higher chromatin accessibility and gene expression. These findings highlight the functional heterogeneity of highly nested TADs and underscore the complex interplay between TAD hierarchy, chromatin accessibility, and transcriptional activity. While benchmarking against 33 TAD callers via TADShop confirms DeHierTAD's stable performance across multiple metrics, further comparisons with four specific methods show that it maintains competitive performance while resolving deeper TAD hierarchies in several datasets. By advancing the computational detection of hierarchical chromatin domains, our study implies the interplay between intricate multi-level organization and regulatory functions, providing fresh perspectives on the functional heterogeneity embedded within the three-dimensional genome. 理解拓扑关联结构域（TADs）的层级组织对于解析基因组调控至关重要。然而，精确解析深度嵌套的TAD结构并阐明其潜在调控机制仍是重大挑战。为此，我们提出了DeHierTAD，一种稳健的算法，采用层级迭代策略来解码复杂的TAD架构，并在单次运行中从Hi-C接触矩阵输出TAD层级。将DeHierTAD应用于六种细胞系的人类基因组，我们识别出21,811-24,210个TAD，层级深度达14级。这些边界的生物学保真度通过不同的表观遗传信号富集得到严格验证，进一步揭示CTCF依赖性在不同层级水平间动态转变。值得注意的是，DeHierTAD在多种细胞类型中识别出高度嵌套的TAD（层级≥8），其中大多数表现出低基因表达，而部分子集则显示较高的染色质可及性和基因表达。这些发现突显了高度嵌套TAD的功能异质性，并强调了TAD层级、染色质可及性和转录活性之间的复杂相互作用。通过TADShop对33种TAD调用器进行基准测试，确认DeHierTAD在多个指标上表现稳定，进一步与四种特定方法的比较显示，它在多个数据集中解析更深层TAD层级的同时保持竞争性性能。通过推进层级染色质域的计算检测，我们的研究暗示了复杂多层次组织与调控功能之间的相互作用，为三维基因组中嵌入的功能异质性提供了新视角。",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "pubmed:43116732",
+      "title": "Transient topological entanglement of chromatin fiber in human cells during interphase.",
+      "subtitle": "",
+      "url": "/Daily-Paper-Agent-ZNF263/papers/pubmed/43116732/index.html",
+      "meta": [
+        "Borodzik, Maciej; Denkiewicz, Michal; Spalinski, Krzysztof; Winnicka-Sztachelska, Kamila; Pilipczuk, Marcin; Pilipczuk, Michal; Ruan, Yijun; Plewczynski, Dariusz",
+        "Scientific reports",
+        "2026-12-01"
+      ],
+      "tags": [],
+      "summary": "该文研究染色质纤维的拓扑缠结与环状结构，与cpcdh基因家族无直接关联。",
+      "abstract": "Topological entanglement of the chromatin polymer may influence its three-dimensional organization in ways that are not captured by pairwise chromatin contacts. We propose a practical method for detecting linking between Cohesin-mediated chromatin loops based on pairwise interaction data from ChIA-PET experiments. Our algorithm analyzes chromatin interaction networks and detects complete graph (K(6)) graph minors that guarantee linking of the corresponding chromatin interaction graph. This implies the presence of linked chromatin loops provided that the interactions required to realize the minor coexist in a cell. We applied our algorithm to in situ ChIA-PET datasets from the GM12878, H1-hESC, HFFc6, and WTC11 cell lines, as well as to long-read ChIA-PET data for GM12878, with analyses performed separately for individual chromatin contact domains (CCDs). We found that 1-17% of CCDs contain K(6) minors, indicating potential linking. In GM12878, linked CCDs are enriched for multiplex ChIA-Drop interactions, 63% of which support the simultaneous spatial proximity of at least four loci. Loop extrusion simulations show an increased propensity for link formation in linked CCDs. Finally, linked CCDs are enriched at compartment boundaries and exhibit distinct compartment organization, lower CTCF occupancy, and slightly later replication timing. 染色质聚合物的拓扑缠结可能以成对染色质接触所无法捕捉的方式影响其三维组织。我们提出了一种实用方法，基于ChIA-PET实验的成对相互作用数据，检测Cohesin介导的染色质环之间的连接。我们的算法分析染色质相互作用网络，并检测保证相应染色质相互作用图连接的完全图（K(6)）图子式。这暗示了连接染色质环的存在，前提是实现该子式所需的相互作用在细胞中共存。我们将该算法应用于GM12878、H1-hESC、HFFc6和WTC11细胞系的原位ChIA-PET数据集，以及GM12878的长读长ChIA-PET数据，并分别对单个染色质接触域（CCDs）进行分析。我们发现1-17%的CCDs包含K(6)子式，表明存在潜在连接。在GM12878中，连接的CCDs富集于多重ChIA-Drop相互作用，其中63%支持至少四个位点的同时空间邻近性。环挤出模拟显示，在连接的CCDs中，环形成的倾向性增加。最后，连接的CCDs在区室边界处富集，并表现出独特的区室组织、较低的CTCF占用率以及略晚的复制时间。",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "pubmed:43119903",
+      "title": "ZBTB7A and ZBTB7B Play Opposing Roles to Rheostat CTCF-Mediated Chromatin Looping.",
+      "subtitle": "",
+      "url": "/Daily-Paper-Agent-ZNF263/papers/pubmed/43119903/index.html",
+      "meta": [
+        "Wei, Hanhan; Bai, Juan; Xu, Chenhuan",
+        "Genomics, proteomics & bioinformatics",
+        "2026-12-01"
+      ],
+      "tags": [],
+      "summary": "该文研究ZBTB7A和ZBTB7B通过竞争结合位点调控CTCF介导的染色质环，虽不直接涉及cpcdh基因家族，但其转录因子调控染色质结构的机制可借鉴。",
+      "abstract": "The eukaryotic genome folds into a three-dimensional conformation within the cell nucleus. The Cohesin complex and CCCTC-binding factor (CTCF) organize chromatin loop structures by bringing two distal cis regulatory elements into nuclear spatial proximity. How transcription factors (TFs) other than CTCF contribute to chromatin loop formation is largely unknown. Using acute protein degradation technologies, here we show that two paralogous TFs, ZBTB7A and ZBTB7B, compete for occupancy at a set of shared motifs, many of which are juxtaposed with a CTCF motif. Loss of ZBTB7A or ZBTB7B alone turns up or down nearby CTCF occupancy level, respectively. Such competitions converge at the same group of ZBTB7-CTCF motif duos. As a consequence, ZBTB7A and ZBTB7B play opposing roles in tuning CTCF-mediated chromatin looping frequency and nearby gene transcription level. The acute depletion of both ZBTB7A and ZBTB7B neutralizes their opposite effects on CTCF occupancy and chromatin looping. Our results provide a paradigm of how competitions between two paralogous TFs for the same binding sites can serve as rheostats for nearby target protein functions, further indicating that the three-dimensionally wired genome organization is under active homeostatic regulation. 真核基因组在细胞核内折叠成三维构象。Cohesin复合物和CCCTC结合因子（CTCF）通过将两个远端顺式调控元件置于核空间邻近位置来组织染色质环结构。除CTCF外的转录因子（TFs）如何参与染色质环形成，目前 largely 未知。利用急性蛋白降解技术，我们在此表明两个旁系同源转录因子ZBTB7A和ZBTB7B竞争占据一组共享基序，其中许多基序与CTCF基序并列。单独缺失ZBTB7A或ZBTB7B分别上调或下调邻近CTCF占据水平。这种竞争汇聚于同一组ZBTB7-CTCF基序对。因此，ZBTB7A和ZBTB7B在调节CTCF介导的染色质环频率及邻近基因转录水平中发挥相反作用。同时急性耗竭ZBTB7A和ZBTB7B会中和它们对CTCF占据和染色质环的相反效应。我们的结果提供了一个范式，说明两个旁系同源转录因子对同一结合位点的竞争如何充当邻近靶蛋白功能的调节器，进一步表明三维连接的基因组组织处于活跃的稳态调控之下。",
+      "date": "2026-12-01"
+    },
+    {
       "id": "pubmed:43107798",
       "title": "Viral hijacking of the host 3D genome establishes a pro-tumorigenic program.",
       "subtitle": "",

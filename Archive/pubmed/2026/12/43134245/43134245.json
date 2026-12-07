@@ -1,0 +1,208 @@
+{
+  "identity": {
+    "pmid": "43134245",
+    "doi": "10.64898/2026.11.25.769053",
+    "title": "A Framework for Identifying Determinants of Epigenomic State: Decoding Variable CTCF Occupancy and Contact Frequency."
+  },
+  "content": {
+    "abstract": "CTCF binding is essential for delineating topologically associated domains, constraining enhancer-promoter interactions, and controlling gene expression. Many CTCF peaks are bound in all cell-types, but the mechanisms regulating cell-type-specific CTCF occupancy are not fully understood. Here, we present a general framework to comprehensively discover factors driving variable epigenomic state and TF occupancy. We apply this framework to CTCF ChIP-seq binding across hundreds of cell/tissues, and we identify five distinct mechanisms regulating CTCF occupancy. In addition to known mechanisms of DNA methylation and cell-type-specific TF co-binding, we find that the largest set of variable-occupancy sites is modulated by CTCF expression levels. Variable peaks have weaker-affinity, and their occupancy is modulated by either higher CTCF levels or flanking TFs. We evaluate the predictive power on CTCF occupancy in held-out samples. Finally, we show that variable CTCF binding predicts differential contact frequency, chromatin loop structure, and upregulation of gene expression.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Yang, Yunxiao",
+        "Beer, Michael A"
+      ],
+      "short_names": [
+        "Yang Y",
+        "Beer MA"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-3429-3174",
+        "ORCID: 0000-0001-9955-3809"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Yang, Yunxiao",
+        "short_name": "Yang Y",
+        "identifiers": [
+          "0000-0003-3429-3174"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Beer, Michael A",
+        "short_name": "Beer MA",
+        "identifiers": [
+          "0000-0001-9955-3809"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Nov 27",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/04 11:32",
+    "fetched_at": "2026-12-07 09:54:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43134245",
+      "26818008",
+      "19922652",
+      "42065963",
+      "42939444",
+      "25081205",
+      "22955980",
+      "31653198",
+      "32933554",
+      "34386808",
+      "27582050",
+      "40374602",
+      "41139207",
+      "42282526",
+      "32680543",
+      "40355969",
+      "31547883",
+      "39605491",
+      "38844976",
+      "41978381",
+      "32574834",
+      "27004515",
+      "40764058",
+      "30086769",
+      "20730088",
+      "27067545",
+      "30598100",
+      "26257180",
+      "33398174",
+      "32232485",
+      "37595278",
+      "34255854",
+      "35410161",
+      "42482150",
+      "27219007",
+      "16140944",
+      "31629814",
+      "40900123",
+      "42475469",
+      "30310060",
+      "22090374",
+      "42832579",
+      "23303185",
+      "25368383",
+      "29561703",
+      "32249388",
+      "28490592",
+      "19056695",
+      "30948436",
+      "34429148",
+      "33512425",
+      "29077515",
+      "38352517",
+      "29593713",
+      "28536180",
+      "23804403",
+      "31911579",
+      "27588042",
+      "37000624",
+      "23935523",
+      "42635245",
+      "39535534",
+      "21415370",
+      "37602215",
+      "39567683",
+      "27569350",
+      "24812327",
+      "37552993",
+      "32293525",
+      "22955984",
+      "37805453",
+      "32286261",
+      "35609992",
+      "30517703",
+      "39482734",
+      "40874617",
+      "25348714",
+      "37090616",
+      "37813869",
+      "31285261",
+      "37961446",
+      "21895576",
+      "40628528",
+      "26868017",
+      "43119903",
+      "37060567",
+      "26953320",
+      "26929370",
+      "35440061",
+      "24634495",
+      "35993175",
+      "25183525",
+      "28938092",
+      "36852270",
+      "38745107",
+      "40437445",
+      "42239201",
+      "24174344",
+      "31878887",
+      "37302762"
+    ],
+    "review": [
+      "43134245",
+      "29077515",
+      "21895576"
+    ],
+    "pmc": [
+      "13826595"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43134245/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/non-CPTAC-1157",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.64898/2026.11.25.769053",
+        "provider": "Cold Spring Harbor Laboratory",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.03.771019",
+  "title": "Protein pull-down from nuclear extracts yields functional cohesin and CTCF for single-molecule experiments",
+  "doi": "10.64898/2026.12.03.771019",
+  "abstract": "Single-molecule techniques like correlative optical tweezers fluorescence microscopy provide detailed insights into protein-DNA interactions but often rely on purified proteins, which require extensive time-consuming optimization. Protocols based on preparations from nuclear extracts offer rapid access to fluorescent proteins, but a potential drawback derives from the presence in these samples of unlabelled \"dark\" proteins that complicate data interpretation. Here, we introduce a pull-down workflow from nuclear extracts to isolate fluorescently labelled human cohesin and CTCF proteins, minimizing the presence of \"dark\" proteins. Using an optical tweezers fluorescence microscope setup, we demonstrate that cohesin and CTCF from pull-down samples exhibit diffusive behaviour and different DNA residence times compared to the same proteins derived from nuclear extracts, which have been found to remain mainly static. \"Dark\" proteins present in nuclear extracts alter dynamics and DNA binding properties of the proteins of interest, affecting experimental outcomes. Our method bridges the gap between purified proteins and nuclear extracts, providing a fast and controlled approach to obtain functional proteins for single-molecule studies, enhancing the physiological relevance and interpretability of single molecule experiments based on optical tweezer fluorescence microscopy.",
+  "authors": [
+    "Malinski B",
+    "Caldwell CC",
+    "Selkova P",
+    "Cortone G",
+    "Pisani FM",
+    "Simonetta M",
+    "Wuite GJ"
+  ],
+  "published_date": "2026-12-03",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771019",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.03.771019.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"CTCF\")",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1385018",
+    "raw_record": {
+      "id": "PPR1385018",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.03.771019",
+      "title": "Protein pull-down from nuclear extracts yields functional cohesin and CTCF for single-molecule experiments",
+      "authorString": "Malinski B, Caldwell CC, Selkova P, Cortone G, Pisani FM, Simonetta M, Wuite GJ.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Malinski B",
+            "lastName": "Malinski",
+            "firstName": "Bartosz",
+            "initials": "B"
+          },
+          {
+            "fullName": "Caldwell CC",
+            "lastName": "Caldwell",
+            "firstName": "Colleen",
+            "initials": "CC"
+          },
+          {
+            "fullName": "Selkova P",
+            "lastName": "Selkova",
+            "firstName": "Polina",
+            "initials": "P"
+          },
+          {
+            "fullName": "Cortone G",
+            "lastName": "Cortone",
+            "firstName": "Giuseppe",
+            "initials": "G"
+          },
+          {
+            "fullName": "Pisani FM",
+            "lastName": "Pisani",
+            "firstName": "Francesca",
+            "initials": "FM"
+          },
+          {
+            "fullName": "Simonetta M",
+            "lastName": "Simonetta",
+            "firstName": "Marco",
+            "initials": "M"
+          },
+          {
+            "fullName": "Wuite GJ",
+            "lastName": "Wuite",
+            "firstName": "Gijs J.L.",
+            "initials": "GJ"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Single-molecule techniques like correlative optical tweezers fluorescence microscopy provide detailed insights into protein-DNA interactions but often rely on purified proteins, which require extensive time-consuming optimization. Protocols based on preparations from nuclear extracts offer rapid access to fluorescent proteins, but a potential drawback derives from the presence in these samples of unlabelled \"dark\" proteins that complicate data interpretation. Here, we introduce a pull-down workflow from nuclear extracts to isolate fluorescently labelled human cohesin and CTCF proteins, minimizing the presence of \"dark\" proteins. Using an optical tweezers fluorescence microscope setup, we demonstrate that cohesin and CTCF from pull-down samples exhibit diffusive behaviour and different DNA residence times compared to the same proteins derived from nuclear extracts, which have been found to remain mainly static. \"Dark\" proteins present in nuclear extracts alter dynamics and DNA binding properties of the proteins of interest, affecting experimental outcomes. Our method bridges the gap between purified proteins and nuclear extracts, providing a fast and controlled approach to obtain functional proteins for single-molecule studies, enhancing the physiological relevance and interpretability of single molecule experiments based on optical tweezer fluorescence microscopy.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.12.03.771019"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "N",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-04",
+      "firstPublicationDate": "2026-12-03",
+      "firstIndexDate": "2026-12-04",
+      "hasEvaluations": "N"
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "identity": {
+    "pmid": "43142658",
+    "doi": "10.1093/bib/bbag667",
+    "title": "A systematic benchmark of Hi-C enhancement deep learning models reveals discordance between contact-map similarity and 3D genome feature recovery."
+  },
+  "content": {
+    "abstract": "Deep learning models for Hi-C matrix enhancement are typically evaluated with contact-map similarity metrics such as the Pearson correlation coefficient (PCC) and structural similarity index (SSIM). Whether these metrics reflect the recovery of biologically meaningful chromatin structure has not been systematically tested. Here we benchmark eight representative models, DeepHiC, DFHiC, HiCARN1, HiCARN2, HiCNN2, HiCPlus, iEnhance, and SRHiC, across eight similarity metrics spanning pixel to whole-map scales, hierarchical three-dimensional (3D) genome features [A/B compartments, topologically associating domains (TADs), and chromatin loops], three cell lines (GM12878, K562, and CH12-LX), and nine sequencing depths (30M to 540M reads), with five subsampling replicates per condition. Similarity metrics ranked the models inconsistently. Most metrics compressed the models into narrow ranges, while SSIM and directionality index correlation separated them widely, and one model reached a PCC above 0.87 while producing TAD directionality essentially uncorrelated with the reference. 3D genomic feature recovery followed a scale-dependent pattern. A/B compartments were recovered above the unenhanced baseline by most models; TAD-scale recovery diverged across models and hierarchical levels. Loop detection separated models most sharply, with F1 from near zero to nearly 0.5. In particular, at the loop scale, most models increased the number of CTCF dual-supported loops, but also expanded single-supported and unsupported loop calls. Beyond the trained depth, the unenhanced baseline surpassed every model in loop F1 at 300M reads and above. Model sizes and computational costs showed no clear relationship with biological recovery. These findings reveal a substantial discordance between contact-map similarity and 3D genome feature recovery.",
+    "keywords": [
+      "3D genome organization",
+      "Hi-C",
+      "chromatin loops",
+      "deep learning",
+      "resolution enhancement",
+      "topologically associating domains"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Mo, Hye-Lim",
+        "Ha, Yoon",
+        "Rhee, Je-Keun"
+      ],
+      "short_names": [
+        "Mo HL",
+        "Ha Y",
+        "Rhee JK"
+      ],
+      "auids": [
+        "ORCID: 0009-0002-2127-146X",
+        "ORCID: 0000-0003-4811-8895"
+      ],
+      "affiliations": [
+        "Department of Bioinformatics & Life Science, Soongsil University, 369 Sangdo-ro, Dongjak-gu, Seoul 06978, Republic of Korea.",
+        "AI-Bio Convergence Research Institute, Soongsil University, 369 Sangdo-ro, Dongjak-gu, Seoul 06978, Republic of Korea.",
+        "Department of Bioinformatics & Life Science, Soongsil University, 369 Sangdo-ro, Dongjak-gu, Seoul 06978, Republic of Korea.",
+        "Department of Bioinformatics & Life Science, Soongsil University, 369 Sangdo-ro, Dongjak-gu, Seoul 06978, Republic of Korea.",
+        "AI-Bio Convergence Research Institute, Soongsil University, 369 Sangdo-ro, Dongjak-gu, Seoul 06978, Republic of Korea."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Mo, Hye-Lim",
+        "short_name": "Mo HL",
+        "identifiers": [
+          "0009-0002-2127-146X"
+        ],
+        "affiliations": [
+          "Department of Bioinformatics & Life Science, Soongsil University, 369 Sangdo-ro, Dongjak-gu, Seoul 06978, Republic of Korea.",
+          "AI-Bio Convergence Research Institute, Soongsil University, 369 Sangdo-ro, Dongjak-gu, Seoul 06978, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Ha, Yoon",
+        "short_name": "Ha Y",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Bioinformatics & Life Science, Soongsil University, 369 Sangdo-ro, Dongjak-gu, Seoul 06978, Republic of Korea."
+        ]
+      },
+      {
+        "full_name": "Rhee, Je-Keun",
+        "short_name": "Rhee JK",
+        "identifiers": [
+          "0000-0003-4811-8895"
+        ],
+        "affiliations": [
+          "Department of Bioinformatics & Life Science, Soongsil University, 369 Sangdo-ro, Dongjak-gu, Seoul 06978, Republic of Korea.",
+          "AI-Bio Convergence Research Institute, Soongsil University, 369 Sangdo-ro, Dongjak-gu, Seoul 06978, Republic of Korea."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Briefings in bioinformatics"
+    ],
+    "journal_abbrev": [
+      "Brief Bioinform"
+    ],
+    "pub_date": "2026 Nov 2",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/06 00:00",
+    "fetched_at": "2026-12-07 09:54:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43142658",
+      "41726976",
+      "42881378",
+      "43108472",
+      "35488276",
+      "42922570",
+      "38254945",
+      "34729306",
+      "42475469",
+      "40136544",
+      "41257569",
+      "31787081",
+      "28742097",
+      "35413815",
+      "35867573",
+      "41394716",
+      "38940142",
+      "36609218",
+      "32820401",
+      "35741810",
+      "42068378",
+      "42969852",
+      "38495565",
+      "34415530",
+      "39283464",
+      "42650125",
+      "42292961",
+      "31056636",
+      "40270467",
+      "41875404",
+      "40236218",
+      "42144428",
+      "38502563",
+      "40058875",
+      "33407087",
+      "35104223",
+      "28826674",
+      "40131313",
+      "34957106",
+      "32968472",
+      "38449288",
+      "35860407",
+      "32084131",
+      "41986002",
+      "39008525",
+      "35725901",
+      "31445093",
+      "37498561",
+      "38770419",
+      "29077530",
+      "40629848",
+      "43131195",
+      "37381618",
+      "32689928",
+      "42468531",
+      "37254161",
+      "41579554",
+      "35521558",
+      "29967174",
+      "36482308",
+      "29175436",
+      "35274679",
+      "28420341",
+      "34741515",
+      "33160308",
+      "37432974",
+      "32191860",
+      "39283452",
+      "40996990",
+      "41430607",
+      "43125724",
+      "35933090",
+      "30111883",
+      "41840705",
+      "31671634",
+      "34575948",
+      "37084258",
+      "33109075",
+      "30853548",
+      "33975635",
+      "36206320",
+      "40225268",
+      "40953615",
+      "40668555",
+      "29203764",
+      "40666074",
+      "32315832",
+      "40308064",
+      "33545030",
+      "29757144",
+      "41980945",
+      "39727192",
+      "30591009",
+      "38655013",
+      "42237102",
+      "42119869",
+      "28108933",
+      "40186170",
+      "26499245",
+      "42665445"
+    ],
+    "review": [
+      "43142658",
+      "39283464",
+      "40058875",
+      "34957106",
+      "41986002",
+      "29077530",
+      "40666074"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://academic.oup.com/bib/article-lookup/doi/10.1093/bib/bbag667",
+        "provider": "Silverchair Information Systems",
+        "category": "Full Text Sources",
+        "attribute": "subscription/membership/fee required",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

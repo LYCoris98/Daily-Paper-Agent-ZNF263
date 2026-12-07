@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeHierTAD: A novel algorithm for decoding deeply hierarchical TADs using Hi-C data. · PCDH gene</title>
+  <link rel="stylesheet" href="/Daily-Paper-Agent-ZNF263/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/Daily-Paper-Agent-ZNF263/">PCDH gene</a>
+    <nav>
+      <a href="/Daily-Paper-Agent-ZNF263/">本周</a>
+      <a href="/Daily-Paper-Agent-ZNF263/archive.html">归档</a>
+      <a href="/Daily-Paper-Agent-ZNF263/search.html">搜索</a>
+    </nav>
+  </header>
+  <main>
+<article class="paper">
+  <div class="paper-head">
+    <span class="score score-mid">6</span>
+    <div>
+      <h1>DeHierTAD: A novel algorithm for decoding deeply hierarchical TADs using Hi-C data.</h1>
+      <div class="meta">Li, Zihan; Ba, Teer; Chai, Lu; Gao, Jie; Guo, Tinghe; Zhuang, Yushuo; Liu, Junjie; Zuo, Yongchun; Zhang, Lirong</div>
+      <div class="meta muted">
+        
+        <span class="journal">PLoS genetics</span>
+        · 2026-12-03
+         · 全文(pmc)
+         · <a href="https://pubmed.ncbi.nlm.nih.gov/43131195/">原文</a>
+      </div>
+      <p class="one-liner">该文提出DeHierTAD算法解码Hi-C数据中的深层层级TAD结构，虽不直接研究cpcdh基因家族，但其层级基因组组织与调控分析可为该家族基因的染色质环境研究提供方法借鉴。</p>
+    </div>
+  </div>
+  
+  <section>
+    <h2>摘要</h2>
+    <div class="md">Understanding the hierarchical organization of Topologically Associating Domains (TADs) is crucial for deciphering genome regulation. However, accurately resolving deeply nested TAD structures and elucidating the underlying regulatory mechanisms remain significant challenges. To address this, we present DeHierTAD, a robust algorithm that employs a hierarchical iterative strategy to decode complex TAD architectures and output TAD hierarchy from Hi-C contact matrices in a single run. Applying DeHierTAD to the human genome across six cell lines, we identified 21,811-24,210 TADs reaching up to 14 hierarchical levels. The biological fidelity of these boundaries was rigorously validated by distinct epigenetic signal enrichment, further revealing that CTCF dependency dynamically transitions across different hierarchical levels. Notably, DeHierTAD identified highly nested TADs (level &gt;/= 8) across multiple cell types, most of which exhibited low gene expression, whereas a subset showed higher chromatin accessibility and gene expression. These findings highlight the functional heterogeneity of highly nested TADs and underscore the complex interplay between TAD hierarchy, chromatin accessibility, and transcriptional activity. While benchmarking against 33 TAD callers via TADShop confirms DeHierTAD&#39;s stable performance across multiple metrics, further comparisons with four specific methods show that it maintains competitive performance while resolving deeper TAD hierarchies in several datasets. By advancing the computational detection of hierarchical chromatin domains, our study implies the interplay between intricate multi-level organization and regulatory functions, providing fresh perspectives on the functional heterogeneity embedded within the three-dimensional genome.</div>
+  </section>
+  
+  
+  <section>
+    <h2>摘要翻译</h2>
+    <div class="md">理解拓扑关联结构域（TADs）的层级组织对于解析基因组调控至关重要。然而，精确解析深度嵌套的TAD结构并阐明其潜在调控机制仍是重大挑战。为此，我们提出了DeHierTAD，一种稳健的算法，采用层级迭代策略来解码复杂的TAD架构，并在单次运行中从Hi-C接触矩阵输出TAD层级。将DeHierTAD应用于六种细胞系的人类基因组，我们识别出21,811-24,210个TAD，层级深度达14级。这些边界的生物学保真度通过不同的表观遗传信号富集得到严格验证，进一步揭示CTCF依赖性在不同层级水平间动态转变。值得注意的是，DeHierTAD在多种细胞类型中识别出高度嵌套的TAD（层级≥8），其中大多数表现出低基因表达，而部分子集则显示较高的染色质可及性和基因表达。这些发现突显了高度嵌套TAD的功能异质性，并强调了TAD层级、染色质可及性和转录活性之间的复杂相互作用。通过TADShop对33种TAD调用器进行基准测试，确认DeHierTAD在多个指标上表现稳定，进一步与四种特定方法的比较显示，它在多个数据集中解析更深层TAD层级的同时保持竞争性性能。通过推进层级染色质域的计算检测，我们的研究暗示了复杂多层次组织与调控功能之间的相互作用，为三维基因组中嵌入的功能异质性提供了新视角。</div>
+  </section>
+  
+  
+  <section>
+    <h2>Paper Card</h2>
+    <div class="md"><h2>01 基本信息</h2>
+<ul>
+<li><strong>标题</strong>：DeHierTAD: A novel algorithm for decoding deeply hierarchical TADs using Hi-C data</li>
+<li><strong>作者</strong>：Li, Zihan; Ba, Teer; Chai, Lu; Gao, Jie; Guo, Tinghe; Liu, Junjie; Zuo, Yongchun; Zhang, Lirong</li>
+<li><strong>单位</strong>：未提供（基于作者姓名推测为中国研究机构，但原文未明确）</li>
+<li><strong>期刊/平台</strong>：PLoS Genetics</li>
+<li><strong>年份</strong>：2026（在线发表日期：2026-12-03）</li>
+<li><strong>论文类型</strong>：方法学（算法开发）+ 应用研究</li>
+<li><strong>领域</strong>：三维基因组学、Hi-C数据分析、染色质层级结构（TAD层级）识别</li>
+<li><strong>关键词</strong>：TAD、层级结构、Hi-C、算法、CTCF、染色质可及性、基因表达</li>
+<li><strong>DOI/arXiv</strong>：10.1371/journal.pgen.1012394</li>
+<li><strong>代码</strong>：未提供</li>
+<li><strong>数据</strong>：使用 Rao et al. 发表的六种细胞系（IMR90, K562, KBM7, HMEC, NHEK, HUVEC）Hi-C数据；ENCODE数据库的ChIP-seq、ATAC-seq、RNA-seq数据；TADShop基准数据集</li>
+<li><strong>阅读日期</strong>：2026年12月（基于发表日期推断）</li>
+<li><strong>在「cpdch基因家族」方向中的位置</strong>：本文与cpdch基因家族无直接关联。其核心价值在于：①提供了一种从Hi-C数据中解析深度嵌套TAD层级结构的算法框架，可作为研究cpdch基因所在染色质环境（如TAD结构、边界特征）的分析工具；②揭示了TAD层级深度与染色质可及性、基因表达之间的关联模式，为理解cpdch基因的转录调控环境提供了方法学参考。</li>
+</ul>
+<hr />
+<h2>02 一句话总结</h2>
+<p>本文提出DeHierTAD算法，通过双层迭代策略（主迭代层+内部嵌套层）计算上下边界分数并组装层级TAD结构，在六种人类细胞系中识别出多达14层的TAD层级，发现高度嵌套TAD（≥8层）大多呈现低染色质可及性和低基因表达，而少数高可及性亚群表现出较高表达。</p>
+<hr />
+<h2>03 研究问题</h2>
+<ul>
+<li><strong>具体问题</strong>：如何从Hi-C接触矩阵中准确、高效地解码深度嵌套的TAD层级结构（即TAD内部嵌套子TAD、子TAD内部再嵌套的多层结构），并揭示不同层级TAD的生物学功能差异？</li>
+<li><strong>为什么重要</strong>：TAD层级结构是理解基因组三维组织与基因调控关系的基础。现有方法大多只能识别浅层（1-2层）TAD结构，无法解析深度嵌套的亚TAD组织，限制了对基因调控机制的深入理解。对于cpdch基因家族研究而言，了解其所在TAD层级环境有助于揭示该基因家族的调控机制。</li>
+<li><strong>现有方法不足</strong>：</li>
+<li>deDoc2仅能识别2层TAD结构；</li>
+<li>GRiNCH需要多次迭代执行才能构建完整层级，且依赖参数设置；</li>
+<li>HiTAD在测试数据集中最深仅达6层；</li>
+<li>缺乏统一的基准平台来公平比较不同TAD calling方法。</li>
+<li><strong>精确研究问题</strong>："Can a two-layer iterative scoring strategy with hierarchical assembly accurately decode deeply nested TAD structures (≥8 levels) from Hi-C contact matrices while maintaining biological validity?"</li>
+</ul>
+<hr />
+<h2>04 背景与发展脉络</h2>
+<blockquote>
+<p>注：以下脉络基于本文框架整理，标注「仅本文框架」的部分未经外部文献核验。</p>
+</blockquote>
+<p><strong>阶段一：基于方向性指数的TAD识别（代表：DI + HMM）</strong>
+- 代表性方法：Dixon et al. (2012) 使用方向性指数（Directionality Index, DI）检测TAD边界，结合隐马尔可夫模型（HMM）划分TAD。
+- 优点：开创性工作，首次系统定义TAD。
+- 局限：仅能识别单一层级的TAD，无法解析内部嵌套结构。</p>
+<p><strong>阶段二：基于局部信号特征的TAD识别（代表：TopDom、Armatus等）</strong>
+- 代表性方法：TopDom基于局部接触域（local domain）检测；Armatus使用多尺度分辨率扫描。
+- 优点：提高了TAD边界检测的准确性。
+- 局限：仍以单层TAD为主，层级信息有限。</p>
+<p><strong>阶段三：层级TAD识别方法（代表：OnTAD、HiTAD、GRiNCH、deDoc2）</strong>
+- OnTAD：使用滑动窗口扫描候选边界，通过递归动态规划组装层级TAD。
+- HiTAD：基于交互频率的目标函数，迭代优化识别层级结构。
+- GRiNCH：基于非负矩阵分解（NMF）识别密集交互簇。
+- deDoc2：基于结构信息论，通过最小化结构熵识别TAD层级。
+- 优点：开始关注TAD的层级组织。
+- 局限：层级深度有限（deDoc2仅2层，HiTAD最深6层），计算效率参差不齐，缺乏统一基准。</p>
+<p><strong>阶段四：DeHierTAD（本文）</strong>
+- 采用双层迭代策略替代滑动窗口扫描，利用层级组装替代递归算法。
+- 在六种细胞系中识别出多达14层TAD层级。
+- 通过TADShop平台与33种方法进行基准比较。
+- 结合多组学数据（ATAC-seq、RNA-seq、ChIP-seq）验证生物学有效性。</p>
+<p><strong>本文主张的位置</strong>：DeHierTAD在层级深度（14层 vs 现有方法的2-6层）、计算效率（96秒 vs HiTAD的3600秒，5kb分辨率）和生物学验证（多组学整合）方面均优于现有方法。</p>
+<hr />
+<h2>05 核心痛点</h2>
+<table>
+<thead>
+<tr>
+<th>痛点</th>
+<th>表现</th>
+<th>成因或作者解释</th>
+<th>文中证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>层级深度不足</td>
+<td>现有方法最多识别6层TAD层级，无法解析深度嵌套结构</td>
+<td>算法设计上未针对深层嵌套优化；滑动窗口或递归策略在深层时计算复杂度高或信号衰减</td>
+<td>Introduction节：deDoc2仅2层，HiTAD最深6层</td>
+</tr>
+<tr>
+<td>计算效率低</td>
+<td>高分辨率（5kb）下部分方法无法完成分析</td>
+<td>滑动窗口扫描和递归动态规划在高分辨率下计算量剧增</td>
+<td>Results 3.5节：5kb分辨率下OnTAD、GRiNCH、deDoc2未能在可用资源下完成</td>
+</tr>
+<tr>
+<td>层级结构不完整</td>
+<td>部分方法需多次迭代执行才能构建完整层级</td>
+<td>算法设计依赖参数设置，单次运行无法输出完整层级</td>
+<td>Introduction节：GRiNCH需多次迭代执行</td>
+</tr>
+<tr>
+<td>缺乏统一基准</td>
+<td>不同方法在不同数据集上表现难以公平比较</td>
+<td>缺乏标准化的基准平台和统一的评测指标</td>
+<td>Results 3.4节：使用TADShop平台进行33种方法比较</td>
+</tr>
+<tr>
+<td>生物学验证不足</td>
+<td>多数方法仅关注结构检测，缺乏与功能数据的整合验证</td>
+<td>方法开发与生物学验证脱节</td>
+<td>Results 3.2-3.3节：整合ChIP-seq、ATAC-seq、RNA-seq进行验证</td>
+</tr>
+<tr>
+<td>层级与功能关联不清</td>
+<td>TAD层级深度与染色质可及性、基因表达的关系不明确</td>
+<td>缺乏能解析深度层级的工具，限制了功能关联研究</td>
+<td>Results 4.2节：高度嵌套TAD与低可及性、低表达的关联分析</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>06 核心思想</h2>
+<h3>1) 表面方法</h3>
+<p>DeHierTAD由三个模块组成：<strong>Scorer</strong>（计算每个bin的上下边界分数）、<strong>Matcher</strong>（识别候选边界并匹配上下边界）、<strong>Fine localizer</strong>（精确定位边界并过滤低质量域）。采用双层迭代：第一层（主迭代层）识别初级TAD，第二层（内部嵌套层）在初级TAD内部识别子TAD，逐层深入。</p>
+<h3>2) 核心洞察</h3>
+<p>[Analysis] 本文的核心洞察在于将TAD层级识别问题分解为两个正交维度：<strong>边界分数的计算</strong>（Scorer）和<strong>层级结构的组装</strong>（Matcher + Fine localizer）。与OnTAD的滑动窗口扫描不同，DeHierTAD通过双层迭代直接在不同尺度上计算边界分数，避免了多尺度扫描的计算开销。同时，通过引入<strong>prominence（P）参数</strong>来量化边界显著性，使得算法能够自适应地区分强边界（外层TAD）和弱边界（内层子TAD），从而在单一运行中输出完整层级。</p>
+<h3>3) 可能的普适教训</h3>
+<p>[Analysis] ①<strong>层级结构解析的关键在于多尺度信号的解耦</strong>：不同层级的TAD边界在信号强度上存在系统性差异（外层强、内层弱），算法设计应显式建模这种差异而非使用统一阈值。②<strong>计算效率与结构深度的平衡可通过分层策略实现</strong>：先粗后细的两阶段策略比全局优化更高效。③<strong>生物学验证应嵌入算法开发流程</strong>：本文在算法设计阶段就考虑了与表观遗传信号的关联验证，而非事后补充。</p>
+<hr />
+<h2>07 方法总览</h2>
+<ul>
+<li><strong>输入</strong>：归一化的Hi-C接触矩阵（.cool格式），支持5kb、10kb、25kb分辨率</li>
+<li><strong>输出</strong>：层级TAD结构（每个TAD的边界位置、层级编号、父子关系），以BED文件格式输出</li>
+<li><strong>模块</strong>：
+  1. <strong>Scorer</strong>：计算每个bin的Upper Boundary Interaction (UBI)和Lower Boundary Interaction (LBI)分数，进而得到标准化的上边界分数（UBS）和下边界分数（LBS）
+  2. <strong>Matcher</strong>：使用scipy.signal.find_peaks识别边界分数曲线上的局部极小值（谷值），通过prominence参数P过滤噪声，匹配上下边界
+  3. <strong>Fine localizer</strong>：精调边界位置，计算TAD质量分数（QSTAD），过滤低质量域</li>
+<li><strong>关键参数</strong>：P（prominence，默认0.2）、Amain（主迭代层面积参数，默认1Mb）、m（Amain/Imain比值，默认10）、g（Amain/Asub比值，默认2）</li>
+<li><strong>训练</strong>：无监督方法，无需训练数据</li>
+<li><strong>工具依赖</strong>：Python、scipy.signal.find_peaks、HiCExplorer（hicConvertFormat）、cooler（balance归一化）</li>
+<li><strong>反馈回路</strong>：Fine localizer模块根据QSTAD分数反馈调整边界位置，确保层级一致性</li>
+<li><strong>假设</strong>：TAD边界表现为接触矩阵对角线上的信号中断（insulation），且层级越深的TAD边界信号越弱</li>
+</ul>
+<p><strong>文字流程</strong>：
+1. 将Hi-C数据转换为多分辨率.cool格式，进行balance归一化
+2. 第一层迭代（主迭代层）：Scorer计算全染色体范围的UBS和LBS曲线 → Matcher识别候选边界 → Fine localizer精调并组装初级TAD
+3. 第二层迭代（内部嵌套层）：在每个初级TAD内部，重新计算边界分数 → 识别子TAD边界 → 递归组装
+4. 重复第二层迭代直至无法识别新的子TAD
+5. 输出完整层级结构，计算每个TAD的QSTAD分数</p>
+<hr />
+<h2>08 核心模块拆解</h2>
+<table>
+<thead>
+<tr>
+<th>模块</th>
+<th>功能</th>
+<th>为何需要</th>
+<th>输入输出</th>
+<th>支撑证据</th>
+<th>移除后的已知或预期影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Scorer</strong></td>
+<td>计算每个bin的UBI/LBI分数，进而得到标准化的UBS/LBS边界分数曲线</td>
+<td>边界分数是识别TAD边界的基础信号；UBI/LBI分别捕捉TAD上边界（与下游交互强）和下边界（与上游交互强）的特征</td>
+<td>输入：归一化接触矩阵；输出：UBS/LBS分数曲线</td>
+<td>Methods 2.3节：公式(1)-(10)定义分数计算；Results 3.1节：分数曲线有效区分边界与非边界区域</td>
+<td>[预期效应] 移除后无法生成边界分数，算法无法识别任何TAD边界</td>
+</tr>
+<tr>
+<td><strong>Matcher</strong></td>
+<td>使用find_peaks识别边界分数曲线上的局部极小值，通过prominence参数P过滤噪声，匹配上下边界</td>
+<td>原始分数曲线噪声大，需要显著性过滤；P参数允许自适应区分强/弱边界</td>
+<td>输入：UBS/LBS曲线；输出：候选边界位置列表</td>
+<td>Methods 2.4节：P=0.2的设定基于六种细胞系的稳定性评估（Results 3.1节）；Fig 2b-c显示P=0.2时TADadjR²最优</td>
+<td>[预期效应] 移除后无法区分真实边界与噪声，导致大量假阳性边界</td>
+</tr>
+<tr>
+<td><strong>Fine localizer</strong></td>
+<td>精调边界位置，计算QSTAD分数，过滤低质量域，建立层级关系</td>
+<td>初步识别的边界位置可能偏移；需要质量评估来过滤不可靠的TAD</td>
+<td>输入：候选边界、接触矩阵；输出：精调后的TAD边界、QSTAD分数、层级关系</td>
+<td>Methods 2.5节：QSTAD定义见公式(15)；Results 3.1节：QSTAD&gt;0的TAD保留，过滤比例1.2%-27.4%（K562各染色体）</td>
+<td>[预期效应] 移除后边界位置精度下降，低质量TAD未被过滤，层级结构噪声增大</td>
+</tr>
+<tr>
+<td><strong>双层迭代机制</strong></td>
+<td>第一层识别初级TAD，第二层在初级TAD内部识别子TAD</td>
+<td>不同层级的TAD边界信号强度不同，需要分层处理</td>
+<td>输入：初级TAD边界；输出：嵌套子TAD层级</td>
+<td>Methods 2.4.2节：动态配对策略；Results 3.1节：识别出最多14层TAD层级</td>
+<td>[预期效应] 移除第二层后仅能识别初级TAD，无法解析嵌套结构</td>
+</tr>
+<tr>
+<td><strong>QSTAD质量评估</strong></td>
+<td>量化TAD内部交互与外部交互的对比强度</td>
+<td>需要客观指标评估TAD识别的可靠性</td>
+<td>输入：TAD边界、接触矩阵；输出：QSTAD分数</td>
+<td>Methods 2.5节公式(15)；Results 3.4节：QSTAD在六种细胞系中均显著高于其他方法</td>
+<td>[实测效应] 未单独消融，但QSTAD作为过滤标准直接影响最终TAD数量和质量</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>09 关键公式符号</h2>
+<p><strong>1. UBI/LBI分数计算（Methods 2.3节，公式1-6）</strong></p>
+<p>对于染色体上N个bin的接触矩阵X，bin i的UBI分数基于其与下游k个bin的交互强度：</p>
+<p>$$\text{UBI}<em>i = \frac{1}{k} \sum</em>{r=i+1}^{i+k} x_{ir}$$</p>
+<p>其中k = A/r（A为面积参数，r为分辨率）。</p>
+<p>标准化后的UBI分数：</p>
+<p>$$\text{UBI}<em>i^* = \frac{\text{UBI}<em>i - \mu</em>{\text{UBI}}}{\sigma</em>{\text{UBI}}}$$</p>
+<p>其中μ_UBI和σ_UBI分别为全染色体UBI值的均值和标准差。</p>
+<p>LBI分数对称地基于上游交互计算。</p>
+<p><strong>2. 边界分数（公式7-10）</strong></p>
+<p>上边界分数（UBS）：
+$$\text{UBS}_i = \text{DII}_i^{\text{upper}} - \text{UII}_i^{\text{upper}}$$</p>
+<p>其中DII_upper为下游交互强度（下游l个bin的UBI均值），UII_upper为上游交互强度（上游l个bin的UBI均值），l = I/r。</p>
+<p>下边界分数（LBS）对称定义。</p>
+<p><strong>3. TAD质量分数QSTAD（公式15）</strong></p>
+<p>$$\text{QS}<em>{\text{TAD}} = \frac{\bar{x}</em>{\text{intra}} - \bar{x}<em>{\text{inter}}}{\bar{x}</em>{\text{intra}} + \bar{x}_{\text{inter}}}$$</p>
+<p>其中x̄_intra为TAD内部交互均值（公式11），x̄_inter为TAD与外部交互均值（公式14，由x̄_up和x̄_down平均得到）。</p>
+<p><strong>4. 符号含义汇总</strong></p>
+<table>
+<thead>
+<tr>
+<th>符号</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>面积参数，用于计算交互分数的基因组范围</td>
+</tr>
+<tr>
+<td>I</td>
+<td>间隔参数，用于计算边界分数的上下游范围</td>
+</tr>
+<tr>
+<td>k</td>
+<td>A/r，面积范围内的bin数</td>
+</tr>
+<tr>
+<td>l</td>
+<td>I/r，间隔范围内的bin数</td>
+</tr>
+<tr>
+<td>UBI_i</td>
+<td>bin i的上边界交互分数</td>
+</tr>
+<tr>
+<td>LBI_i</td>
+<td>bin i的下边界交互分数</td>
+</tr>
+<tr>
+<td>UBS_i</td>
+<td>bin i的上边界分数</td>
+</tr>
+<tr>
+<td>LBS_i</td>
+<td>bin i的下边界分数</td>
+</tr>
+<tr>
+<td>QSTAD</td>
+<td>TAD质量分数，范围[-1, 1]</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>10 实验设计与证据链</h2>
+<h3>数据集与资源</h3>
+<ul>
+<li><strong>Hi-C数据</strong>：Rao et al. (2014) 发表的六种人类细胞系：IMR90, K562, KBM7, HMEC, NHEK, HUVEC</li>
+<li><strong>分辨率</strong>：5kb, 10kb, 25kb</li>
+<li><strong>表观遗传数据</strong>：ENCODE数据库的ChIP-seq（296个转录因子、12个组蛋白修饰）、ATAC-seq、RNA-seq数据（hg19）</li>
+<li><strong>基准平台</strong>：TADShop（2026年发表），包含33种TAD calling方法</li>
+<li><strong>计算环境</strong>：12th Gen Intel Core i9-12900处理器，32GB内存，WSL2环境</li>
+</ul>
+<h3>评测指标</h3>
+<ul>
+<li><strong>TADadjR²</strong>：TAD区域对原始接触矩阵的解释力</li>
+<li><strong>QSTAD</strong>：TAD质量分数</li>
+<li><strong>Jaccard Index (JI)</strong>：边界一致性</li>
+<li><strong>富集分数</strong>：表观遗传信号在边界区域的富集程度</li>
+</ul>
+<h3>实验列表</h3>
+<table>
+<thead>
+<tr>
+<th>实验</th>
+<th>检验的claim</th>
+<th>对比与条件</th>
+<th>结果</th>
+<th>支持的结论</th>
+<th>不支持更强的结论</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>参数敏感性分析</td>
+<td>P=0.2为最优设定</td>
+<td>P从0.15到0.35，步长0.05，六种细胞系</td>
+<td>P=0.2时TADadjR²稳定最优</td>
+<td>P=0.2是稳健的默认参数</td>
+<td>未测试P&lt;0.15或P&gt;0.35的极端情况</td>
+<td>Results 3.1节，Fig 2b-c</td>
+</tr>
+<tr>
+<td>与33种方法基准比较</td>
+<td>DeHierTAD性能优于现有方法</td>
+<td>TADShop平台，多种指标</td>
+<td>DeHierTAD在多个指标上表现稳定，在深度层级识别上显著优于其他方法</td>
+<td>DeHierTAD在层级深度上具有优势</td>
+<td>未报告所有33种方法的详细排名</td>
+<td>Results 3.4节，Fig 5</td>
+</tr>
+<tr>
+<td>与四种方法详细对比</td>
+<td>DeHierTAD识别更多TAD和更深层级</td>
+<td>与OnTAD, HiTAD, GRINCH, deDoc2在K562上对比</td>
+<td>DeHierTAD识别23,462个TAD，最大层级13层；其他方法TAD数6,952-14,007，最大层级2-13层</td>
+<td>DeHierTAD在TAD数量和层级深度上均领先</td>
+<td>更多TAD不一定意味着更准确，需功能验证</td>
+<td>Results 3.4节，Fig 6a</td>
+</tr>
+<tr>
+<td>表观遗传信号富集分析</td>
+<td>DeHierTAD边界具有生物学意义</td>
+<td>296个TF和12个HM在边界区域的富集</td>
+<td>CTCF、SMC3等结构蛋白显著富集于边界</td>
+<td>边界识别具有生物学有效性</td>
+<td>富集分析仅覆盖K562</td>
+<td>Results 3.2节，Fig 3</td>
+</tr>
+<tr>
+<td>CTCF方向性分析</td>
+<td>边界CTCF motif方向呈汇聚模式</td>
+<td>分析边界两侧CTCF motif方向</td>
+<td>观察到典型的汇聚型CTCF motif排列</td>
+<td>边界具有绝缘子功能特征</td>
+<td>未在所有细胞系中验证</td>
+<td>Results 3.2节</td>
+</tr>
+<tr>
+<td>高度嵌套TAD功能分析</td>
+<td>高度嵌套TAD与低表达、低可及性相关</td>
+<td>K562中层级≥8的TAD与ATAC-seq、RNA-seq整合</td>
+<td>98.4%的高度嵌套TAD属于SDAC Low/Medium，基因表达低；少数SDAC High/Highnest TAD表达较高</td>
+<td>高度嵌套TAD存在功能异质性</td>
+<td>因果关系未建立</td>
+<td>Results 4.2节，Fig 8</td>
+</tr>
+<tr>
+<td>跨细胞系一致性</td>
+<td>高度嵌套TAD特征跨细胞系保守</td>
+<td>六种细胞系中高度嵌套TAD的SDAC分布</td>
+<td>85.6%-98.4%的高度嵌套TAD属于SDAC Low/Medium</td>
+<td>高度嵌套TAD的低可及性特征跨细胞系保守</td>
+<td>功能富集分析仅详细报告了K562</td>
+<td>Results 4.2节</td>
+</tr>
+<tr>
+<td>计算效率评估</td>
+<td>DeHierTAD计算效率高</td>
+<td>5kb, 10kb, 25kb分辨率下与四种方法对比</td>
+<td>5kb下DeHierTAD 96秒/4.76GB；HiTAD约3600秒；OnTAD/GRINCH/deDoc2未完成</td>
+<td>DeHierTAD在高分辨率下具有显著效率优势</td>
+<td>仅测试了单染色体（chr1）</td>
+<td>Results 3.5节，S7 Table</td>
+</tr>
+<tr>
+<td>生物学重复一致性</td>
+<td>DeHierTAD结果可重复</td>
+<td>GM12878两个生物学重复</td>
+<td>平均JI=0.594，chr19最高0.678，chrX最低0.555</td>
+<td>超过一半的边界在重复中稳定</td>
+<td>JI&lt;0.6表明仍有较大变异</td>
+<td>Results 3.1节，S7 Fig</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>11 结论正确解读</h2>
+<ul>
+<li><strong>任务范围</strong>：本文仅针对bulk Hi-C数据中的TAD层级结构识别，不涉及单细胞Hi-C、HiChIP、PLAC-seq等其他3D基因组数据类型。</li>
+<li><strong>oracle/真值输入</strong>：无监督方法，不依赖标注数据。但参数选择（P=0.2, Amain=1Mb）基于六种细胞系的经验评估，存在一定的主观性。</li>
+<li><strong>端到端状态</strong>：从原始Hi-C数据到层级TAD结构输出的完整流程，但需要用户提供归一化后的.cool文件。</li>
+<li><strong>算力成本</strong>：在标准工作站（i9-12900, 32GB RAM）上，chr1在5kb分辨率下96秒完成，效率较高。</li>
+<li><strong>历史数据依赖</strong>：仅使用Rao et al. (2014)的数据集，未在更新的人类或模式生物数据集上验证。</li>
+<li><strong>模型依赖</strong>：不依赖深度学习或训练模型，完全基于信号处理和启发式规则。</li>
+<li><strong>最难情况</strong>：高分辨率（5kb）下数据稀疏性增加，深层TAD（≥8层）的边界信号极弱，识别难度大。</li>
+<li><strong>群体/领域边界</strong>：仅在人类细胞系中验证，未测试其他物种；仅覆盖成纤维细胞、血液细胞、上皮细胞等有限细胞类型。</li>
+<li><strong>不确定性</strong>：高度嵌套TAD与基因表达的关系是相关性而非因果性；QSTAD与TADadjR²的生物学意义未完全阐明。</li>
+</ul>
+<p><strong>有边界的复述</strong>：DeHierTAD能够在人类bulk Hi-C数据中识别多达14层的TAD层级结构，其边界具有表观遗传学意义（CTCF富集），且高度嵌套TAD大多与低染色质可及性和低基因表达相关，但这一关联的因果机制尚不明确，且方法未在单细胞数据和其他物种中验证。</p>
+<hr />
+<h2>12 作者自认局限</h2>
+<table>
+<thead>
+<tr>
+<th>局限</th>
+<th>具体表现</th>
+<th>作者提出的未来方向</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>未系统评估单细胞Hi-C数据</td>
+<td>DeHierTAD主要针对bulk Hi-C开发，scHi-C数据稀疏性和噪声可能影响性能</td>
+<td>采用metacell策略聚合邻近细胞以降低稀疏性；引入AI方法推断dropout contacts</td>
+<td>Discussion节</td>
+</tr>
+<tr>
+<td>因果关系未建立</td>
+<td>高度嵌套TAD与低表达、低可及性的关联是相关性，不能确定TAD层级结构是否直接导致基因抑制</td>
+<td>需要结合扰动实验（如CRISPR编辑边界）验证因果关系</td>
+<td>Discussion节</td>
+</tr>
+<tr>
+<td>跨物种泛化性未验证</td>
+<td>仅在人类细胞系中测试</td>
+<td>扩展到其他物种以评估泛化性</td>
+<td>Discussion节</td>
+</tr>
+<tr>
+<td>参数选择依赖经验</td>
+<td>P=0.2和Amain=1Mb基于六种细胞系的经验评估，可能不适用于所有数据集</td>
+<td>未明确提及</td>
+<td>Results 3.1节</td>
+</tr>
+<tr>
+<td>高度嵌套TAD的功能意义不完全清楚</td>
+<td>虽然观察到与低表达相关，但具体机制（如是否涉及PcG介导的抑制）未阐明</td>
+<td>需要进一步研究Polycomb蛋白在高度嵌套TAD中的作用</td>
+<td>Discussion节</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>13 批判性分析</h2>
+<table>
+<thead>
+<tr>
+<th>[Analysis] 观察</th>
+<th>潜在问题或替代解释</th>
+<th>为何重要</th>
+<th>如何检验</th>
+<th>依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>与33种方法的比较仅通过TADShop平台，未提供详细的逐项指标排名</td>
+<td>TADShop的评估指标可能偏向某些方法；未报告所有方法的详细得分，难以判断DeHierTAD的绝对优势</td>
+<td>基准比较的透明度影响结论可信度</td>
+<td>要求作者提供TADShop完整输出或独立复现比较</td>
+<td>Results 3.4节</td>
+</tr>
+<tr>
+<td>高度嵌套TAD（≥8层）数量较少（K562中950个），统计功效有限</td>
+<td>少数极端嵌套TAD可能由数据噪声或算法伪影导致</td>
+<td>核心生物学结论（低表达关联）可能受小样本影响</td>
+<td>在更多细胞系和独立数据集中验证；使用置换检验评估显著性</td>
+<td>Results 4.2节</td>
+</tr>
+<tr>
+<td>QSTAD与TADadjR²的生物学解释力未充分讨论</td>
+<td>两个指标可能衡量相似或重叠的方面；QSTAD&gt;0的阈值选择缺乏理论依据</td>
+<td>指标的有效性直接影响TAD质量评估的可靠性</td>
+<td>比较不同阈值下的TAD稳定性；与已知TAD边界（如CTCF ChIA-PET环锚点）交叉验证</td>
+<td>Methods 2.5节</td>
+</tr>
+<tr>
+<td>未报告DeHierTAD在低测序深度数据上的表现</td>
+<td>实际应用中许多数据集测序深度有限，算法在稀疏数据上的鲁棒性未知</td>
+<td>影响方法的实际可用性</td>
+<td>对原始数据进行不同比例的下采样，评估TAD识别稳定性</td>
+<td>未提供</td>
+</tr>
+<tr>
+<td>与OnTAD的架构相似性未充分讨论</td>
+<td>DeHierTAD声称"架构类似OnTAD但改进"，但未明确量化改进来源（是边界分数计算还是组装策略）</td>
+<td>明确创新点有助于方法学定位</td>
+<td>逐一替换DeHierTAD各模块为OnTAD对应模块，进行消融分析</td>
+<td>Methods 2.1节</td>
+</tr>
+<tr>
+<td>高度嵌套TAD的3D可视化仅展示了单个案例</td>
+<td>单个案例不足以支持"局部紧凑、全局松散"的普遍性结论</td>
+<td>可视化证据的普遍性存疑</td>
+<td>对多个高度嵌套TAD进行系统可视化，量化紧凑度指标</td>
+<td>Results 4.2节，Fig 8g</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>14 学到什么</h2>
+<blockquote>
+<p><strong>Agent 提炼的知识候选</strong></p>
+</blockquote>
+<h3>可迁移的概念</h3>
+<ol>
+<li>
+<p><strong>双层迭代策略（Two-layer iteration）</strong>：先粗后细的分层识别策略，可迁移到cpdch基因家族研究中——先识别cpdch基因所在的大尺度染色质邻域（TAD），再逐步聚焦到基因座内部的亚结构（如增强子-启动子互作域）。</p>
+</li>
+<li>
+<p><strong>边界分数（Boundary Score）的定量化</strong>：通过上游/下游交互强度的差异来量化边界强度，这一思路可迁移到cpdch基因家族——评估cpdch基因座边界处CTCF结合强度、绝缘子活性等。</p>
+</li>
+<li>
+<p><strong>Prominence参数自适应阈值</strong>：使用信号峰值的显著性（prominence）而非绝对阈值来识别边界，可迁移到cpdch基因家族——在识别cpdch基因调控元件（如增强子）时，使用prominence而非固定信号阈值。</p>
+</li>
+<li>
+<p><strong>QSTAD质量评估框架</strong>：通过内部/外部交互对比来评估结构质量，可迁移到cpdch基因家族——评估cpdch基因座内染色质环或调控域的质量。</p>
+</li>
+<li>
+<p><strong>SDOC（染色质可及性空间密度）指标</strong>：将ATAC-seq峰映射到3D空间并计算密度，可迁移到cpdch基因家族——评估cpdch基因座在3D空间中的可及性分布。</p>
+</li>
+</ol>
+<h3>可迁移的方法</h3>
+<ol>
+<li>
+<p><strong>多组学整合验证流程</strong>：Hi-C + ChIP-seq + ATAC-seq + RNA-seq的整合分析流程，可直接用于cpdch基因家族——分析cpdch基因座的染色质状态、可及性、表达水平之间的关系。</p>
+</li>
+<li>
+<p><strong>TAD层级与基因表达关联分析</strong>：将TAD层级深度与基因表达水平关联的分析框架，可迁移到cpdch基因家族——分析cpdch基因家族成员所在TAD的层级深度与其表达水平的关系。</p>
+</li>
+<li>
+<p><strong>跨细胞系保守性分析</strong>：在多种细胞系中验证TAD结构特征的保守性，可迁移到cpdch基因家族——评估cpdch基因家族成员在不同细胞类型中的TAD结构保守性。</p>
+</li>
+<li>
+<p><strong>计算效率基准测试方法</strong>：在标准工作站上记录运行时间和内存使用，可迁移到cpdch基因家族——当开发针对cpdch基因座的专用分析工具时，采用同样的效率评估标准。</p>
+</li>
+</ol>
+<h3>对cpdch基因家族研究的直接启示</h3>
+<p>[Analysis] 本文最直接的启示是：<strong>cpdch基因家族成员可能位于不同层级深度的TAD中，其转录调控机制可能因TAD层级环境而异</strong>。具体而言：
+- 位于浅层TAD（1-3层）的cpdch基因可能更多依赖CTCF介导的绝缘机制；
+- 位于深层TAD（≥8层）的cpdch基因可能处于更紧凑的染色质环境中，与低表达相关；
+- 少数高可及性的高度嵌套TAD中的cpdch基因可能具有特殊的调控机制（如相分离）。</p>
+<hr />
+<h2>15 与已有知识连接</h2>
+<ul>
+<li><strong>Dixon et al. (2012)</strong>：首次提出TAD概念，使用DI+HMM方法。本文的UBI/LBI分数可视为DI的改进版本，通过双向交互对比替代单向方向性指数。</li>
+<li><strong>Rao et al. (2014)</strong>：提供了本文使用的Hi-C数据集（六种细胞系），是Hi-C领域的基础数据资源。</li>
+<li><strong>OnTAD (2019)</strong>：本文方法架构与OnTAD最相似，但用双层迭代替代滑动窗口扫描。OnTAD的递归动态规划在深层嵌套时计算复杂度高，本文的迭代策略更高效。</li>
+<li><strong>HiTAD (2017)</strong>：基于交互频率目标函数的层级TAD识别方法。本文在TAD层级深度上超越了HiTAD（14层 vs 6层）。</li>
+<li><strong>GRINCH (2020)</strong>：基于NMF的TAD识别方法。本文与其在数学框架上完全不同，但都试图解决TAD层级问题。</li>
+<li><strong>deDoc2 (2022)</strong>：基于结构熵的TAD层级识别。本文在层级深度上优于deDoc2（14层 vs 2层）。</li>
+<li><strong>TADShop (2026)</strong>：本文使用的基准平台，提供33种TAD calling方法的标准化比较。</li>
+<li><strong>Ramírez et al. (2018)</strong>：关于TAD边界表观遗传特征的综述，本文的边界富集分析结果与其一致。</li>
+<li><strong>PcG介导的抑制域研究</strong>：本文观察到高度嵌套TAD与H3K27me3富集相关，与PcG介导的基因沉默研究相呼应，但未检测到核心PcG组分（EZH2/RING1B）的富集，提示可能存在非经典PcG机制。</li>
+</ul>
+<hr />
+<h2>16 研究想法</h2>
+<blockquote>
+<p><strong>Agent 生成的研究候选</strong></p>
+</blockquote>
+<h3>候选1：cpdch基因家族TAD层级环境与表达调控关系研究</h3>
+<ul>
+<li><strong>名称</strong>：cpdch基因家族TAD层级深度与转录活性的系统关联分析</li>
+<li><strong>来源局限/观察</strong>：本文发现高度嵌套TAD（≥8层）大多与低表达相关，但存在少数高表达亚群。cpdch基因家族成员可能分布在不同TAD层级环境中。</li>
+<li><strong>核心假设</strong>：cpdch基因家族成员的TAD层级深度与其表达水平呈负相关，且位于高可及性高度嵌套TAD中的cpdch基因具有独特的调控机制。</li>
+<li><strong>初步方法</strong>：①使用DeHierTAD在cpdch基因家族相关细胞系中识别TAD层级；②将cpdch基因按所在TAD层级深度分组；③比较各组间的表达水平、染色质可及性（ATAC-seq）、增强子活性（H3K27ac）差异；④对高表达亚群进行motif分析，寻找可能的特异性转录因子。</li>
+<li><strong>验证方式</strong>：在独立数据集（如TCGA相关癌症类型）中验证TAD层级与cpdch表达的关系；CRISPR干扰TAD边界后检测cpdch表达变化。</li>
+<li><strong>创新状态</strong>：unverified</li>
+</ul>
+<h3>候选2：基于DeHierTAD边界分数的cpdch基因座绝缘子活性评估</h3>
+<ul>
+<li><strong>名称</strong>：利用边界分数定量评估cpdch基因座CTCF绝缘功能</li>
+<li><strong>来源局限/观察</strong>：DeHierTAD的UBS/LBS分数可定量反映边界强度，且CTCF在边界富集。cpdch基因座的绝缘子活性可能与其调控敏感性相关。</li>
+<li><strong>核心假设</strong>：cpdch基因座边界的UBS/LBS分数强度与CTCF结合密度正相关，且边界强度影响cpdch基因对外部增强子的响应能力。</li>
+<li><strong>初步方法</strong>：①提取cpdch基因座边界的UBS/LBS分数；②与CTCF ChIP-seq信号进行相关性分析；③比较不同细胞系中cpdch基因座边界强度的差异；④结合eQTL数据，分析边界强度是否影响远端调控变异对cpdch表达的影响。</li>
+<li><strong>验证方式</strong>：CRISPR删除或突变cpdch基因座边界CTCF位点，检测对基因表达和染色质互作的影响。</li>
+<li><strong>创新状态</strong>：unverified</li>
+</ul>
+<h3>候选3：cpdch基因家族与高度嵌套TAD的共进化分析</h3>
+<ul>
+<li><strong>名称</strong>：cpdch基因家族成员在高度嵌套TAD中的进化保守性研究</li>
+<li><strong>来源局限/观察</strong>：本文发现高度嵌套TAD在不同细胞系中具有保守性特征。cpdch基因家族成员在进化中的TAD层级环境变化可能与其功能分化相关。</li>
+<li><strong>核心假设</strong>：cpdch基因家族成员中，位于高度嵌套TAD的成员在进化上更保守，且其TAD层级结构在物种间具有保守性。</li>
+<li><strong>初步方法</strong>：①在多个物种（人、小鼠、斑马鱼等）的Hi-C数据中识别cpdch基因同源基因的TAD层级；②比较TAD层级深度和边界位置的跨物种保守性；③分析TAD层级保守性与cpdch基因序列保守性的关联。</li>
+<li><strong>验证方式</strong>：使用HiC比较工具（如HiCExplorer的hicCompareMatrices）进行跨物种TAD结构比较。</li>
+<li><strong>创新状态</strong>：unverified</li>
+</ul>
+<h3>候选4：基于DeHierTAD的cpdch基因座3D结构可视化与相分离分析</h3>
+<ul>
+<li><strong>名称</strong>：cpdch基因座高度嵌套TAD的3D结构与相分离潜力分析</li>
+<li><strong>来源局限/观察</strong>：本文使用Pastis-PM2重建了TAD的3D结构，并观察到高度嵌套TAD可能形成相分离簇。cpdch基因座可能具有类似的3D结构特征。</li>
+<li><strong>核心假设</strong>：cpdch基因座的高度嵌套TAD在3D空间中形成紧凑的相分离结构，且该结构与基因沉默相关。</li>
+<li><strong>初步方法</strong>：①使用DeHierTAD识别cpdch基因座的TAD层级；②使用Pastis-PM2重建3D结构；③计算SDOC和3D紧凑度指标；④分析H3K27me3、HP1等异染色质标记在3D空间中的分布。</li>
+<li><strong>验证方式</strong>：使用超分辨率显微镜（如DNA-FISH）验证预测的3D结构。</li>
+<li><strong>创新状态</strong>：unverified</li>
+</ul>
+<h3>候选5：cpdch基因家族TAD层级与疾病相关突变的共定位分析</h3>
+<ul>
+<li><strong>名称</strong>：cpdch基因家族TAD层级边界与疾病相关SNV的共定位研究</li>
+<li><strong>来源局限/观察</strong>：TAD边界破坏与多种疾病相关。cpdch基因家族可能与特定疾病相关，其TAD边界区域的突变可能影响基因调控。</li>
+<li><strong>核心假设</strong>：cpdch基因家族TAD边界区域的疾病相关SNV通过破坏边界功能影响cpdch基因表达，从而参与疾病发生。</li>
+<li><strong>初步方法</strong>：①在cpdch基因家族TAD边界区域注释疾病相关SNV（GWAS、ClinVar）；②分析这些SNV是否位于CTCF结合基序内；③使用Hi-C数据验证SNV是否影响等位基因特异的染色质互作。</li>
+<li><strong>验证方式</strong>：在患者样本中验证TAD边界破坏与cpdch表达异常的关系。</li>
+<li><strong>创新状态</strong>：unverified</li>
+</ul></div>
+  </section>
+  
+  
+  <section>
+    <h2>审稿人评审</h2>
+    <div class="md"><h2>Review setup</h2>
+<ul>
+<li><strong>Input scope</strong> 全文（含摘要、方法、验证、应用、讨论、结论）</li>
+<li><strong>Assessment boundary</strong> 仅基于提供的稿件文本进行评估，不涉及外部数据或代码验证</li>
+<li><strong>Shared manuscript claim summary</strong> 作者提出 DeHierTAD，一种基于双层迭代策略的层次化 TAD 识别算法，声称其能检测深达 14 级的嵌套 TAD 结构，并通过表观遗传信号富集、多细胞系应用及与四种现有方法的比较，证明其生物学有效性和竞争性能</li>
+<li><strong>Visible evidence base</strong> 摘要、方法描述（2.1–2.5 节）、参数选择与鲁棒性分析（3.1 节）、表观遗传富集分析（3.2–3.3 节）、与 TADShop 及四种方法的比较（3.4 节）、跨细胞系应用（4.1 节）、功能分析（4.2 节）、讨论与结论</li>
+<li><strong>Missing materials affecting confidence</strong> 图 1–8 及 S1–S12 图的具体内容未提供；S1–S9 表数据未提供；代码与软件可用性未说明；TADShop 基准测试的具体统计方法和显著性阈值未详细描述；Pastis-PM2 3D 重建的参数和验证未提供</li>
+</ul>
+<h2>Reviewer</h2>
+<ul>
+<li><strong>Overall assessment</strong> 该稿件提出了一种针对层次化 TAD 检测的新算法，在方法设计上有一定新意，尤其是双层迭代策略和动态配对机制。然而，核心结论的支撑证据在多个关键环节存在不足：算法与 OnTAD 的实质性差异未充分量化；生物学验证主要依赖描述性分析，缺乏统计检验；与现有方法的比较在指标选择和公平性上存在疑问；高度嵌套 TAD 的功能解释缺乏直接实验证据。稿件目前处于"方法可行但结论未充分确立"的状态。</li>
+<li><strong>Who would be interested in the results, and why</strong> 计算基因组学与 3D 基因组领域的研究者会对该方法感兴趣，特别是关注 TAD 层次结构检测和比较的研究组。开发新 TAD caller 的工具类论文在领域内有持续需求，PLoS Genetics 的读者群中也有部分从事染色质结构功能研究的小组可能关注其生物学发现。</li>
+<li><strong>Major strengths</strong> 1. 算法设计有明确动机，针对深层嵌套 TAD 检测这一真实痛点；2. 双层迭代策略在计算效率上有潜在优势，初步数据支持这一点；3. 跨六个细胞系的应用显示了方法的泛化能力；4. 高度嵌套 TAD 与低表达、低可及性的关联是一个有趣的观察，尽管因果性未确立。</li>
+<li>
+<p><strong>Major Concerns</strong></p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-M1</p>
+</li>
+<li><strong>Severity</strong> Major</li>
+<li><strong>Blocking</strong> Yes</li>
+<li><strong>Axis</strong> 方法新颖性与实质性差异</li>
+<li><strong>Claim pointer</strong> "DeHierTAD employs a two-layer iteration process instead of a series of sliding windows, and utilizes hierarchical assembly rather than a recursive algorithm"（2.1 节）</li>
+<li><strong>Evidence pointer</strong> 2.1 节；图 1</li>
+<li><strong>Concern</strong> 作者承认 DeHierTAD 架构与 OnTAD 相似，但声称的改进（双层迭代 vs 滑动窗口、层次化组装 vs 递归算法）缺乏定量比较来证明这些改动带来了实质性优势。文中未提供 DeHierTAD 与 OnTAD 在相同数据集上的检测结果差异分析，也未说明这些架构改动如何具体改善了深层嵌套 TAD 的检测能力。</li>
+<li><strong>Why it matters</strong> 如果核心算法改进不能转化为可量化的性能提升，那么"novel algorithm"的定位就缺乏依据。审稿人和读者需要看到并排比较，而不仅仅是描述性声明。</li>
+<li>
+<p><strong>Resolution test</strong> 在相同数据集和分辨率下，提供 DeHierTAD 与 OnTAD 的检测结果对比，包括 TAD 数量、边界一致性、层次深度分布及计算效率的定量差异，并说明这些差异的生物学意义。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-M2</p>
+</li>
+<li><strong>Severity</strong> Major</li>
+<li><strong>Blocking</strong> Yes</li>
+<li><strong>Axis</strong> 生物学验证的统计严谨性</li>
+<li><strong>Claim pointer</strong> "The biological fidelity of these boundaries was rigorously validated by distinct epigenetic signal enrichment"（摘要）</li>
+<li><strong>Evidence pointer</strong> 3.2 节；图 3</li>
+<li><strong>Concern</strong> 表观遗传富集分析的方法描述不完整。作者定义了 enrichment score，但未说明该评分的统计显著性如何评估。文中提到"one-tailed tests with a significance level of 5%"，但未说明多重检验校正方法，也未提供效应量或置信区间。此外，富集分析仅针对 K562 的 level 1 TAD 进行了详细展示，其他细胞系和层次的分析结果仅在补充材料中提及。</li>
+<li><strong>Why it matters</strong> "Rigorous validation"需要明确的统计框架。如果富集分析缺乏适当的统计控制，生物学有效性的结论就不可靠。</li>
+<li>
+<p><strong>Resolution test</strong> 提供完整的统计检验描述，包括零假设、多重检验校正方法、效应量及置信区间。对至少两个细胞系的主要层次进行同样的分析，以证明结论的普适性。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-M3</p>
+</li>
+<li><strong>Severity</strong> Major</li>
+<li><strong>Blocking</strong> Yes</li>
+<li><strong>Axis</strong> 基准比较的公平性与指标选择</li>
+<li><strong>Claim pointer</strong> "benchmarking against 33 TAD callers via TADShop confirms DeHierTAD's stable performance across multiple metrics"（摘要）</li>
+<li><strong>Evidence pointer</strong> 3.4 节；图 5</li>
+<li><strong>Concern</strong> TADShop 比较的具体结果呈现不充分。文中提到 DeHierTAD 在 insulation score 上表现优异，但在结构蛋白富集和组蛋白修饰指标上仅达到平均水平。作者未解释这种差异的原因，也未讨论不同指标之间的权衡。此外，与四种具体方法的比较中，GRINCH 和 deDOC2 在 5 kb 分辨率下未能完成分析，这限制了比较的完整性。</li>
+<li><strong>Why it matters</strong> 基准测试的目的是展示方法的综合性能。选择性报告有利指标而回避不利指标会削弱结论的可信度。</li>
+<li>
+<p><strong>Resolution test</strong> 提供所有评估指标的完整结果，包括 DeHierTAD 排名靠后的指标。讨论不同指标间的权衡及其对方法适用场景的影响。对于未能完成分析的方法，说明原因并讨论这种缺失对比较结论的影响。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-M4</p>
+</li>
+<li><strong>Severity</strong> Major</li>
+<li><strong>Blocking</strong> No</li>
+<li><strong>Axis</strong> 高度嵌套 TAD 的生物学解释</li>
+<li><strong>Claim pointer</strong> "highly nested TADs may have reduced chromatin accessibility" 及 "These highly nested TADs with reduced chromatin accessibility and reduced transcriptional activity reminded us of heterochromatin and previously reported PcG-mediated repressive domains"（4.2 节）</li>
+<li><strong>Evidence pointer</strong> 4.2 节；图 8</li>
+<li><strong>Concern</strong> 高度嵌套 TAD 与低表达、低可及性的关联是描述性观察，缺乏因果证据。作者提到 PcG 介导的抑制域，但在代表性 TAD 中未检测到 EZH2 或 RING1B 富集，这一矛盾未被充分讨论。此外，高度嵌套 TAD 在 A/B 区室中分布相似，这与"抑制性结构单元"的解释存在张力。</li>
+<li><strong>Why it matters</strong> 如果高度嵌套 TAD 的生物学意义是论文的核心发现之一，那么需要更严谨的证据来支持功能解释，而非仅凭关联性推测。</li>
+<li>
+<p><strong>Resolution test</strong> 提供扰动实验（如 CRISPR 编辑边界或敲除候选因子）或至少提供更深入的多组学整合分析，以区分"结构导致功能"与"功能反映结构"的可能性。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-M5</p>
+</li>
+<li><strong>Severity</strong> Major</li>
+<li><strong>Blocking</strong> No</li>
+<li><strong>Axis</strong> 参数敏感性与可重复性</li>
+<li><strong>Claim pointer</strong> "The prominence (P) metric... is determined based on specific dataset characteristics"（2.1 节）</li>
+<li><strong>Evidence pointer</strong> 2.1 节；3.1 节</li>
+<li><strong>Concern</strong> P 值的选择被描述为"基于特定数据集特征"，但未提供系统的参数敏感性分析。作者测试了 P 从 0.15 到 0.35 的范围，但未说明不同 P 值对最终 TAD 层次结构的影响程度。此外，Amain 的默认值设定为 1 Mb 的依据是"prior knowledge"，但未提供不同 Amain 下结果稳定性的定量评估。</li>
+<li><strong>Why it matters</strong> 参数敏感性直接影响方法的可重复性和推广性。如果结果对参数选择高度敏感，那么用户在不同数据集上的应用将面临不确定性。</li>
+<li>
+<p><strong>Resolution test</strong> 提供参数敏感性分析，展示 P 和 Amain 在合理范围内变化时，TAD 数量、边界位置和层次深度的变化幅度。建议提供自动参数选择策略或更明确的指导原则。</p>
+</li>
+<li>
+<p><strong>Minor Comments</strong></p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-m1</p>
+</li>
+<li><strong>Severity</strong> Minor</li>
+<li><strong>Axis</strong> 方法描述完整性</li>
+<li><strong>Affected element</strong> 2.3 节 Scorer 模块</li>
+<li><strong>Evidence pointer</strong> 2.3 节</li>
+<li><strong>Issue</strong> 公式 (1)–(10) 在文本中以文字描述形式出现，但未以编号公式形式呈现。读者难以准确理解标准化和归一化的具体步骤。</li>
+<li>
+<p><strong>Required correction</strong> 以标准数学公式格式呈现所有方程，并明确每个符号的定义和维度。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-m2</p>
+</li>
+<li><strong>Severity</strong> Minor</li>
+<li><strong>Axis</strong> 结果呈现</li>
+<li><strong>Affected element</strong> 3.4 节 TADShop 比较</li>
+<li><strong>Evidence pointer</strong> 图 5</li>
+<li><strong>Concern</strong> 图 5 的具体内容未提供，无法评估 DeHierTAD 在各项指标上的具体表现。文中提到的"mean"值缺乏具体数值。</li>
+<li>
+<p><strong>Required correction</strong> 在正文或补充材料中提供所有比较指标的具体数值和统计检验结果。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-m3</p>
+</li>
+<li><strong>Severity</strong> Minor</li>
+<li><strong>Axis</strong> 生物学解释</li>
+<li><strong>Affected element</strong> 4.2 节 功能富集分析</li>
+<li><strong>Evidence pointer</strong> 图 8a</li>
+<li><strong>Concern</strong> 功能富集分析仅报告了 top 20 条目，且未提供富集分析的完整统计结果（如 adjusted p-value、基因列表）。</li>
+<li>
+<p><strong>Required correction</strong> 提供完整的富集分析结果表，包括所有显著条目、统计显著性和涉及的基因列表。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-m4</p>
+</li>
+<li><strong>Severity</strong> Minor</li>
+<li><strong>Axis</strong> 讨论深度</li>
+<li><strong>Affected element</strong> 5. Discussion</li>
+<li><strong>Evidence pointer</strong> 5 节</li>
+<li><strong>Concern</strong> 讨论部分对高度嵌套 TAD 与异染色质关联的推测缺乏对替代解释的讨论，例如测序深度、比对偏差等技术因素可能造成的影响。</li>
+<li>
+<p><strong>Required correction</strong> 增加对技术伪影和替代解释的讨论，增强结论的平衡性。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-m5</p>
+</li>
+<li><strong>Severity</strong> Minor</li>
+<li><strong>Axis</strong> 文献引用</li>
+<li><strong>Affected element</strong> 全文</li>
+<li><strong>Evidence pointer</strong> 多处</li>
+<li><strong>Issue</strong> 部分关键声明缺乏引用支撑，例如"TAD sizes range from 30 kb to 2 Mb"（2.4.1 节）和"PcG proteins can mediate chromatin looping"（4.2 节）。</li>
+<li><strong>Required correction</strong> 为所有非原创性声明补充适当的文献引用。</li>
+</ul>
+<h2>Risk / unsupported claims</h2>
+<ul>
+<li>"Rigorous validation" 的表述与当前统计方法描述不匹配，富集分析的显著性检验缺乏多重比较校正</li>
+<li>高度嵌套 TAD 与低表达、低可及性的关联被赋予功能解释，但缺乏因果证据</li>
+<li>DeHierTAD 与 OnAD 的架构差异被描述为"enhancement"，但未提供定量比较</li>
+<li>TADShop 基准测试中"stable performance"的结论基于选择性呈现的指标</li>
+<li>跨细胞系的一致性和保守性结论缺乏正式的统计检验</li>
+<li>3D 重建（Pastis-PM2）的生物学有效性未经验证，仅作为可视化工具使用</li>
+<li>参数 P 和 Amain 的默认值设定缺乏系统的敏感性分析支撑</li>
+</ul></div>
+  </section>
+  
+</article>
+</main>
+</body>
+</html>

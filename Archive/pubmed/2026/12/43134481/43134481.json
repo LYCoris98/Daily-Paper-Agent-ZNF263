@@ -1,0 +1,238 @@
+{
+  "identity": {
+    "pmid": "43134481",
+    "doi": "10.64898/2026.11.24.768880",
+    "title": "Transcriptional activation forms insulation boundaries through cohesin-independent decompaction and cohesin-dependent barrier formation."
+  },
+  "content": {
+    "abstract": "How 3D genome structure regulates transcription has been intensely studied, but how transcription regulates 3D genome structure remains poorly understood. To elucidate this relationship, we integrate Region Capture Micro-C and simultaneous live-cell imaging of CTCF chromatin looping and inducible nascent transcription at the Fbn2 locus with 3D polymer modeling and perturbation experiments. We find that transcription activation induces cohesin-independent insulation boundary formation at the Fbn2 promoter, locus decompaction, and faster chromatin dynamics. We also show that transcriptional bursts interfere with CTCF loop formation in living cells. Using 3D polymer modeling to distinguish plausible mechanistic models, we find that transcription-induced gene body decompaction can explain increased mobility and cohesin-independent insulation, while a polymerase-associated barrier to loop extrusion can explain transcription-linked looping changes. Together, these results reveal cohesin-dependent and -independent mechanisms through which transcription can establish insulation and regulate 3D genome structure.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Drayton, Jamie A",
+        "Jha, Asmita",
+        "Toppen, Jack",
+        "Manley, Sean",
+        "Hansen, Anders S"
+      ],
+      "short_names": [
+        "Drayton JA",
+        "Jha A",
+        "Toppen J",
+        "Manley S",
+        "Hansen AS"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-9759-3505",
+        "ORCID: 0000-0002-2612-551X",
+        "ORCID: 0009-0007-7327-2604",
+        "ORCID: 0000-0001-7540-7858"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Drayton, Jamie A",
+        "short_name": "Drayton JA",
+        "identifiers": [
+          "0000-0002-9759-3505"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Jha, Asmita",
+        "short_name": "Jha A",
+        "identifiers": [
+          "0000-0002-2612-551X"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Toppen, Jack",
+        "short_name": "Toppen J",
+        "identifiers": [
+          "0009-0007-7327-2604"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Manley, Sean",
+        "short_name": "Manley S",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Hansen, Anders S",
+        "short_name": "Hansen AS",
+        "identifiers": [
+          "0000-0001-7540-7858"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Nov 25",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/04 11:32",
+    "fetched_at": "2026-12-07 09:54:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43134481",
+      "34197738",
+      "40374602",
+      "33545664",
+      "36897969",
+      "35180428",
+      "25703332",
+      "38206813",
+      "35420890",
+      "41497651",
+      "42258543",
+      "37076620",
+      "40060486",
+      "32680543",
+      "39093600",
+      "42146630",
+      "41980771",
+      "37126401",
+      "30146161",
+      "37961446",
+      "29593713",
+      "42981188",
+      "40063813",
+      "41622199",
+      "32631111",
+      "37726281",
+      "42925159",
+      "21502535",
+      "29077530",
+      "37536339",
+      "32065581",
+      "41102415",
+      "36482254",
+      "32698000",
+      "39709822",
+      "42427660",
+      "35687682",
+      "36129789",
+      "32294452",
+      "39605491",
+      "40181539",
+      "38585764",
+      "20219941",
+      "28475897",
+      "42030945",
+      "39777468",
+      "39229045",
+      "31968256",
+      "35691341",
+      "42127908",
+      "43067829",
+      "39721581",
+      "42239201",
+      "36471071",
+      "34518235",
+      "34309513",
+      "32393311",
+      "35440598",
+      "40586309",
+      "40025499",
+      "34413016",
+      "35585235",
+      "41951674",
+      "31937660",
+      "42146483",
+      "34297911",
+      "35740532",
+      "39169755",
+      "30940740",
+      "42845544",
+      "29217591",
+      "40436628",
+      "31666380",
+      "40628528",
+      "32293525",
+      "39988079",
+      "35710842",
+      "24415941",
+      "19956766",
+      "28520978",
+      "36182691",
+      "41648525",
+      "42050930",
+      "32572210",
+      "39160275",
+      "41138076",
+      "41699137",
+      "25299688",
+      "23760082",
+      "42757441",
+      "42065963",
+      "35048511",
+      "33692212",
+      "33558242",
+      "41415375",
+      "27582050",
+      "42177279",
+      "33247104",
+      "18235444",
+      "41254162"
+    ],
+    "review": [
+      "43134481",
+      "33545664",
+      "32631111",
+      "29077530",
+      "39709822",
+      "35691341",
+      "35740532",
+      "39169755",
+      "30940740",
+      "42757441"
+    ],
+    "pmc": [
+      "13826456"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43134481/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.64898/2026.11.24.768880",
+        "provider": "Cold Spring Harbor Laboratory",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

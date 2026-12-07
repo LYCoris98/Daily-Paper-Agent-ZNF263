@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43134481",
+  "title": "Transcriptional activation forms insulation boundaries through cohesin-independent decompaction and cohesin-dependent barrier formation.",
+  "authors": "Drayton, Jamie A; Jha, Asmita; Toppen, Jack; Manley, Sean; Hansen, Anders S",
+  "journal": "bioRxiv : the preprint server for biology",
+  "published_date": "2026-12-04",
+  "window": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "score": 4,
+  "one_liner_zh": "该文研究转录激活如何通过cohesin依赖和非依赖机制形成绝缘边界，与cpcdh基因家族无直接关联，但3D基因组结构调控机制可借鉴。",
+  "abstract": "How 3D genome structure regulates transcription has been intensely studied, but how transcription regulates 3D genome structure remains poorly understood. To elucidate this relationship, we integrate Region Capture Micro-C and simultaneous live-cell imaging of CTCF chromatin looping and inducible nascent transcription at the Fbn2 locus with 3D polymer modeling and perturbation experiments. We find that transcription activation induces cohesin-independent insulation boundary formation at the Fbn2 promoter, locus decompaction, and faster chromatin dynamics. We also show that transcriptional bursts interfere with CTCF loop formation in living cells. Using 3D polymer modeling to distinguish plausible mechanistic models, we find that transcription-induced gene body decompaction can explain increased mobility and cohesin-independent insulation, while a polymerase-associated barrier to loop extrusion can explain transcription-linked looping changes. Together, these results reveal cohesin-dependent and -independent mechanisms through which transcription can establish insulation and regulate 3D genome structure.",
+  "abstract_zh": "3D基因组结构如何调控转录已被深入研究，但转录如何调控3D基因组结构仍知之甚少。为阐明这一关系，我们整合了Region Capture Micro-C、CTCF染色质环化的活细胞同步成像、Fbn2基因座的可诱导新生转录，以及3D聚合物建模和扰动实验。我们发现，转录激活在Fbn2启动子处诱导形成不依赖cohesin的绝缘边界、基因座解压缩以及更快的染色质动力学。我们还表明，转录爆发在活细胞中干扰CTCF环的形成。利用3D聚合物建模区分可能的机制模型，我们发现转录诱导的基因体解压缩可解释增强的移动性和不依赖cohesin的绝缘，而聚合酶相关的环挤压屏障可解释转录相关的环化变化。综合来看，这些结果揭示了cohesin依赖性和非依赖性机制，通过这些机制，转录可建立绝缘并调控3D基因组结构。",
+  "has_fulltext": true,
+  "fulltext_source": "pmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43134481/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43134481/",
+  "paper_page_path": "papers/pubmed/43134481/index.html"
+}

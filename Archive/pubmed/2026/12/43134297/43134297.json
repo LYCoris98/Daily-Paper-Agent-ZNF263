@@ -1,0 +1,236 @@
+{
+  "identity": {
+    "pmid": "43134297",
+    "doi": "10.64898/2026.05.27.728299",
+    "title": "Nuclear confinement from matrix stiffness drives epigenomic reprogramming of gingival fibroblasts."
+  },
+  "content": {
+    "abstract": "Stromal fibroblasts reside in a three-dimensional (3D) extracellular matrix (ECM) that physically confines the cell and its nucleus. Nuclear mechanobiology studies have relied largely on two-dimensional substrates, on which cells spread freely without confinement. Therefore, it remains largely unknown how confinement in 3D stiff tissues regulates the fibroblast epigenome. Healthy human gingiva is characterized by a dense, stiff collagen ECM that undergoes softening in periodontal disease. A reduction in collagen in human gingiva correlated with elevated stromal H3K27 acetylation. In 3D hydrogels with stiffness matched to healthy and diseased gingiva, stiffness-dependent matrix confinement compacted the fibroblast nucleus, folded the nuclear envelope, and maintained low H3K27 acetylation through DNA methyltransferase activity, independently of actomyosin contractility. Stiff-matrix confinement increased DNA methylation at pericentromeric satellite repeats and decreased it at CTCF motifs. A stochastic chromatin model showed that broadening the range of chromatin contacts is sufficient to increase methylation in highly methylated regions and decrease it in less methylated regions, with changes concentrated at methylation-domain boundaries in both the model and the data. Stiff-matrix confinement also reduced CTCF occupancy uniformly across the genome, independent of CTCF expression and local DNA methylation. These changes led to hypomethylation of collagen gene promoter sequences, whereas hypermethylation of the MAP3K14 promoter attenuated non-canonical NF-kappaB inflammatory signaling. These findings establish stiffness-dependent 3D confinement as a physical regulator of the stromal epigenome and inflammatory states and motivate new mechanotherapies that restore tissue stiffness to resolve stromal cell states in chronic inflammatory diseases.",
+    "keywords": [],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Makkar, Hardik",
+        "Vinayak, Vinayak",
+        "Ko, Kang",
+        "Wells, Rebecca G",
+        "Shenoy, Vivek",
+        "Vining, Kyle H"
+      ],
+      "short_names": [
+        "Makkar H",
+        "Vinayak V",
+        "Ko K",
+        "Wells RG",
+        "Shenoy V",
+        "Vining KH"
+      ],
+      "auids": [
+        "ORCID: 0000-0002-8416-4138",
+        "ORCID: 0000-0003-2967-8846",
+        "ORCID: 0000-0002-4009-879X"
+      ],
+      "affiliations": []
+    },
+    "xml": [
+      {
+        "full_name": "Makkar, Hardik",
+        "short_name": "Makkar H",
+        "identifiers": [
+          "0000-0002-8416-4138"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Vinayak, Vinayak",
+        "short_name": "Vinayak V",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Ko, Kang",
+        "short_name": "Ko K",
+        "identifiers": [
+          "0000-0003-2967-8846"
+        ],
+        "affiliations": []
+      },
+      {
+        "full_name": "Wells, Rebecca G",
+        "short_name": "Wells RG",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Shenoy, Vivek",
+        "short_name": "Shenoy V",
+        "identifiers": [],
+        "affiliations": []
+      },
+      {
+        "full_name": "Vining, Kyle H",
+        "short_name": "Vining KH",
+        "identifiers": [
+          "0000-0002-4009-879X"
+        ],
+        "affiliations": []
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "bioRxiv : the preprint server for biology"
+    ],
+    "journal_abbrev": [
+      "bioRxiv"
+    ],
+    "pub_date": "2026 Nov 23",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Preprint"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/04 11:32",
+    "fetched_at": "2026-12-07 09:54:10"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43134297",
+      "41656824",
+      "41279650",
+      "34174172",
+      "42064093",
+      "42454288",
+      "42341972",
+      "42035970",
+      "39863917",
+      "42035719",
+      "26762314",
+      "40245877",
+      "37996060",
+      "41915876",
+      "40764058",
+      "30414485",
+      "41895622",
+      "32350144",
+      "24707837",
+      "38750915",
+      "42148308",
+      "32548118",
+      "41072595",
+      "43051148",
+      "41386414",
+      "29987046",
+      "35081431",
+      "41867830",
+      "43095128",
+      "41716664",
+      "41696151",
+      "31714734",
+      "29246104",
+      "38345101",
+      "40160211",
+      "25669020",
+      "38335719",
+      "31255664",
+      "42920585",
+      "39250820",
+      "42349051",
+      "37889253",
+      "18039862",
+      "42989017",
+      "33900463",
+      "24712441",
+      "39094522",
+      "16332236",
+      "42965721",
+      "27881410",
+      "30108174",
+      "41502510",
+      "42995764",
+      "31431171",
+      "27654881",
+      "41151627",
+      "42849828",
+      "26331248",
+      "38350556",
+      "34246802",
+      "42960724",
+      "41985400",
+      "40315698",
+      "33393105",
+      "37955339",
+      "38179698",
+      "22689955",
+      "38972624",
+      "36880435",
+      "37294468",
+      "41890082",
+      "19887575",
+      "25284029",
+      "39950757",
+      "36693942",
+      "31298559",
+      "28578028",
+      "35187856",
+      "35551999",
+      "41129196",
+      "40856628",
+      "37459474",
+      "42784661",
+      "40657916",
+      "35770636",
+      "27820156",
+      "39164826",
+      "22838023",
+      "41958972",
+      "40579317",
+      "43041878",
+      "38354231",
+      "42692235",
+      "40971508",
+      "23798429",
+      "37659729",
+      "39104319",
+      "43019508",
+      "35205794",
+      "17567861"
+    ],
+    "review": [
+      "43134297",
+      "42989017",
+      "37294468"
+    ],
+    "pmc": [
+      "13826313"
+    ],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43134297/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://doi.org/10.64898/2026.05.27.728299",
+        "provider": "Cold Spring Harbor Laboratory",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}
