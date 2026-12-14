@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43177756",
+  "title": "Macrophage CTCF-CMPK2 signaling drives pulmonary hypertension via oxidized mtDNA-dependent innate activation.",
+  "authors": "Zhuang, Tao; Wu, Wei-Jia; Zhang, Tong; Li, Yan; Zhu, Jia-Ming; Mao, Kun-Yi; Wu, Wen-Run; Li, Meng-Ju; Xu, Hong-Yang; Wang, Qiang; Zuo, Jun-Li; Zuo, Xiang-Rong",
+  "journal": "Cardiovascular research",
+  "published_date": "2026-12-12",
+  "window": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "score": 0,
+  "one_liner_zh": "该文研究巨噬细胞CTCF-CMPK2信号通路在肺动脉高压中的作用，与cpcdh基因家族课题无关。",
+  "abstract": "AIMS: Pulmonary hypertension (PH) is characterized by robust macrophage infiltration, yet the mechanistic link between macrophage dysfunction and disease progression remains poorly defined. The transcriptional repressor CTCF is known to modulate macrophage inflammation in a tissue-specific manner, but its role in PH pathogenesis has not been established. METHODS AND RESULTS: CTCF is significantly downregulated in lung alveolar and perivascular macrophages from both PH patients and rodent models. Myeloid-specific deletion of Ctcf exacerbates SU5416/hypoxia (HySu)-induced PH. Mechanistically, CTCF deficiency promotes mitochondrial DNA (mtDNA) synthesis and release, triggering cGAS-dependent innate immune activation via CMPK2 upregulation. Therapeutic targeting of this axis with the CMPK2 inhibitor nordihydroguaiaretic acid (NDGA) or myeloid-specific Cmpk2 knockout reverses mitochondrial dysfunction and attenuates PH in both wild-type and CTCF-deficient macrophages across multiple models. Single-cell RNA sequencing further reveals that NDGA treatment reduces macrophage senescence and ameliorates age-related PH. CONCLUSIONS: This study demonstrates that macrophage mitochondrial dysfunction aggravates PH progression via the CTCF/CMPK2-oxidized mtDNA-cGAS pathway and identifies CMPK2 inhibition as a promising therapeutic strategy to mitigate vascular remodeling in PH.",
+  "abstract_zh": "目的：肺动脉高压（PH）以大量巨噬细胞浸润为特征，但巨噬细胞功能障碍与疾病进展之间的机制联系仍不明确。已知转录抑制因子CTCF以组织特异性方式调节巨噬细胞炎症，但其在PH发病机制中的作用尚未确立。方法与结果：在PH患者和啮齿动物模型中，CTCF在肺肺泡和血管周围巨噬细胞中显著下调。髓系特异性敲除Ctcf加重SU5416/低氧（HySu）诱导的PH。机制上，CTCF缺陷促进线粒体DNA（mtDNA）合成和释放，通过CMPK2上调触发cGAS依赖性先天免疫激活。通过CMPK2抑制剂去甲二氢愈创木酸（NDGA）或髓系特异性Cmpk2敲除靶向该轴，可在多种模型中逆转野生型和CTCF缺陷巨噬细胞的线粒体功能障碍并减轻PH。单细胞RNA测序进一步揭示，NDGA治疗减少巨噬细胞衰老并改善年龄相关PH。结论：本研究证明巨噬细胞线粒体功能障碍通过CTCF/CMPK2-氧化mtDNA-cGAS通路加重PH进展，并确定CMPK2抑制是缓解PH血管重塑的有前景的治疗策略。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43177756/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43177756/",
+  "paper_page_path": "papers/pubmed/43177756/index.html"
+}

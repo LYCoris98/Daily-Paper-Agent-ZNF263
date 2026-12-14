@@ -1,0 +1,137 @@
+{
+  "identity": {
+    "pmid": "43180638",
+    "doi": "10.1007/s13205-026-05172-5",
+    "title": "Integrated evaluation of the CCCTC-binding factor across digestive system cancers reveals diagnostic, prognostic, and immune associations."
+  },
+  "content": {
+    "abstract": "CCCTC-binding factor (CTCF) is a chromatin organizer with context-dependent roles in cancer. We integrated The Cancer Genome Atlas data, protein-expression evidence, reverse transcription quantitative polymerase chain reaction validation, cross-cancer pathway analysis, immune features and four non-digestive-cancer ICI-treated cohorts to evaluate CTCF across seven digestive system cancers and separate immunotherapy settings. CTCF was upregulated in all seven cancers and discriminated tumor from normal samples within retrospective TCGA datasets, with areas under the receiver operating characteristic curve (AUCs) of 0.801-1.000. Higher CTCF expression showed an independent association with poorer overall survival after adjustment for available covariates in hepatocellular carcinoma (hazard ratio [HR], 1.432; concordance index [C-index], 0.702) and pancreatic adenocarcinoma (HR, 1.535; C-index, 0.716). Cross-cancer integration identified 241 positively and 176 negatively correlated consensus genes, with recurrent enrichment of E2F targets and the G2/M checkpoint. CTCF expression was associated with inferred immune-cell composition and microsatellite instability, and higher expression was associated with improved survival within four ICI-treated melanoma, urothelial-carcinoma, and renal-cell-carcinoma cohorts (HRs, 0.409-0.628), without establishing digestive-cancer immunotherapy utility or a treatment-predictive effect. CTCF knockdown reduced 96-hour proliferation by 48.2% in Huh7 cells and 43.2% in PANC-1 cells. These findings nominate CTCF as a context-dependent molecular feature with within-cohort diagnostic discrimination, cancer-specific prognostic associations, and treatment-context-associated immune relevance requiring external validation.",
+    "keywords": [
+      "CCCTC binding factor",
+      "Cancer diagnosis",
+      "Digestive system cancers",
+      "Prognosis",
+      "Tumor immunity"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Luo, Linfei",
+        "Xiong, Xiaofeng",
+        "Wu, Zhengqiang",
+        "Zhao, Liangwu",
+        "Wang, Fenfen",
+        "Wen, Zhili"
+      ],
+      "short_names": [
+        "Luo L",
+        "Xiong X",
+        "Wu Z",
+        "Zhao L",
+        "Wang F",
+        "Wen Z"
+      ],
+      "auids": [],
+      "affiliations": [
+        "Second Affiliated Hospital of Nanchang University, Nanchang, China. ROR: https://ror.org/01nxv5c88. GRID: grid.412455.3. ISNI: 0000 0004 1756 5980",
+        "Jiangxi Medical College, Nanchang University, Jiangxi, China. ROR: https://ror.org/042v6xz23. GRID: grid.260463.5. ISNI: 0000 0001 2182 8825",
+        "Second Affiliated Hospital of Nanchang University, Nanchang, China. ROR: https://ror.org/01nxv5c88. GRID: grid.412455.3. ISNI: 0000 0004 1756 5980",
+        "Jiangxi Medical College, Nanchang University, Jiangxi, China. ROR: https://ror.org/042v6xz23. GRID: grid.260463.5. ISNI: 0000 0001 2182 8825",
+        "Second Affiliated Hospital of Nanchang University, Nanchang, China. ROR: https://ror.org/01nxv5c88. GRID: grid.412455.3. ISNI: 0000 0004 1756 5980",
+        "Second Affiliated Hospital of Nanchang University, Nanchang, China. ROR: https://ror.org/01nxv5c88. GRID: grid.412455.3. ISNI: 0000 0004 1756 5980",
+        "Jiangxi Medical College, Nanchang University, Jiangxi, China. ROR: https://ror.org/042v6xz23. GRID: grid.260463.5. ISNI: 0000 0001 2182 8825",
+        "Second Affiliated Hospital of Nanchang University, Nanchang, China. ROR: https://ror.org/01nxv5c88. GRID: grid.412455.3. ISNI: 0000 0004 1756 5980",
+        "Second Affiliated Hospital of Nanchang University, Nanchang, China. ROR: https://ror.org/01nxv5c88. GRID: grid.412455.3. ISNI: 0000 0004 1756 5980"
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Luo, Linfei",
+        "short_name": "Luo L",
+        "identifiers": [],
+        "affiliations": [
+          "Second Affiliated Hospital of Nanchang University, Nanchang, China.",
+          "Jiangxi Medical College, Nanchang University, Jiangxi, China."
+        ]
+      },
+      {
+        "full_name": "Xiong, Xiaofeng",
+        "short_name": "Xiong X",
+        "identifiers": [],
+        "affiliations": [
+          "Second Affiliated Hospital of Nanchang University, Nanchang, China.",
+          "Jiangxi Medical College, Nanchang University, Jiangxi, China."
+        ]
+      },
+      {
+        "full_name": "Wu, Zhengqiang",
+        "short_name": "Wu Z",
+        "identifiers": [],
+        "affiliations": [
+          "Second Affiliated Hospital of Nanchang University, Nanchang, China."
+        ]
+      },
+      {
+        "full_name": "Zhao, Liangwu",
+        "short_name": "Zhao L",
+        "identifiers": [],
+        "affiliations": [
+          "Second Affiliated Hospital of Nanchang University, Nanchang, China.",
+          "Jiangxi Medical College, Nanchang University, Jiangxi, China."
+        ]
+      },
+      {
+        "full_name": "Wang, Fenfen",
+        "short_name": "Wang F",
+        "identifiers": [],
+        "affiliations": [
+          "Second Affiliated Hospital of Nanchang University, Nanchang, China."
+        ]
+      },
+      {
+        "full_name": "Wen, Zhili",
+        "short_name": "Wen Z",
+        "identifiers": [],
+        "affiliations": [
+          "Second Affiliated Hospital of Nanchang University, Nanchang, China."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "3 Biotech"
+    ],
+    "journal_abbrev": [
+      "3 Biotech"
+    ],
+    "pub_date": "2027 Jan",
+    "pub_year": "2027",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/13 05:42",
+    "fetched_at": "2026-12-14 15:46:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43180638"
+    ],
+    "review": [
+      "43180638"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [],
+    "text_mined": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43163440",
+  "title": "Diagnostic Impact of Integrated Molecular Testing in Nodal T-follicular Helper Cell Lymphoma Mimicking Castleman Disease and Classic Hodgkin Lymphoma: A Report of Two Cases.",
+  "authors": "Shah, Bhaumik; Abdolahi, Mitra; Ahmed, Fahad; Khanal, Rashmi; Nejati, Reza",
+  "journal": "Cureus",
+  "published_date": "2026-12-10",
+  "window": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "score": 0,
+  "one_liner_zh": "该文讨论nTFHL淋巴瘤的诊断，与cpcdh基因家族无关。",
+  "abstract": "Nodal T-follicular helper cell lymphoma (nTFHL) has a broad morphologic spectrum and can closely mimic Castleman disease (CD) and classic Hodgkin lymphoma (CHL), particularly in limited biopsies and when flow cytometry is noncontributory. We report two diagnostically challenging cases in which the diagnosis was established by integrating histopathology, T-follicular helper (TFH) immunophenotyping, T-cell receptor (TCR) clonality testing, and targeted next-generation sequencing (NGS). Case 1 was a 64-year-old woman whose excisional lymph node biopsy showed regressed germinal centers, prominent high endothelial venules (HEVs), and hyalinized \"lollipop\" vessels resembling CD. Initial immunohistochemistry and flow cytometry were noncontributory. Clonal TCR gene rearrangement, NGS demonstrating DNMT3A R882H and two TET2 mutations (variant allele frequencies 26-33%), and subsequent TFH-marker staining established nTFHL with Castleman-like features. CD30 positivity (>20%) supported selection of brentuximab vedotin-based systemic therapy. Case 2 was an 82-year-old man with previously treated follicular lymphoma whose supraclavicular core biopsy contained CD30-positive Hodgkin/Reed-Sternberg (HRS)-like cells, initially suggesting CHL. Clonal TCR rearrangement, RHOA G17V, multiple TET2 variants (variant allele frequencies 36-44%), and a CTCF splice-site variant supported angioimmunoblastic-type nTFHL. Chromosomal microarray analysis (CMA), performed only in this case, showed complex genomic imbalances and was supportive rather than required for diagnosis. The patient completed six cycles of brentuximab vedotin, cyclophosphamide, doxorubicin, and prednisone with a complete metabolic response and remains in remission on observation. These cases illustrate a practical stepwise approach: Castleman-like nodal architecture with focal atypia, or HRS-like cells in a T-cell-rich background, should prompt TFH immunophenotyping and TCR clonality testing. Targeted NGS can be added in selected inconclusive cases. TET2 and DNMT3A mutations and TCR clonality alone are not independently diagnostic. Comprehensive molecular testing is most useful when conventional evaluation is insufficient, rather than as a routine first-line approach.",
+  "abstract_zh": "结节性T滤泡辅助细胞淋巴瘤（nTFHL）具有广泛的形态学谱系，在有限活检及流式细胞术无诊断价值时，可高度模拟Castleman病（CD）和经典型霍奇金淋巴瘤（CHL）。我们报告两例诊断具有挑战性的病例，其诊断通过整合组织病理学、T滤泡辅助细胞（TFH）免疫表型分析、T细胞受体（TCR）克隆性检测及靶向下一代测序（NGS）得以确立。病例1为64岁女性，其淋巴结切除活检显示退化的生发中心、显著的高内皮微静脉（HEVs）及透明样变“棒棒糖”血管，类似CD。初始免疫组织化学及流式细胞术无诊断价值。克隆性TCR基因重排、NGS检测到DNMT3A R882H及两个TET2突变（变异等位基因频率26-33%），以及随后的TFH标志物染色，确立了具有Castleman样特征的nTFHL。CD30阳性（>20%）支持选择基于brentuximab vedotin的系统治疗。病例2为82岁男性，既往接受过滤泡性淋巴瘤治疗，其锁骨上核心活检含有CD30阳性的霍奇金/Reed-Sternberg（HRS）样细胞，最初提示CHL。克隆性TCR重排、RHOA G17V、多个TET2变异（变异等位基因频率36-44%）及CTCF剪接位点变异支持血管免疫母细胞型nTFHL。染色体微阵列分析（CMA）仅在本病例中实施，显示复杂的基因组失衡，对诊断起支持作用而非必需。患者完成了六个周期的brentuximab vedotin、环磷酰胺、多柔比星和泼尼松治疗，获得完全代谢缓解，目前观察中保持缓解状态。这些病例展示了一种实用的分步方法：具有Castleman样淋巴结结构伴局灶异型性，或T细胞丰富背景中的HRS样细胞，应促使进行TFH免疫表型分析及TCR克隆性检测。在选定的不确定病例中可加做靶向NGS。TET2和DNMT3A突变及TCR克隆性单独并不具有独立诊断价值。全面分子检测在常规评估不足时最为有用，而非作为常规一线方法。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "",
+  "review_path": "",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43163440/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43163440/",
+  "paper_page_path": "papers/pubmed/43163440/index.html"
+}

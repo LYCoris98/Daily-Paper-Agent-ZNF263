@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43144908",
+  "title": "Novel Architectural C2H2 Proteins, ZAF3 and PITF, Interact with CP190 and Bind to Drosophila Gene Promoters.",
+  "authors": "Vasileva, Yulia V; Klimenko, Natalia S; Cherezov, Roman O; Kachaev, Zaur M; Slovokhotov, Ivan Y; Umnova, Anastasia A; Fedotova, Anna A; Vorontsova, Yulia E; Maksimenko, Oksana G; Georgiev, Pavel G",
+  "journal": "Biochemistry. Biokhimiia",
+  "published_date": "2026-12-07",
+  "window": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "score": 6,
+  "one_liner_zh": "该文研究果蝇中与CP190互作的新型C2H2锌指蛋白ZAF3和PITF，虽非cpcdh基因家族，但其对C2H2蛋白家族及启动子结合机制的研究方法可借鉴。",
+  "abstract": "Drosophila transcription factors that contain clusters of C2H2-type zinc finger domains are collectively referred to as architectural C2H2 proteins. Only a small fraction of architectural C2H2 proteins have been studied in Drosophila. The best-characterized among them include CTCF, Su(Hw), Pita, ZIPIC, and M1BP, which are involved in the organization of active promoters and insulators, as well as specific long-range chromatin contacts. Most of the described C2H2 proteins interact with the BTB/POZ protein CP190, which is required for the organization of active promoters and insulators. In this study, we identified three new C2H2 proteins that interact with CP190: the previously characterized ZAF1 (ZAD and Architectural Function 1), and two novel proteins, CG2712 (ZAF3) and CG2116 (Pitf). Using a yeast two-hybrid system, we showed that ZAF3 interacts with the BTB domain of CP190, whereas ZAF1 and Pitf interact with two regions of CP190 located immediately downstream of the BTB domain. ChIP-seq analysis of the ZAF3 and Pitf binding sites in Drosophila embryos showed that both proteins, like the previously characterized ZAF1, are predominantly associated with promoters of housekeeping genes. Binding motifs for ZAF3, Pitf, M1BP, and ZIPIC most frequently colocalize in various combinations within gene promoters. The M1BP and ZIPIC proteins are critical for Drosophila development, and their inactivation results in lethality at the late embryonic stage. Despite the large number of promoter binding sites, deletion of the genes encoding ZAF3 and Pitf does not affect Drosophila viability, as was previously shown for ZAF1. These findings suggest that ZAF1, ZAF3, and Pitf perform partially redundant functions related to increasing the stability of promoter activity for genes important for Drosophila development.",
+  "abstract_zh": "含有成簇C2H2型锌指结构域的果蝇转录因子统称为结构型C2H2蛋白。在果蝇中，仅有少部分结构型C2H2蛋白被研究过。其中研究最深入的包括CTCF、Su(Hw)、Pita、ZIPIC和M1BP，它们参与活性启动子和绝缘子的组织，以及特定的长程染色质接触。大多数已描述的C2H2蛋白与BTB/POZ蛋白CP190相互作用，而CP190是组织活性启动子和绝缘子所必需的。在本研究中，我们鉴定了三种与CP190相互作用的新C2H2蛋白：先前已表征的ZAF1（ZAD和结构功能1），以及两种新蛋白CG2712（ZAF3）和CG2116（Pitf）。利用酵母双杂交系统，我们证明ZAF3与CP190的BTB结构域相互作用，而ZAF1和Pitf与CP190的BTB结构域下游紧邻的两个区域相互作用。对果蝇胚胎中ZAF3和Pitf结合位点的ChIP-seq分析显示，这两种蛋白与先前表征的ZAF1类似，主要与管家基因的启动子相关联。ZAF3、Pitf、M1BP和ZIPIC的结合基序在基因启动子内以各种组合方式最频繁地共定位。M1BP和ZIPIC蛋白对果蝇发育至关重要，它们的失活会导致晚期胚胎阶段的致死性。尽管存在大量启动子结合位点，但编码ZAF3和Pitf的基因缺失并不影响果蝇的生存能力，这与先前对ZAF1的观察结果一致。这些发现表明，ZAF1、ZAF3和Pitf执行部分冗余的功能，这些功能与增强对果蝇发育重要基因的启动子活性稳定性有关。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43144908/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43144908/",
+  "paper_page_path": "papers/pubmed/43144908/index.html"
+}

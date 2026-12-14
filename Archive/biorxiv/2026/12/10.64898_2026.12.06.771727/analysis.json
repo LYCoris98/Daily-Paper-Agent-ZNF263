@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.12.06.771727",
+  "title": "Benchmarking DNA sequence models on molecular features underlying enhancer–promoter communication",
+  "authors": "Pritchard SK; Sheth MU; Gschwind AR; Tan Y; Kundaje A; Engreitz JM",
+  "journal": "bioRxiv",
+  "published_date": "2026-12-09",
+  "window": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "score": 6,
+  "one_liner_zh": "该文评估长上下文DNA序列模型在预测增强子-启动子通讯相关分子特征上的表现，虽不直接涉及cpcdh基因家族，但其机制导向的基准方法和调控元件建模思路可为本课题提供借鉴。",
+  "abstract": "Long-context DNA sequence models show promise at linking distal regulatory variants and enhancers to target genes. However, datasets to benchmark these capabilities are limited, and it is unclear how well these models learn molecular features known to govern enhancer–promoter communication. Here, we use newly emerging genomic perturbation datasets to evaluate the ability of recent DNA sequence models such as AlphaGenome 1, AlphaGenome 2, and Cerberus to predict the effects of distal variants and elements on gene expression, as well as key intermediate molecular features. Evaluated against CRISPR datasets of distal elements, both AlphaGenome models significantly outperformed simpler models in K562 cells, a cell line that is heavily represented in the models’ training data, but the difference was significant only for AlphaGenome 2 in another CRISPRi dataset from other cell types. In CRISPR prime editing datasets measuring sequence edits or deletions, sequence model predictions of distal edits showed low concordance with measured effects on expression. Examining underlying molecular parameters, AlphaGenome 1 performed better at predicting enhancer activity and basal promoter activity than promoter responsiveness and CTCF-mediated gene expression. Together, these results suggest that predicting distal regulatory effects requires more than longer sequence context: models must also learn how the sequences in and around enhancers and promoters encode key regulatory parameters. We propose that mechanism-focused benchmarks, such as those presented here, will help to evaluate model performance, interpret model reasoning, and identify opportunities for improvement.",
+  "abstract_zh": "长上下文DNA序列模型在连接远端调控变异和增强子与目标基因方面展现出潜力。然而，用于基准测试这些能力的数据集有限，且尚不清楚这些模型在多大程度上学习了已知调控增强子-启动子通讯的分子特征。在此，我们利用新兴的基因组扰动数据集，评估了近期DNA序列模型（如AlphaGenome 1、AlphaGenome 2和Cerberus）预测远端变异和元件对基因表达影响的能力，以及关键的中间分子特征。针对远端元件的CRISPR数据集评估显示，在K562细胞中，两种AlphaGenome模型均显著优于较简单的模型，该细胞系在模型训练数据中占比很高，但在来自其他细胞类型的另一个CRISPRi数据集中，仅AlphaGenome 2表现出显著差异。在测量序列编辑或删除的CRISPR prime editing数据集中，序列模型对远端编辑的预测与测量的表达效应一致性较低。在检查底层分子参数时，AlphaGenome 1在预测增强子活性和基础启动子活性方面优于预测启动子响应性和CTCF介导的基因表达。综合来看，这些结果表明，预测远端调控效应需要的不只是更长的序列上下文：模型还必须学习增强子和启动子内部及周围的序列如何编码关键调控参数。我们提出，以机制为中心的基准测试（如本文所述）将有助于评估模型性能、解释模型推理，并识别改进机会。",
+  "has_fulltext": true,
+  "fulltext_source": "europepmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771727",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771727",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.12.06.771727/index.html"
+}

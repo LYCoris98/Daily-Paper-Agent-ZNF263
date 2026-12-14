@@ -1,0 +1,76 @@
+## Review setup
+- **Input scope** Abstract only
+- **Assessment boundary** Claims and conclusions as stated in the abstract; no methods, figures, or supplementary data were provided for verification
+- **Shared manuscript claim summary** The authors claim that HOXA9, beyond its known role as a transcriptional driver in AML, functions as a chromatin architectural protein. They report that HOXA9 is required for maintaining AML-associated TADs, chromatin insulation, and long-range regulatory loops; that its deletion or acute degradation disrupts 3D genome organization and collapses leukemic transcriptional programs; that HOXA9 cooperates with CTCF and cohesin in loop extrusion and boundary reinforcement; and that a newly identified HOXA9 target, NHLRC2, is essential for leukemogenesis in vivo.
+- **Visible evidence base** Abstract text only; no figures, tables, methods, or supplementary materials provided
+- **Missing materials affecting confidence** All primary data, experimental details, statistical analyses, and validation results; the entire Methods section; all figures and tables; any supplementary information
+
+## Reviewer
+- **Overall assessment** The abstract presents a potentially significant conceptual advance, positioning HOXA9 as a genome architectural regulator rather than solely a transcription factor. The claim that a sequence-specific transcription factor reinforces chromatin boundary insulation through cooperation with CTCF and cohesin is mechanistically interesting and would be of broad interest if rigorously supported. However, the abstract alone provides no quantitative evidence, no experimental detail, and no statistical support. The central claims, particularly the mechanistic model and the in vivo requirement for NHLRC2, cannot be evaluated from the supplied material. The work may be substantial, but the evidence base provided is insufficient to assess technical soundness or to establish the case.
+- **Who would be interested in the results, and why** Researchers in leukemia biology, 3D genome organization, chromatin architecture, and transcriptional regulation. The work bridges two usually separate fields, namely AML pathogenesis and genome folding mechanisms, and would interest those studying how transcription factors interface with structural proteins such as CTCF and cohesin. The identification of NHLRC2 as a functional HOXA9 target may also interest translational researchers seeking new therapeutic vulnerabilities in AML.
+- **Major strengths** The conceptual framing is novel and potentially field-shifting. The abstract clearly distinguishes the proposed architectural role from the canonical enhancer-regulatory function of HOXA9. The use of multiple complementary approaches, including Hi-C, genetic deletion, acute degradation, and in vivo leukemogenesis assays, suggests a comprehensive experimental strategy. The identification of a specific downstream target, NHLRC2, adds a concrete and testable element to the model.
+- **Major Concerns**
+  - **Concern ID** R1-M1
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Evidence sufficiency
+  - **Claim pointer** "Hi-C analyses show that HOXA9 is required to preserve AML-associated TADs, maintain chromatin insulation, and stabilize long-range regulatory loops."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The abstract states that Hi-C analyses demonstrate these architectural requirements, but no quantitative metrics are provided. No insulation scores, boundary strengths, loop intensities, or statistical comparisons are reported. It is unclear whether the observed changes are partial or complete, reproducible across biological replicates, or specific to HOXA9 loss versus secondary effects of transcriptional collapse.
+  - **Why it matters** The central claim of the paper is that HOXA9 has a direct architectural role. If the Hi-C changes are modest or confounded by global transcriptional shutdown, the conclusion would be substantially weakened. The distinction between a primary architectural function and a downstream consequence of gene expression changes is critical.
+  - **Resolution test** Provide insulation score quantifications, boundary strength statistics, loop calling with FDR thresholds, and evidence that architectural changes precede or are independent of transcriptional changes, for example through time-course experiments after acute HOXA9 degradation.
+  - **Concern ID** R1-M2
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Mechanistic support
+  - **Claim pointer** "Mechanistically, HOXA9 cooperates with CTCF and cohesin to regulate loop extrusion and reinforce boundary integrity."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The mechanistic model is stated as fact, but no evidence is described. It is unclear whether the authors demonstrate direct physical interaction between HOXA9 and CTCF or cohesin, whether they show co-occupancy at boundaries, or whether they perturb CTCF or cohesin function to establish epistasis. The phrase "cooperates with" is ambiguous and could mean many different things.
+  - **Why it matters** This is the mechanistic core of the paper. Without evidence for how HOXA9 interfaces with the loop extrusion machinery, the claim remains speculative. The distinction between direct cooperation and indirect effects on chromatin state is essential.
+  - **Resolution test** Provide evidence of physical or genetic interaction, such as co-immunoprecipitation, ChIP-seq co-occupancy at boundaries, or rescue experiments with CTCF or cohesin mutants. Show that HOXA9 loss affects loop extrusion dynamics in a manner consistent with the proposed model.
+  - **Concern ID** R1-M3
+  - **Severity** Major
+  - **Blocking** Yes
+  - **Axis** Functional validation
+  - **Claim pointer** "Integrative multiomics analyses define a HOXA9-centered 3D regulatory network and identify a previously unrecognized HOXA9 target, NHLRC2, that is essential for leukemogenesis in vivo."
+  - **Evidence pointer** Abstract; location not provided
+  - **Concern** The claim that NHLRC2 is essential for leukemogenesis in vivo is a strong functional statement, but no experimental detail is provided. It is unclear what model systems were used, what the magnitude of the effect was, whether the phenotype was fully penetrant, and whether NHLRC2 rescue restores leukemogenesis in HOXA9-deficient cells.
+  - **Why it matters** This is the most translational claim in the abstract. If NHLRC2 is truly essential, it represents a potential therapeutic target. However, the evidence base is entirely absent from the abstract, making the claim unverifiable.
+  - **Resolution test** Provide survival curves, leukemia burden measurements, and statistical comparisons for in vivo experiments. Show that NHLRC2 overexpression or activation rescues the HOXA9-loss phenotype, establishing functional epistasis.
+- **Minor Comments**
+  - **Concern ID** R1-m1
+  - **Severity** Minor
+  - **Axis** Clarity
+  - **Affected element** "AML-associated TADs"
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The term "AML-associated TADs" is not defined. It is unclear whether these are TADs that are differentially organized in AML versus normal cells, or TADs that are associated with AML-relevant genes.
+  - **Required correction** Define the term explicitly, for example by specifying the comparison used to identify these TADs and the criteria for calling them AML-associated.
+  - **Concern ID** R1-m2
+  - **Severity** Minor
+  - **Axis** Scope
+  - **Affected element** "across molecularly diverse AML subtypes"
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The abstract claims that the framework applies across molecularly diverse AML subtypes, but no subtype information is provided. It is unclear how many subtypes were tested and whether the architectural role of HOXA9 is conserved across them.
+  - **Required correction** Specify which AML subtypes were examined and provide evidence that the architectural function is conserved, or temper the claim to reflect the actual experimental coverage.
+  - **Concern ID** R1-m3
+  - **Severity** Minor
+  - **Axis** Terminology
+  - **Affected element** "chromatin boundary insulation"
+  - **Evidence pointer** Abstract; location not provided
+  - **Issue** The term is used without operational definition. It is unclear whether this refers to CTCF-mediated insulation, boundary strength as measured by Hi-C, or a functional assay such as a boundary reporter.
+  - **Required correction** Provide an operational definition of the term as used in the study, with reference to the specific assay or metric employed.
+- **Technical failings that need to be addressed before the case is established** R1-M1, R1-M2, R1-M3. The abstract does not provide sufficient quantitative or mechanistic evidence to establish any of the three central claims. The case cannot be assessed without the underlying data.
+- **Assessment against Nature-style criteria** 
+  - Originality: High. The proposal that HOXA9 acts as a genome architectural organizer is conceptually novel and extends beyond the conventional view of HOXA9 as a transcriptional regulator.
+  - Scientific importance: Potentially high. If established, the work would link a key leukemia oncogene to the fundamental mechanisms of genome folding, with implications for both basic chromatin biology and AML pathogenesis.
+  - Interdisciplinary readership: Likely broad. The work would appeal to chromatin biologists, cancer researchers, and those interested in gene regulation, though the abstract currently does not provide enough mechanistic detail to fully engage these audiences.
+  - Technical soundness: Not assessable from the abstract. No methods, statistics, or controls are described.
+  - Readability for nonspecialists: The abstract is clearly written and accessible, with technical terms used appropriately. However, the density of claims without supporting detail may be challenging for nonspecialists to evaluate.
+- **Recommendation posture** Currently not established from the provided evidence. The conceptual advance is promising and the experimental strategy appears comprehensive, but the abstract alone does not permit evaluation of technical soundness or the validity of the central claims. A full assessment requires the complete manuscript, figures, and methods.
+
+## Risk / unsupported claims
+- The claim that HOXA9 is required to preserve AML-associated TADs, maintain chromatin insulation, and stabilize long-range regulatory loops is unsupported without quantitative Hi-C data.
+- The claim that HOXA9 cooperates with CTCF and cohesin to regulate loop extrusion is unsupported without mechanistic evidence.
+- The claim that NHLRC2 is essential for leukemogenesis in vivo is unsupported without experimental details.
+- The claim that the framework applies across molecularly diverse AML subtypes is unsupported without subtype-specific data.
+- The general statement that HOXA9 is a "key organizer of higher-order genome architecture" is a strong conclusion that cannot be evaluated from the abstract alone.

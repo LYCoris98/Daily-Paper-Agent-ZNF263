@@ -1,0 +1,206 @@
+{
+  "identity": {
+    "pmid": "43159479",
+    "doi": "10.1126/sciadv.aeh2302",
+    "title": "HOXA9 reinforces chromatin boundary insulation to maintain leukemia-associated genome architecture."
+  },
+  "content": {
+    "abstract": "Aberrant HOXA activation is widely viewed as a transcriptional driver of leukemogenesis in acute myeloid leukemia. Here, we uncover an unexpected architectural role for HOXA9 in maintaining leukemic three-dimensional (3D) genome organization. Hi-C analyses show that HOXA9 is required to preserve AML-associated topologically associating domains (TADs), maintain chromatin insulation, and stabilize long-range regulatory loops. Genetic deletion and acute HOXA9 degradation disrupt 3D chromatin architecture, weaken enhancer-promoter connectivity, and collapse core leukemic transcriptional programs. Mechanistically, HOXA9 cooperates with CTCF and cohesin to regulate loop extrusion and reinforce boundary integrity, extending its function beyond canonical enhancer regulation. Integrative multiomics analyses define a HOXA9-centered 3D regulatory network and identify a previously unrecognized HOXA9 target, NHLRC2, that is essential for leukemogenesis in vivo. Together, these findings establish HOXA9 as a key organizer of higher-order genome architecture and provide a framework for its aberrant activation across molecularly diverse AML subtypes.",
+    "keywords": [],
+    "mesh_terms": [
+      "*Homeodomain Proteins/genetics/metabolism",
+      "*Chromatin/genetics/metabolism",
+      "Humans",
+      "Animals",
+      "CCCTC-Binding Factor/metabolism/genetics",
+      "*Leukemia, Myeloid, Acute/genetics/metabolism/pathology",
+      "Gene Expression Regulation, Leukemic",
+      "Mice",
+      "Cell Cycle Proteins/metabolism/genetics",
+      "Cohesins",
+      "Promoter Regions, Genetic",
+      "Enhancer Elements, Genetic"
+    ],
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Wang, Xue Qing",
+        "Yang, Wentao",
+        "Feng, Fan",
+        "Shum, Miranda",
+        "Bell, Oliver",
+        "Liu, Jie",
+        "Zhang, Xiaotian",
+        "Dou, Yali"
+      ],
+      "short_names": [
+        "Wang XQ",
+        "Yang W",
+        "Feng F",
+        "Shum M",
+        "Bell O",
+        "Liu J",
+        "Zhang X",
+        "Dou Y"
+      ],
+      "auids": [
+        "ORCID: 0000-0003-4951-5788",
+        "ORCID: 0000-0002-5990-312X",
+        "ORCID: 0009-0000-2225-3250",
+        "ORCID: 0000-0002-7639-5948",
+        "ORCID: 0000-0002-9504-0587",
+        "ORCID: 0000-0002-9533-4761",
+        "ORCID: 0000-0002-4040-1429"
+      ],
+      "affiliations": [
+        "Department of Medicine, Norris Comprehensive Cancer Center, University of Southern California, Los Angeles, CA 90033, USA.",
+        "Department of Medicine, Norris Comprehensive Cancer Center, University of Southern California, Los Angeles, CA 90033, USA.",
+        "Gilbert S. Omenn Department of Computational Medicine & Bioinformatics, University of Michigan, Ann Arbor, MI 48105, USA.",
+        "Department of Medicine, Norris Comprehensive Cancer Center, University of Southern California, Los Angeles, CA 90033, USA.",
+        "Department of Cancer Biology, Norris Comprehensive Cancer Center, University of Southern California, Los Angeles, CA 90033, USA.",
+        "Gilbert S. Omenn Department of Computational Medicine & Bioinformatics, University of Michigan, Ann Arbor, MI 48105, USA.",
+        "Department of Biochemistry and Molecular Biology, McGovern Medical School, University of Texas Health Science Center at Houston, Houston, TX 77030, USA.",
+        "Department of Medicine, Norris Comprehensive Cancer Center, University of Southern California, Los Angeles, CA 90033, USA.",
+        "Department of Cancer Biology, Norris Comprehensive Cancer Center, University of Southern California, Los Angeles, CA 90033, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Wang, Xue Qing",
+        "short_name": "Wang XQ",
+        "identifiers": [
+          "0000-0003-4951-5788"
+        ],
+        "affiliations": [
+          "Department of Medicine, Norris Comprehensive Cancer Center, University of Southern California, Los Angeles, CA 90033, USA."
+        ]
+      },
+      {
+        "full_name": "Yang, Wentao",
+        "short_name": "Yang W",
+        "identifiers": [],
+        "affiliations": [
+          "Department of Medicine, Norris Comprehensive Cancer Center, University of Southern California, Los Angeles, CA 90033, USA."
+        ]
+      },
+      {
+        "full_name": "Feng, Fan",
+        "short_name": "Feng F",
+        "identifiers": [
+          "0000-0002-5990-312X"
+        ],
+        "affiliations": [
+          "Gilbert S. Omenn Department of Computational Medicine & Bioinformatics, University of Michigan, Ann Arbor, MI 48105, USA."
+        ]
+      },
+      {
+        "full_name": "Shum, Miranda",
+        "short_name": "Shum M",
+        "identifiers": [
+          "0009-0000-2225-3250"
+        ],
+        "affiliations": [
+          "Department of Medicine, Norris Comprehensive Cancer Center, University of Southern California, Los Angeles, CA 90033, USA."
+        ]
+      },
+      {
+        "full_name": "Bell, Oliver",
+        "short_name": "Bell O",
+        "identifiers": [
+          "0000-0002-7639-5948"
+        ],
+        "affiliations": [
+          "Department of Cancer Biology, Norris Comprehensive Cancer Center, University of Southern California, Los Angeles, CA 90033, USA."
+        ]
+      },
+      {
+        "full_name": "Liu, Jie",
+        "short_name": "Liu J",
+        "identifiers": [
+          "0000-0002-9504-0587"
+        ],
+        "affiliations": [
+          "Gilbert S. Omenn Department of Computational Medicine & Bioinformatics, University of Michigan, Ann Arbor, MI 48105, USA."
+        ]
+      },
+      {
+        "full_name": "Zhang, Xiaotian",
+        "short_name": "Zhang X",
+        "identifiers": [
+          "0000-0002-9533-4761"
+        ],
+        "affiliations": [
+          "Department of Biochemistry and Molecular Biology, McGovern Medical School, University of Texas Health Science Center at Houston, Houston, TX 77030, USA."
+        ]
+      },
+      {
+        "full_name": "Dou, Yali",
+        "short_name": "Dou Y",
+        "identifiers": [
+          "0000-0002-4040-1429"
+        ],
+        "affiliations": [
+          "Department of Medicine, Norris Comprehensive Cancer Center, University of Southern California, Los Angeles, CA 90033, USA.",
+          "Department of Cancer Biology, Norris Comprehensive Cancer Center, University of Southern California, Los Angeles, CA 90033, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Science advances"
+    ],
+    "journal_abbrev": [
+      "Sci Adv"
+    ],
+    "pub_date": "2026 Dec 11",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/09 17:34",
+    "fetched_at": "2026-12-14 15:46:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43159479"
+    ],
+    "review": [
+      "43159479"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https:///www.science.org/doi/10.1126/sciadv.aeh2302?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub  0pubmed",
+        "provider": "Atypon",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://medlineplus.gov/acutemyeloidleukemia.html",
+        "provider": "MedlinePlus Health Information",
+        "category": "Medical",
+        "attribute": "free resource",
+        "linkname": "Acute Myeloid Leukemia"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/43159479/",
+        "provider": "PubMed Central",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

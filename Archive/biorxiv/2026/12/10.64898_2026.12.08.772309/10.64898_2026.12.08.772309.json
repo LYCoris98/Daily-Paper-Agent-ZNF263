@@ -1,0 +1,84 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.08.772309",
+  "title": "EnhancerForge: Grammar-constrained, conformal-certified, and CRISPR-deliverable engineering of human cis -regulatory elements",
+  "doi": "10.64898/2026.12.08.772309",
+  "abstract": "<h4>Background: </h4> and Objective: Editing human enhancers and three-dimensional (3D) chromatin boundaries promises programmable gene therapy, yet sequence design stalls at four coupled barriers: single-oracle reward hacking, cryptic splicing activation, CRISPR delivery and patient-haplotype limits, and progenitor toxicity. We developed EnhancerForge, an open-source computational framework addressing all four barriers jointly. <h4>Methods: </h4>: EnhancerForge integrates a three-stage discrete–continuous hybrid optimizer, paralog-exempt transcription-factor grammar, gene-clustered split conformal splicing risk control, progenitor-sparing therapeutic-index optimization, and delivery-aware prime- and base-editing physics across four foundation models (Sei, Malinois, AlphaGenome, Borzoi). Evaluation used matched-budget leave-one-oracle-out benchmarks (300 enhancers), cumulative ablation with equivalence testing (TOST), hierarchical mixed-effects and generalized estimating equations, and 161,936 published wet-lab measurements. <h4>Results: </h4>: Across 300 enhancers (≤5 edits), EnhancerForge leads activation (30.80× Sei vs. 21.65× CODA, 20.68× Ledidi), held-out megabase transfer (3.92× AlphaGenome; 1.58×–2.02× Borzoi), and strict clinical pass (44.7% vs. 10.0%–25.7%) with zero ectopic motifs, eliminating hard-gating potency loss (13.70× vs. 13.80×, P TOST = 6.91 × 10 −44 ). Across 32,304 splicing variants (1,719 genes), conformal calibration (α = 0.01) yields 0.65% held-out false-negative risk (86.34% sensitivity, 79.15% specificity, AUROC 0.910, PR-AUC 0.607) while flagging sparse deep-intronic strata as underpowered. Across 76 clinical loci, prime editing beats base editors 2.7–4.1-fold on joint efficacy and safety (43.4% vs. 10.5%–15.8%), therapeutic-index design spares healthy progenitors ( q = 0.049), CpG-free CTCF inserts restore five of six 3D boundaries with 90.8-fold deamination resilience, and haplotype phasing achieves allele selectivity on 23 of 30 patient variants. <h4>Conclusions: </h4>: EnhancerForge provides a reproducible, zero-GPU-verifiable blueprint for potent, splicing-certified, and CRISPR-deliverable cis -regulatory therapeutics.",
+  "authors": [
+    "Dutta S"
+  ],
+  "published_date": "2026-12-09",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772309",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772309.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"CTCF\")",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1388891",
+    "raw_record": {
+      "id": "PPR1388891",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.08.772309",
+      "title": "EnhancerForge: Grammar-constrained, conformal-certified, and CRISPR-deliverable engineering of human  <i>cis</i>  -regulatory elements",
+      "authorString": "Dutta S.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Dutta S",
+            "lastName": "Dutta",
+            "firstName": "Subhajit",
+            "initials": "S"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "<h4>Background: </h4> and Objective: Editing human enhancers and three-dimensional (3D) chromatin boundaries promises programmable gene therapy, yet sequence design stalls at four coupled barriers: single-oracle reward hacking, cryptic splicing activation, CRISPR delivery and patient-haplotype limits, and progenitor toxicity. We developed EnhancerForge, an open-source computational framework addressing all four barriers jointly.  <h4>Methods: </h4>: EnhancerForge integrates a three-stage discrete–continuous hybrid optimizer, paralog-exempt transcription-factor grammar, gene-clustered split conformal splicing risk control, progenitor-sparing therapeutic-index optimization, and delivery-aware prime- and base-editing physics across four foundation models (Sei, Malinois, AlphaGenome, Borzoi). Evaluation used matched-budget leave-one-oracle-out benchmarks (300 enhancers), cumulative ablation with equivalence testing (TOST), hierarchical mixed-effects and generalized estimating equations, and 161,936 published wet-lab measurements.  <h4>Results: </h4>: Across 300 enhancers (≤5 edits), EnhancerForge leads activation (30.80× Sei vs. 21.65× CODA, 20.68× Ledidi), held-out megabase transfer (3.92× AlphaGenome; 1.58×–2.02× Borzoi), and strict clinical pass (44.7% vs. 10.0%–25.7%) with zero ectopic motifs, eliminating hard-gating potency loss (13.70× vs. 13.80×,  P TOST = 6.91 × 10  −44 ). Across 32,304 splicing variants (1,719 genes), conformal calibration (α = 0.01) yields 0.65% held-out false-negative risk (86.34% sensitivity, 79.15% specificity, AUROC 0.910, PR-AUC 0.607) while flagging sparse deep-intronic strata as underpowered. Across 76 clinical loci, prime editing beats base editors 2.7–4.1-fold on joint efficacy and safety (43.4% vs. 10.5%–15.8%), therapeutic-index design spares healthy progenitors (  q = 0.049), CpG-free CTCF inserts restore five of six 3D boundaries with 90.8-fold deamination resilience, and haplotype phasing achieves allele selectivity on 23 of 30 patient variants.  <h4>Conclusions: </h4>: EnhancerForge provides a reproducible, zero-GPU-verifiable blueprint for potent, splicing-certified, and CRISPR-deliverable  cis -regulatory therapeutics.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.12.08.772309"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "N",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-10",
+      "firstPublicationDate": "2026-12-09",
+      "firstIndexDate": "2026-12-10",
+      "hasEvaluations": "N"
+    }
+  }
+}

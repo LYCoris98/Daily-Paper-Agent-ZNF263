@@ -1,0 +1,135 @@
+{
+  "identity": {
+    "pmid": "43173963",
+    "doi": "10.3390/cancers18233914",
+    "title": "Molecular Mechanisms of Three-Dimensional Genome Architecture and Its Implications for Cancer."
+  },
+  "content": {
+    "abstract": "Understanding how architectural proteins, transcription factors, and chromatin states cooperate to regulate gene expression, and how disruption of these mechanisms contributes to cancer, remains a central question in genome biology. Advances in chromosome conformation capture (3C)-based technologies, particularly Hi-C and Micro-C, have revealed three major levels of chromatin architecture: chromatin compartments, topologically associating domains (TADs), and chromatin loops. Enhancer-promoter (E-P) interactions are frequently constrained within TADs, providing a structural framework for precise transcriptional control. Architectural proteins, including CCCTC-binding factor (CTCF), cohesin, and the Mediator complex are central to the establishment and maintenance of chromatin loops and TAD boundaries. In addition, lineage-specific transcription factors and epigenetic regulators contribute to the dynamic organization of chromatin and the regulation of gene expression in a tissue- and developmental stage-specific manner. Emerging evidence indicates that genomic structural variations (SVs) and mutations affecting architectural proteins can promote tumorigenesis by rewiring 3D genome organization through mechanisms such as enhancer hijacking, TAD boundary disruption or fusion, neo-TAD formation, and extrachromosomal DNA (ecDNA)-mediated regulatory hubs. These alterations can reconfigure gene regulatory networks and drive oncogene activation, as exemplified by PDGFRA activation following boundary disruption in IDH-mutant glioma and long-range enhancer-driven activation of MYC at the 8q24 locus. In this review, we summarize major advances in understanding 3D genome architecture, discuss current models and molecular mechanisms underlying chromatin folding, review chromatin interaction technologies, and highlight emerging links among structural genome variation, architectural protein dysfunction, chromatin dysregulation, and cancer development.",
+    "keywords": [
+      "Hi-C",
+      "Micro-C",
+      "architectural proteins",
+      "cancer",
+      "enhancer-promoter (E-P) interactions",
+      "single-cell 3D genomics",
+      "structural variants",
+      "three-dimensional (3D) genome architecture",
+      "topologically associating domains (TADs)"
+    ],
+    "mesh_terms": [],
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "contributors": {
+    "medline": {
+      "full_names": [
+        "Du, Meijun",
+        "Mathison, Angela J",
+        "Chen, Hui-Zi"
+      ],
+      "short_names": [
+        "Du M",
+        "Mathison AJ",
+        "Chen HZ"
+      ],
+      "auids": [
+        "ORCID: 0009-0003-5215-8117",
+        "ORCID: 0000-0002-6763-2710",
+        "ORCID: 0009-0000-3403-4637"
+      ],
+      "affiliations": [
+        "Division of Hematology and Oncology, Department of Medicine, Cancer Center, Medical College of Wisconsin, Milwaukee, WI 53226, USA.",
+        "Linda T. and John A. Mellows Center for Genomic Sciences and Precision Medicine, Medical College of Wisconsin, Milwaukee, WI 53226, USA.",
+        "Linda T. and John A. Mellows Center for Genomic Sciences and Precision Medicine, Medical College of Wisconsin, Milwaukee, WI 53226, USA.",
+        "Division of Research, Department of Surgery, Medical College of Wisconsin, Milwaukee, WI 53226, USA.",
+        "Division of Hematology and Oncology, Department of Medicine, Cancer Center, Medical College of Wisconsin, Milwaukee, WI 53226, USA.",
+        "Linda T. and John A. Mellows Center for Genomic Sciences and Precision Medicine, Medical College of Wisconsin, Milwaukee, WI 53226, USA."
+      ]
+    },
+    "xml": [
+      {
+        "full_name": "Du, Meijun",
+        "short_name": "Du M",
+        "identifiers": [
+          "0009-0003-5215-8117"
+        ],
+        "affiliations": [
+          "Division of Hematology and Oncology, Department of Medicine, Cancer Center, Medical College of Wisconsin, Milwaukee, WI 53226, USA.",
+          "Linda T. and John A. Mellows Center for Genomic Sciences and Precision Medicine, Medical College of Wisconsin, Milwaukee, WI 53226, USA."
+        ]
+      },
+      {
+        "full_name": "Mathison, Angela J",
+        "short_name": "Mathison AJ",
+        "identifiers": [
+          "0000-0002-6763-2710"
+        ],
+        "affiliations": [
+          "Linda T. and John A. Mellows Center for Genomic Sciences and Precision Medicine, Medical College of Wisconsin, Milwaukee, WI 53226, USA.",
+          "Division of Research, Department of Surgery, Medical College of Wisconsin, Milwaukee, WI 53226, USA."
+        ]
+      },
+      {
+        "full_name": "Chen, Hui-Zi",
+        "short_name": "Chen HZ",
+        "identifiers": [
+          "0009-0000-3403-4637"
+        ],
+        "affiliations": [
+          "Division of Hematology and Oncology, Department of Medicine, Cancer Center, Medical College of Wisconsin, Milwaukee, WI 53226, USA.",
+          "Linda T. and John A. Mellows Center for Genomic Sciences and Precision Medicine, Medical College of Wisconsin, Milwaukee, WI 53226, USA."
+        ]
+      }
+    ]
+  },
+  "source": {
+    "journal_title": [
+      "Cancers"
+    ],
+    "journal_abbrev": [
+      "Cancers (Basel)"
+    ],
+    "pub_date": "2026 Dec 6",
+    "pub_year": "2026",
+    "pub_types": [
+      "Journal Article",
+      "Review"
+    ]
+  },
+  "metadata": {
+    "entrez_date": "2026/12/12 05:33",
+    "fetched_at": "2026-12-14 15:46:07"
+  },
+  "links": {
+    "cites": [],
+    "refs": [],
+    "similar": [
+      "43173963"
+    ],
+    "review": [
+      "43173963"
+    ],
+    "pmc": [],
+    "entrez": {},
+    "external": [
+      {
+        "url": "https://www.mdpi.com/resolver?pii=cancers18233914",
+        "provider": "MDPI",
+        "category": "Full Text Sources",
+        "attribute": "free resource",
+        "linkname": ""
+      },
+      {
+        "url": "https://assays.cancer.gov/CPTAC-1767",
+        "provider": "NCI CPTAC Assay Portal",
+        "category": "Miscellaneous",
+        "attribute": "free resource",
+        "linkname": ""
+      }
+    ],
+    "text_mined": []
+  }
+}

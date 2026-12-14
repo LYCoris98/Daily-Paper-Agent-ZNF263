@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Benchmarking DNA sequence models on molecular features underlying enhancer–promoter communication · PCDH gene</title>
+  <link rel="stylesheet" href="/Daily-Paper-Agent-ZNF263/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/Daily-Paper-Agent-ZNF263/">PCDH gene</a>
+    <nav>
+      <a href="/Daily-Paper-Agent-ZNF263/">本周</a>
+      <a href="/Daily-Paper-Agent-ZNF263/archive.html">归档</a>
+      <a href="/Daily-Paper-Agent-ZNF263/search.html">搜索</a>
+    </nav>
+  </header>
+  <main>
+<article class="paper">
+  <div class="paper-head">
+    <span class="score score-mid">6</span>
+    <div>
+      <h1>Benchmarking DNA sequence models on molecular features underlying enhancer–promoter communication</h1>
+      <div class="meta">Pritchard SK; Sheth MU; Gschwind AR; Tan Y; Kundaje A; Engreitz JM</div>
+      <div class="meta muted">
+        
+        <span class="journal">bioRxiv</span> <span class="preprint-badge">预印本</span>
+        · 2026-12-09
+         · 全文(europepmc)
+         · <a href="https://www.biorxiv.org/content/10.64898/2026.12.06.771727">原文</a>
+      </div>
+      <p class="one-liner">该文评估长上下文DNA序列模型在预测增强子-启动子通讯相关分子特征上的表现，虽不直接涉及cpcdh基因家族，但其机制导向的基准方法和调控元件建模思路可为本课题提供借鉴。</p>
+    </div>
+  </div>
+  
+  <section>
+    <h2>摘要</h2>
+    <div class="md">Long-context DNA sequence models show promise at linking distal regulatory variants and enhancers to target genes. However, datasets to benchmark these capabilities are limited, and it is unclear how well these models learn molecular features known to govern enhancer–promoter communication. Here, we use newly emerging genomic perturbation datasets to evaluate the ability of recent DNA sequence models such as AlphaGenome 1, AlphaGenome 2, and Cerberus to predict the effects of distal variants and elements on gene expression, as well as key intermediate molecular features. Evaluated against CRISPR datasets of distal elements, both AlphaGenome models significantly outperformed simpler models in K562 cells, a cell line that is heavily represented in the models’ training data, but the difference was significant only for AlphaGenome 2 in another CRISPRi dataset from other cell types. In CRISPR prime editing datasets measuring sequence edits or deletions, sequence model predictions of distal edits showed low concordance with measured effects on expression. Examining underlying molecular parameters, AlphaGenome 1 performed better at predicting enhancer activity and basal promoter activity than promoter responsiveness and CTCF-mediated gene expression. Together, these results suggest that predicting distal regulatory effects requires more than longer sequence context: models must also learn how the sequences in and around enhancers and promoters encode key regulatory parameters. We propose that mechanism-focused benchmarks, such as those presented here, will help to evaluate model performance, interpret model reasoning, and identify opportunities for improvement.</div>
+  </section>
+  
+  
+  <section>
+    <h2>摘要翻译</h2>
+    <div class="md">长上下文DNA序列模型在连接远端调控变异和增强子与目标基因方面展现出潜力。然而，用于基准测试这些能力的数据集有限，且尚不清楚这些模型在多大程度上学习了已知调控增强子-启动子通讯的分子特征。在此，我们利用新兴的基因组扰动数据集，评估了近期DNA序列模型（如AlphaGenome 1、AlphaGenome 2和Cerberus）预测远端变异和元件对基因表达影响的能力，以及关键的中间分子特征。针对远端元件的CRISPR数据集评估显示，在K562细胞中，两种AlphaGenome模型均显著优于较简单的模型，该细胞系在模型训练数据中占比很高，但在来自其他细胞类型的另一个CRISPRi数据集中，仅AlphaGenome 2表现出显著差异。在测量序列编辑或删除的CRISPR prime editing数据集中，序列模型对远端编辑的预测与测量的表达效应一致性较低。在检查底层分子参数时，AlphaGenome 1在预测增强子活性和基础启动子活性方面优于预测启动子响应性和CTCF介导的基因表达。综合来看，这些结果表明，预测远端调控效应需要的不只是更长的序列上下文：模型还必须学习增强子和启动子内部及周围的序列如何编码关键调控参数。我们提出，以机制为中心的基准测试（如本文所述）将有助于评估模型性能、解释模型推理，并识别改进机会。</div>
+  </section>
+  
+  
+  <section>
+    <h2>Paper Card</h2>
+    <div class="md"><h2>01 基本信息</h2>
+<ul>
+<li><strong>标题</strong>：Benchmarking DNA sequence models on molecular features underlying enhancer–promoter communication</li>
+<li><strong>作者</strong>：Pritchard SK; Sheth MU; Gschwind AR; Tan Y; Kundaje A; Engreitz JM</li>
+<li><strong>单位</strong>：未提供（根据致谢推测为 Stanford University 相关机构）</li>
+<li><strong>期刊/平台</strong>：bioRxiv（预印本）</li>
+<li><strong>年份</strong>：2026-12-09</li>
+<li><strong>论文类型</strong>：预印本（Benchmarking/评估研究）</li>
+<li><strong>领域</strong>：计算基因组学、基因调控、DNA序列模型</li>
+<li><strong>关键词</strong>：DNA sequence models, enhancer-promoter communication, benchmarking, CRISPR, AlphaGenome, Cerberus</li>
+<li><strong>DOI/ID</strong>：10.64898/2026.12.06.771727</li>
+<li><strong>代码</strong>：https://github.com/EngleitzLab/CRISPR_comparison；https://github.com/EngleitzLab/sequence-model-benchmarking</li>
+<li><strong>数据</strong>：https://zenodo.org/records/24738764；CRISPR数据：https://github.com/EngreitzLab/CRISPR_comparison/tree/main/resources/crispr_data</li>
+<li><strong>阅读日期</strong>：未提供</li>
+<li><strong>在「cpdch基因家族」方向中的位置</strong>：该文不直接研究cpdch基因家族，而是系统评估DNA序列模型在增强子-启动子通讯相关分子特征上的预测能力。对cpdch基因家族研究而言，该文提供了评估序列模型预测远端调控变异效应的基准框架、方法学工具（如RNA-gradient、置换打分）和机制性见解（如启动子响应性、CTCF介导的3D接触），可迁移至cpdch基因的增强子-启动子调控研究。</li>
+</ul>
+<h2>02 一句话总结</h2>
+<p>该文利用CRISPR扰动、prime editing和MPRA等实验数据集，系统评估了AlphaGenome、AlphaGenome 2和Cerberus等长上下文DNA序列模型在预测增强子-启动子连接、远端变异效应及增强子活性、启动子活性、启动子响应性等分子特征上的表现，发现这些模型在K562细胞中表现良好但在跨细胞类型泛化、远端小规模编辑效应预测及启动子响应性编码上存在显著局限。</p>
+<h2>03 研究问题</h2>
+<ul>
+<li><strong>具体问题</strong>：长上下文DNA序列模型（如AlphaGenome、Cerberus）能否准确预测增强子-启动子通讯的分子特征，包括增强子-基因连接、远端调控变异对基因表达的影响，以及增强子活性、启动子活性、启动子响应性等中间分子参数？</li>
+<li><strong>为什么重要</strong>：大多数复杂疾病相关变异位于非编码区，需要通过增强子调控特定基因。理解序列模型是否真正学习了增强子-启动子通讯的分子机制，对于解读非编码变异、临床诊断和构建可泛化的调控预测模型至关重要。</li>
+<li><strong>现有方法不足</strong>：以往评估多集中在K562细胞系（在训练数据中高度代表），缺乏跨细胞类型的验证；缺乏对中间分子特征（如启动子响应性）的系统评估；缺乏与CRISPR prime editing等精确扰动数据的对比。</li>
+<li><strong>精确研究问题</strong>：Can long-context DNA sequence models accurately predict the effects of distal regulatory variants and elements on gene expression, and do they capture the molecular features (enhancer activity, promoter activity, promoter responsiveness, CTCF-mediated contacts) known to govern enhancer–promoter communication?</li>
+</ul>
+<h2>04 背景与发展脉络</h2>
+<p>以下脉络基于本文框架及引文，标注为「经外部核验」部分基于文中引用。</p>
+<ol>
+<li><strong>早期增强子-基因连接预测模型（2016-2020）</strong>：如ABC（Activity-by-Contact）和ENCODE-rE2G，基于实验测量的染色质特征（DNase、H3K27ac、Hi-C）预测增强子-基因连接。优点：在训练细胞类型中表现良好；局限：依赖细胞类型特异的实验数据，无法泛化到未测量的细胞类型或变异序列。</li>
+<li><strong>DNA序列模型的出现（2021-2023）</strong>：Enformer、Borzoi等直接从序列预测调控信号，上下文窗口达100kb级别。优点：无需细胞类型特异的实验数据；局限：早期模型在远端调控预测上表现有限。</li>
+<li><strong>长上下文DNA序列模型（2024-2026）</strong>：AlphaGenome 1、AlphaGenome 2、Cerberus等将上下文窗口扩展至1Mb，声称能捕捉远端增强子-基因调控。本文对这些模型进行系统基准测试。</li>
+<li><strong>机制聚焦的基准测试（本文位置）</strong>：本文不仅评估增强子-基因连接预测，还深入测试模型是否编码了增强子活性、启动子活性、启动子响应性、CTCF介导的3D接触等分子机制，并利用prime editing数据测试远端小规模变异的预测能力。</li>
+</ol>
+<h2>05 核心痛点</h2>
+<table>
+<thead>
+<tr>
+<th>痛点</th>
+<th>表现</th>
+<th>成因或作者解释</th>
+<th>文中证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>训练数据细胞类型偏差</td>
+<td>模型在K562细胞中表现良好，但在其他细胞类型中优势减弱</td>
+<td>K562在训练数据中高度代表，模型可能过拟合特定细胞类型的调控模式</td>
+<td>Results 图1b-d：K562中AlphaGenome显著优于ENCODE-rE2G，但非K562细胞中仅AlphaGenome 2显著优于</td>
+</tr>
+<tr>
+<td>远端小规模编辑预测失败</td>
+<td>对5-8 bp的prime editing远端编辑，模型预测与实测几乎不相关</td>
+<td>模型可能未学习到远端小规模序列变化对基因表达的精确影响机制</td>
+<td>Results 图1e-i：远端编辑Pearson r = -0.01至0.13，CCC接近0</td>
+</tr>
+<tr>
+<td>启动子响应性编码缺失</td>
+<td>模型预测的增强子×启动子组合效应不符合实验观测的非线性响应模式</td>
+<td>模型可能将增强子和启动子效应视为可分离的线性组合，未编码启动子特异的响应性参数</td>
+<td>Results 图2e-i：模型推断的启动子响应性与实验值相关性低（r = 0.53）</td>
+</tr>
+<tr>
+<td>跨细胞类型泛化不足</td>
+<td>模型在非K562细胞类型中预测性能下降</td>
+<td>训练数据中非K562细胞类型的调控数据有限</td>
+<td>Results 图1d：非K562细胞中仅AlphaGenome 2显著优于基线</td>
+</tr>
+<tr>
+<td>CTCF介导的3D接触-表达关联缺失</td>
+<td>模型预测的3D接触变化方向正确但幅度小，且不能将接触变化转化为表达变化</td>
+<td>模型可能编码了CTCF对3D接触的影响，但未将接触变化有效传播到基因表达预测</td>
+<td>Results 图2j-n：AlphaGenome预测接触变化方向正确，但表达变化预测与实验不符</td>
+</tr>
+</tbody>
+</table>
+<h2>06 核心思想</h2>
+<h3>1) 表面方法</h3>
+<p>构建多层次的基准测试框架，将DNA序列模型（AlphaGenome 1、AlphaGenome 2、Cerberus）的预测与三类实验数据对比：(a) CRISPRi增强子-基因连接数据（K562及4种非K562细胞类型）；(b) CRISPR prime editing的精确序列编辑表达数据（PPIF位点，含近端和远端编辑）；(c) MPRA增强子×启动子组合数据（用于推断增强子活性、启动子活性、启动子响应性）。同时，通过序列置换实验和CTCF插入实验测试模型对特定序列特征的依赖。</p>
+<h3>2) 核心洞察</h3>
+<p>[Analysis] 该文的核心洞察在于：<strong>序列模型的上下文长度不是万能的</strong>。尽管AlphaGenome等模型拥有1Mb的上下文窗口，能够"看到"远端增强子，但"看到"不等于"理解"。模型可能在统计上利用了训练数据中K562细胞的增强子-基因共关联模式，但未真正编码增强子-启动子通讯的分子机制（如启动子响应性的非线性、CTCF介导的3D接触对表达的传播）。这提示：评估序列模型不能仅看端到端的连接预测性能，必须分解到中间分子特征层面。</p>
+<h3>3) 可能的普适教训</h3>
+<p>[Analysis] 对于cpdch基因家族研究：评估任何预测模型时，应区分"统计关联"与"机制编码"。一个模型可能在特定细胞类型中表现良好，但未学习到可泛化的调控逻辑。对于cpdch基因的增强子-启动子调控研究，应使用多层次的实验数据（CRISPR扰动、prime editing、MPRA）来验证模型预测，而不仅仅依赖端到端的表达预测。</p>
+<h2>07 方法总览</h2>
+<ul>
+<li><strong>输入</strong>：DNA序列（人类GRCh38，小鼠mm10），具体为增强子-基因对或编辑位点周围的序列上下文</li>
+<li><strong>输出</strong>：预测的基因表达变化（RNA-seq信号）、增强子-启动子连接分数、3D接触变化</li>
+<li><strong>模型</strong>：</li>
+<li>AlphaGenome 1（PyTorch port，all-folds checkpoint）</li>
+<li>AlphaGenome 2（通过托管API，alphagenome v2.0.0）</li>
+<li>Cerberus（Baskerville checkpoints，8个f0c0-f7c0）</li>
+<li>对比模型：ENCODE-rE2G（DNase-only和Extended）、ABC（两种配置）、距离基线</li>
+<li><strong>打分方法</strong>：</li>
+<li>RNA-gradient：对预测的RNA-seq输出计算相对于输入序列的梯度，在候选增强子区域聚合</li>
+<li>置换方法：对候选增强子进行二核苷酸置换，测量预测表达的变化</li>
+<li><strong>评估数据集</strong>：</li>
+<li>CRISPRi增强子-基因连接：K562（10,356对，471阳性）及GM12878、HCT116、Jurkat、WTC11（2,460对，72阳性）</li>
+<li>Prime editing：PPIF位点，222个Variant-EFFECTS编辑 + 109个Swap-seq编辑</li>
+<li>MPRA：203增强子×78启动子 + 30增强子×500启动子文库</li>
+<li>CTCF插入：小鼠Car2位点8种构型 + 10个K562位点扩展</li>
+<li><strong>训练</strong>：无（所有模型均为预训练，零样本评估）</li>
+<li><strong>反馈回路</strong>：无（纯评估研究）</li>
+<li><strong>假设</strong>：模型预测的RNA-seq信号变化应反映实验测量的基因表达变化；模型对序列置换的敏感性应反映增强子的功能重要性</li>
+</ul>
+<p><strong>文字流程</strong>：
+1. 从CRISPR实验数据中获取增强子-基因对坐标和实验效应
+2. 对每个增强子-基因对，构建模型输入序列（以增强子或基因中心，窗口大小取决于模型）
+3. 使用RNA-gradient或置换方法计算每个模型的预测分数
+4. 计算AUPRC评估连接预测性能，按距离分层
+5. 对prime editing数据，重建编辑后的序列，比较预测与实测表达变化
+6. 对MPRA数据，推断每个增强子和启动子的参数，比较模型推断值与实验值
+7. 对CTCF插入实验，重建插入后的序列，比较预测与实测表达和接触变化
+8. 进行序列置换实验，评估模型对特定序列区域的依赖</p>
+<h2>08 核心模块拆解</h2>
+<table>
+<thead>
+<tr>
+<th>模块</th>
+<th>功能</th>
+<th>为何需要</th>
+<th>输入输出</th>
+<th>支撑证据</th>
+<th>移除后的已知或预期影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RNA-gradient打分</td>
+<td>通过梯度归因评估增强子对预测表达的贡献</td>
+<td>提供与置换方法互补的归因方式，计算效率高</td>
+<td>输入：模型、序列、目标基因；输出：增强子区域梯度聚合分数</td>
+<td>Methods M2c；与置换方法结果一致（图S1e,g）</td>
+<td>[预期] 移除后失去一种独立验证模型归因的方式，但置换方法仍可提供连接预测</td>
+</tr>
+<tr>
+<td>置换打分</td>
+<td>通过二核苷酸置换增强子序列测量预测表达变化</td>
+<td>模拟CRISPRi扰动的in silico版本，直接测试序列依赖性</td>
+<td>输入：模型、序列、增强子坐标；输出：置换前后表达变化的负对数</td>
+<td>Methods M2b；K562中AUPRC = 0.745（AlphaGenome）</td>
+<td>[预期] 移除后无法评估模型对增强子序列的依赖性，连接预测失去机制解释</td>
+</tr>
+<tr>
+<td>距离分层评估</td>
+<td>按增强子-基因距离分层计算AUPRC</td>
+<td>测试模型是否真正利用长距离上下文，而非仅近端效应</td>
+<td>输入：预测分数、标签、距离；输出：各距离层的AUPRC</td>
+<td>图1b-d；K562中模型优势集中在特定距离范围</td>
+<td>[预期] 移除后无法区分模型是利用长距离上下文还是近端伪影</td>
+</tr>
+<tr>
+<td>MPRA参数推断</td>
+<td>从模型预测中推断增强子活性、启动子活性、启动子响应性</td>
+<td>分解端到端预测，测试模型是否编码中间分子参数</td>
+<td>输入：模型对增强子-启动子组合的预测；输出：推断的参数值</td>
+<td>图2e-i；增强子活性r = 0.78，启动子活性r = 0.63，响应性r = 0.53</td>
+<td>[预期] 移除后无法评估模型对启动子响应性的编码，这是模型的主要短板之一</td>
+</tr>
+<tr>
+<td>CTCF插入实验</td>
+<td>测试模型对CTCF位点插入的响应</td>
+<td>评估模型是否理解CTCF介导的3D接触对表达的调控</td>
+<td>输入：Car位点及10个K562位点的插入构型；输出：预测表达和接触变化</td>
+<td>图2j-n；模型预测接触方向正确但表达变化不符</td>
+<td>[预期] 移除后无法评估模型对3D基因组结构-表达关系的编码</td>
+</tr>
+<tr>
+<td>序列置换控制</td>
+<td>置换增强子、启动子、外显子、CTCF基序等区域</td>
+<td>确定模型预测依赖的具体序列特征</td>
+<td>输入：序列、区域注释；输出：置换后AUPRC变化</td>
+<td>图S2d,e；CTCF基序置换有持续但微小的负面影响</td>
+<td>[预期] 移除后无法确定模型预测的序列基础</td>
+</tr>
+</tbody>
+</table>
+<h2>09 关键公式符号</h2>
+<ol>
+<li>
+<p><strong>置换分数</strong>（Methods M2b）：
+   [
+   \text{Score} = -\frac{1}{|T| \cdot K} \sum_{t \in T} \sum_{k=1}^{K} \log\left(\frac{R_{kt} + \epsilon}{R_t + \epsilon}\right)
+   ]
+   其中 ( R_t ) 为参考序列在RNA track ( t ) 上的外显子求和，( R_{kt} ) 为第 ( k ) 次置换后的值，( K = 10 ) 为置换次数，( \epsilon = 10^{-8} ) 为数值稳定常数，( T ) 为选定的RNA track集合。正值表示置换降低预测表达。</p>
+</li>
+<li>
+<p><strong>RNA-gradient标量</strong>（Methods M2c）：
+   [
+   S = \log\left(\sum_{i \in E} f_{it}(X) + \epsilon\right)
+   ]
+   其中 ( f_{it}(X) ) 为模型在位置 ( i )、track ( t ) 的预测值，( E ) 为目标基因外显子并集。然后对 ( S ) 关于输入序列 ( X ) 求梯度。</p>
+</li>
+<li>
+<p><strong>逐位置梯度贡献</strong>（Methods M2c）：
+   [
+   C_i = \sum_{b} \left| X_{ib} \cdot \frac{\partial S}{\partial X_{ib}} \right|
+   ]
+   其中 ( b ) 为核苷酸通道（A、C、G、T），( X_{ib} ) 为 one-hot 编码。</p>
+</li>
+<li>
+<p><strong>高斯加权窗口分数</strong>（Methods M2c）：
+   [
+   \text{Score} = \frac{\sum_{i \in I_m} w_i C_i}{\frac{1}{L}\sum_{j=1}^{L} C_j + \epsilon'}
+   ]
+   其中 ( I_m ) 为以增强子中点 ( m ) 为中心的 2,400 bp 区间，( w_i ) 为高斯权重（( \sigma = 150 ) bp），( L ) 为输入序列长度，( \epsilon' = 10^{-10} )。</p>
+</li>
+<li>
+<p><strong>MPRA表达模型</strong>（Methods M8）：
+   [
+   E(e, p) = P_{\text{basal}, p} \cdot A_{e}^{\rho_p}
+   ]
+   其中 ( E(e,p) ) 为增强子 ( e ) 和启动子 ( p ) 组合的表达，( P_{\text{basal}, p} ) 为启动子基础强度，( A_e ) 为增强子活性，( \rho_p ) 为启动子响应性参数。实验数据支持 ( \rho_p ) 的存在（非线性模型优于线性模型）。</p>
+</li>
+<li>
+<p><strong>AUPRC</strong>（Methods M4）：精确率-召回率曲线下面积，使用bootstrap（10,000次，种子42）估计置信区间和P值。</p>
+</li>
+</ol>
+<h2>10 实验设计与证据链</h2>
+<p><strong>数据集与群体</strong>：
+- CRISPRi增强子-基因连接：K562（10,356对，471阳性）；GM12878、HCT116、Jurkat、WTC11（2,460对，72阳性）
+- Prime editing：PPIF位点，Variant-EFFECTS 222个编辑（83启动子替换、41启动子插入、98增强子替换）+ Swap-seq 109个编辑
+- MPRA：203增强子×78启动子 + 30增强子×500启动子，共10,405对
+- CTCF插入：小鼠Car2位点8种构型 + 10个K562位点
+- 模型：AlphaGenome 1、AlphaGenome 2、Cerberus、ENCODE-rE2G（两种）、ABC（两种）、距离基线</p>
+<p><strong>指标</strong>：AUPRC、Pearson相关、Spearman相关、Lin's CCC（一致性相关系数）</p>
+<table>
+<thead>
+<tr>
+<th>实验</th>
+<th>检验的claim</th>
+<th>对比与条件</th>
+<th>结果</th>
+<th>支持的结论</th>
+<th>不支持更强的结论</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>K562 CRISPRi连接预测</td>
+<td>长上下文模型优于简单基线</td>
+<td>AlphaGenome、AlphaGenome 2 vs ENCODE-rE2G、ABC、距离</td>
+<td>AlphaGenome AUPRC = 0.745，AlphaGenome 2 = 0.735，ENCODE-rE2G = 0.660（P ≤ 0.0004）</td>
+<td>长上下文模型在K562中显著优于简单基线</td>
+<td>优势是否来自真正的长距离机制理解，而非训练数据过拟合</td>
+<td>图1b,c</td>
+</tr>
+<tr>
+<td>非K562 CRISPRi连接预测</td>
+<td>模型可泛化到其他细胞类型</td>
+<td>同上，4种非K562细胞类型</td>
+<td>仅AlphaGenome 2显著优于ENCODE-rE2G（AUPRC = 0.717 vs 0.412）</td>
+<td>AlphaGenome 2具有一定跨细胞类型泛化能力</td>
+<td>AlphaGenome 1的K562优势不能泛化</td>
+<td>图1d</td>
+</tr>
+<tr>
+<td>Prime editing近端编辑</td>
+<td>模型预测近端序列编辑效应</td>
+<td>222个Variant-EFFECTS编辑，近端（&lt;10kb）vs 远端</td>
+<td>近端编辑预测与实测相关较好（r = 0.82-0.84）</td>
+<td>模型能捕捉近端调控序列变化</td>
+<td>近端预测能力不能推广到远端</td>
+<td>图1e-g</td>
+</tr>
+<tr>
+<td>Prime editing远端编辑</td>
+<td>模型预测远端序列编辑效应</td>
+<td>同上，远端（&gt;10kb）</td>
+<td>远端编辑预测与实测几乎不相关（r = -0.01至0.13）</td>
+<td>模型对远端小规模编辑的预测能力严重不足</td>
+<td>模型未能编码远端增强子-启动子通讯的精确序列规则</td>
+<td>图1e-i</td>
+</tr>
+<tr>
+<td>MPRA增强子活性</td>
+<td>模型预测增强子活性</td>
+<td>AlphaGenome预测 vs 实验测量</td>
+<td>r = 0.78</td>
+<td>模型较好捕捉增强子活性</td>
+<td>增强子活性预测不等于启动子响应性预测</td>
+<td>图2f</td>
+</tr>
+<tr>
+<td>MPRA启动子活性</td>
+<td>模型预测启动子基础活性</td>
+<td>同上</td>
+<td>r = 0.63</td>
+<td>模型中等程度捕捉启动子活性</td>
+<td>启动子活性预测存在较大误差</td>
+<td>图2g</td>
+</tr>
+<tr>
+<td>MPRA启动子响应性</td>
+<td>模型预测启动子对增强子的响应能力</td>
+<td>同上</td>
+<td>r = 0.53（basal-adjusted）</td>
+<td>模型部分捕捉启动子响应性</td>
+<td>模型未完全编码启动子响应性的非线性特征</td>
+<td>图2h</td>
+</tr>
+<tr>
+<td>CTCF插入（Car2）</td>
+<td>模型预测CTCF位点对表达的影响</td>
+<td>8种构型，AlphaGenome vs 实验</td>
+<td>模型预测表达变化方向部分正确，但幅度不足</td>
+<td>模型对CTCF介导的3D接触有部分理解</td>
+<td>模型未能将3D接触变化有效传播到表达预测</td>
+<td>图2j-l</td>
+</tr>
+<tr>
+<td>CTCF插入（扩展10位点）</td>
+<td>模型预测CTCF插入的通用效应</td>
+<td>10个K562位点，AlphaGenome vs 实验</td>
+<td>表达变化预测方向正确但幅度小；接触预测方向正确</td>
+<td>模型编码了CTCF对3D接触的影响</td>
+<td>接触变化到表达变化的传播机制未被模型捕捉</td>
+<td>图2m,n</td>
+</tr>
+<tr>
+<td>序列置换</td>
+<td>模型预测依赖的序列特征</td>
+<td>置换增强子、启动子、外显子、CTCF基序</td>
+<td>增强子置换影响最大；CTCF基序置换有持续但微小影响</td>
+<td>模型预测主要依赖增强子序列</td>
+<td>CTCF基序的贡献可能被模型低估</td>
+<td>图S2d,e</td>
+</tr>
+</tbody>
+</table>
+<h2>11 核心结论</h2>
+<ol>
+<li><strong>长上下文DNA序列模型在K562细胞中能较好预测增强子-启动子连接</strong>，AlphaGenome和AlphaGenome 2的AUPRC显著优于ENCODE-rE2G和ABC等简单基线（0.735-0.745 vs 0.660）。</li>
+<li><strong>跨细胞类型泛化能力有限</strong>：在非K562细胞类型中，仅AlphaGenome 2显著优于基线，AlphaGenome 1的优势消失。</li>
+<li><strong>远端小规模编辑效应预测失败</strong>：对5-8 bp的prime editing远端编辑，所有模型的预测与实测几乎不相关（r ≈ 0），而近端编辑预测较好（r ≈ 0.82-0.84）。</li>
+<li><strong>模型部分编码增强子活性和启动子活性</strong>（r = 0.78和0.63），但<strong>未能编码启动子响应性</strong>这一关键非线性参数（r = 0.53）。</li>
+<li><strong>模型对CTCF介导的3D接触有部分理解</strong>（方向正确），但<strong>未能将接触变化有效传播到基因表达预测</strong>。</li>
+<li><strong>核心主张</strong>：预测增强子-启动子通讯需要模型不仅具有长上下文，还必须学习增强子活性、启动子活性、启动子响应性等分子特征的组合规则；当前模型在端到端连接预测上的表现可能部分来自训练数据中的统计关联而非机制理解。</li>
+</ol>
+<h2>12 作者自认局限</h2>
+<table>
+<thead>
+<tr>
+<th>局限</th>
+<th>具体表现</th>
+<th>作者提出的未来方向</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>基准覆盖范围有限</td>
+<td>远端变异效应仅在PPIF一个位点测试；CTCF插入仅在Car2及10个K562位点测试</td>
+<td>需要更多位点和细胞类型的prime editing数据</td>
+<td>Discussion</td>
+</tr>
+<tr>
+<td>模型版本有限</td>
+<td>未测试所有可能的DNA序列模型架构</td>
+<td>随新模型发布持续更新基准</td>
+<td>Discussion</td>
+</tr>
+<tr>
+<td>无法直接解释机制</td>
+<td>难以从深度学习架构中直接理解预测失败的机制原因</td>
+<td>开发更好的可解释性工具</td>
+<td>Discussion</td>
+</tr>
+<tr>
+<td>训练数据偏差</td>
+<td>模型在K562中表现好可能因K562在训练数据中过度代表</td>
+<td>需要更平衡的训练数据和跨细胞类型验证</td>
+<td>Discussion</td>
+</tr>
+<tr>
+<td>基准仅覆盖已知机制</td>
+<td>测试的分子特征（增强子活性、启动子活性、响应性、CTCF）可能未涵盖全部调控机制</td>
+<td>扩展基准以覆盖更多调控层</td>
+<td>Discussion</td>
+</tr>
+</tbody>
+</table>
+<h2>13 批判性分析</h2>
+<table>
+<thead>
+<tr>
+<th>[Analysis] 观察</th>
+<th>潜在问题或替代解释</th>
+<th>为何重要</th>
+<th>如何检验</th>
+<th>依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>K562中模型优势可能来自训练数据偏差</td>
+<td>AlphaGenome等模型在ENCODE数据上训练，K562是ENCODE主要细胞系；模型可能记住了K562特异的调控模式而非通用规则</td>
+<td>若优势来自数据偏差，模型在其他细胞系中的表现会显著下降，影响临床应用</td>
+<td>在留出K562的训练版本上重新评估；或使用不包含K562的模型</td>
+<td>图1b-d：非K562中仅AlphaGenome 2显著优于基线</td>
+</tr>
+<tr>
+<td>远端编辑预测失败可能源于评估方法</td>
+<td>置换和RNA-gradient方法可能不适合捕捉小规模编辑效应；模型可能以非线性方式响应序列变化</td>
+<td>若评估方法有缺陷，可能低估模型真实能力</td>
+<td>使用更多归因方法（如DeepSHAP、积分梯度）交叉验证；测试模型对编辑的敏感性</td>
+<td>图1e-i：远端编辑r ≈ 0</td>
+</tr>
+<tr>
+<td>启动子响应性缺失可能反映训练数据限制</td>
+<td>现有训练数据（如ENCODE）主要测量稳态表达，缺乏系统性的增强子×启动子组合实验数据</td>
+<td>若训练数据本身缺乏响应性信息，模型无法学习该参数</td>
+<td>使用包含增强子×启动子组合扰动的训练数据重新训练模型</td>
+<td>图2e-i：响应性r = 0.53</td>
+</tr>
+<tr>
+<td>CTCF插入实验的模型评估可能受限于序列重建</td>
+<td>作者重建的Car2序列可能不完全准确，特别是启动子侧和增强子侧插入盒的近似</td>
+<td>序列重建误差可能导致模型预测偏差</td>
+<td>使用更精确的序列重建方法；或使用合成序列直接测试</td>
+<td>Methods M10：启动子侧和增强子侧插入盒为近似</td>
+</tr>
+<tr>
+<td>基准测试的统计功效有限</td>
+<td>非K562数据仅2,460对（72阳性），PPIP编辑仅222+109个，统计功效可能不足以检测模型间的微小差异</td>
+<td>低功效可能导致假阴性结论</td>
+<td>扩展数据集规模；使用元分析方法整合多个数据集</td>
+<td>图1d：非K562样本量小</td>
+</tr>
+<tr>
+<td>[Analysis] 模型评估可能受限于RNA-seq作为读出的局限性</td>
+<td>RNA-seq反映稳态mRNA水平，可能无法捕捉增强子-启动子通讯的全部动态特征（如转录爆发频率、等位基因特异性）</td>
+<td>若读出过于粗糙，可能低估模型对真实调控机制的编码</td>
+<td>使用等位基因特异性表达、单细胞RNA-seq、转录爆发成像等更精细的读出</td>
+<td>全文使用RNA-seq作为主要读出</td>
+</tr>
+</tbody>
+</table>
+<h2>14 学到什么</h2>
+<p><strong>Agent 提炼的知识候选</strong></p>
+<ol>
+<li>
+<p><strong>多层次基准测试框架</strong>：该文展示了如何将端到端预测任务分解为中间分子特征（增强子活性、启动子活性、启动子响应性、3D接触）进行逐层评估。对于cpdch基因家族研究，可建立类似框架：先评估模型对cpdch增强子活性的预测，再评估对cpdch启动子活性的预测，最后评估对两者组合效应的预测，从而定位模型的具体短板。</p>
+</li>
+<li>
+<p><strong>RNA-gradient与置换打分方法</strong>：这两种从序列模型提取增强子-基因连接信号的方法可直接迁移至cpdch基因研究。RNA-gradient计算高效，适合全基因组筛选；置换打分更接近实验扰动，适合验证特定增强子候选。两者结合可提供交叉验证。</p>
+</li>
+<li>
+<p><strong>启动子响应性作为关键参数</strong>：该文发现模型未能编码启动子响应性这一非线性参数。cpdch基因家族研究应特别关注cpdch启动子对不同增强子的响应性差异，这可能解释为什么某些增强子变异仅影响特定细胞类型中的cpdch表达。</p>
+</li>
+<li>
+<p><strong>跨细胞类型泛化评估的必要性</strong>：该文显示模型在训练数据代表性细胞系中的表现不能推广到其他细胞类型。cpdch基因研究应明确评估模型在目标细胞类型中的表现，而非依赖K562等常用细胞系的基准结果。</p>
+</li>
+<li>
+<p><strong>CTCF介导的3D接触-表达关联</strong>：该文发现模型能预测CTCF对3D接触的影响但不能将接触变化转化为表达变化。若cpdch基因受CTCF介导的绝缘子或TAD边界调控，应谨慎使用序列模型预测此类调控效应，可能需要结合3D基因组模型。</p>
+</li>
+<li>
+<p><strong>prime editing数据作为验证资源</strong>：该文展示了prime editing数据（Variant-EFFECTS、Swap-seq）在验证序列模型预测中的价值。cpdch基因研究可利用类似方法验证特定增强子或启动子变异的效应。</p>
+</li>
+<li>
+<p><strong>序列置换作为特征重要性工具</strong>：该文的序列置换实验揭示了模型预测依赖的序列区域。cpdch基因研究可用此方法识别模型预测cpdch表达所依赖的关键序列基序，与实验鉴定的转录因子结合位点交叉验证。</p>
+</li>
+</ol>
+<h2>15 与已有知识连接</h2>
+<ol>
+<li>
+<p><strong>ABC模型（Activity-by-Contact）</strong>：Fulco et al. 2019, Nature Genetics。该文将ABC作为基线比较对象，ABC基于实验测量的染色质特征预测增强子-基因连接。cpdch基因研究可参考ABC框架整合染色质构象数据。</p>
+</li>
+<li>
+<p><strong>ENCODE-rE2G模型</strong>：Gschwind et al. 2024（作者所在实验室）。该文将ENCODE-rE2G作为主要比较基线，其DNase-only版本仅使用DNase数据。cpdch基因研究可参考其特征工程方法。</p>
+</li>
+<li>
+<p><strong>Enformer</strong>：Avsec et al. 2021, Nature Methods。该文在prime editing比较中纳入Enformer作为参考模型。Enformer的100kb上下文窗口对cpdch基因的增强子预测有参考价值。</p>
+</li>
+<li>
+<p><strong>Borzoi</strong>：Calandrelli et al. 2023（或相关预印本）。该文在prime editing比较中纳入Borzoi。Borzoi的RNA-seq预测能力可迁移至cpdch表达预测。</p>
+</li>
+<li>
+<p><strong>AlphaGenome系列</strong>：该文核心评估对象。AlphaGenome 1（2025）和AlphaGenome 2（2026）为长上下文（1Mb）DNA序列模型。cpdch基因研究可直接使用这些模型进行零样本预测。</p>
+</li>
+<li>
+<p><strong>Földes et al. 2025（Car2 CTCF实验）</strong>：该文使用的CTCF插入实验数据来源。该研究系统测试了CTCF位点位置对增强子-启动子通讯的影响，对理解cpdch基因的3D调控有直接参考价值。</p>
+</li>
+<li>
+<p><strong>Variant-EFFECTS</strong>：该文使用的prime editing数据集之一，包含PPIF位点的系统编辑。其方法学可迁移至cpdch基因的饱和诱变研究。</p>
+</li>
+<li>
+<p><strong>Swap-seq</strong>：该文使用的另一个prime editing数据集，包含大片段删除。其方法学可迁移至cpdch基因的删除扫描研究。</p>
+</li>
+<li>
+<p><strong>MPRA（Massively Parallel Reporter Assay）</strong>：该文使用的增强子×启动子组合数据来源。cpdch基因研究可设计类似的MPRA实验系统评估cpdch启动子对不同增强子的响应性。</p>
+</li>
+<li>
+<p><strong>[Analysis] cpdch基因家族特异性连接</strong>：cpdch基因（如CPD、CPDH）的调控研究相对有限。该文提供的基准框架和模型评估方法可直接应用于cpdch基因的增强子-启动子调控研究，特别是评估现有序列模型对cpdch基因调控的预测能力。</p>
+</li>
+</ol>
+<h2>16 研究想法</h2>
+<p><strong>Agent 生成的研究候选</strong></p>
+<h3>候选1：cpdch基因家族增强子-启动子连接预测的专项基准测试</h3>
+<ul>
+<li><strong>名称</strong>：cpdch Enhancer-Promoter Benchmark</li>
+<li><strong>来源局限/观察</strong>：该文基准测试未覆盖cpdch基因家族；cpdch基因的增强子-启动子调控关系缺乏系统评估</li>
+<li><strong>核心假设</strong>：现有DNA序列模型对cpdch基因家族增强子-启动子连接的预测能力可能低于基因组平均水平，因cpdch基因在训练数据中可能代表性不足</li>
+<li><strong>初步方法</strong>：收集cpdch基因家族（CPD、CPDH等）的已鉴定增强子-启动子对（来自ENCODE、FANTOM5、GTEx eQTL等），构建专项基准集；使用该文的RNA-gradient和置换打分方法评估AlphaGenome、AlphaGenome 2、Cerberus等模型；与基因组平均表现比较</li>
+<li><strong>验证方式</strong>：与CRISPR扰动实验数据（如有）交叉验证；与ENCODE-rE2G等简单基线比较</li>
+<li><strong>可能的失败模式</strong>：cpdch基因的增强子-启动子对数量有限，统计功效不足；或模型表现与基因组平均无显著差异</li>
+<li><strong>创新状态</strong>：unverified</li>
+</ul>
+<h3>候选2：cpdch启动子响应性的MPRA系统评估</h3>
+<ul>
+<li><strong>名称</strong>：cpdch Promoter Responsiveness Profiling</li>
+<li><strong>来源局限/观察</strong>：该文发现模型未能编码启动子响应性；cpdch基因启动子对不同增强子的响应性差异可能影响疾病相关变异的解读</li>
+<li><strong>核心假设</strong>：cpdch基因家族不同成员的启动子具有不同的响应性特征，这些特征与启动子序列基序（如TATA盒、CpG岛、转录因子结合位点）相关</li>
+<li><strong>初步方法</strong>：设计cpdch启动子×增强子组合MPRA文库，测量不同组合的表达输出；拟合该文的非线性模型（E = P_basal × A^ρ）推断每个cpdch启动子的响应性参数ρ；对启动子序列进行基序分析，鉴定与ρ相关的序列特征</li>
+<li><strong>验证方式</strong>：在内源位点验证MPRA推断的响应性（如CRISPRa/CRISPRi扰动）；与已知的cpdch基因表达模式比较</li>
+<li><strong>可能的失败模式</strong>：MPRA的合成环境不能完全反映内源染色质环境；启动子响应性可能受3D基因组结构影响而非仅由序列决定</li>
+<li><strong>创新状态</strong>：unverified</li>
+</ul>
+<h3>候选3：CTCF介导的cpdch基因3D调控建模</h3>
+<ul>
+<li><strong>名称</strong>：CTCF-mediated cpdch Regulation Modeling</li>
+<li><strong>来源局限/观察</strong>：该文发现模型能预测CTCF对3D接触的影响但不能转化为表达预测；cpdch基因可能位于TAD边界或受绝缘子调控</li>
+<li><strong>核心假设</strong>：cpdch基因家族成员的表达受CTCF位点分布的差异化调控，序列模型未能捕捉这种调控</li>
+<li><strong>初步方法</strong>：分析cpdch基因座位的CTCF ChIP-seq和Hi-C数据，鉴定CTCF介导的TAD边界和绝缘子；使用该文的CTCF插入实验方法在cpdch位点进行系统插入测试；比较序列模型预测与实验测量的表达变化</li>
+<li><strong>验证方式</strong>：CRISPR介导的CTCF位点删除或插入；等位基因特异性表达分析</li>
+<li><strong>可能的失败模式</strong>：cpdch位点的CTCF调控可能不显著；或模型预测与实验测量在方向性上一致但幅度不足</li>
+<li><strong>创新状态</strong>：unverified</li>
+</ul>
+<h3>候选4：cpdch基因家族远端变异效应预测的prime editing验证</h3>
+<ul>
+<li><strong>名称</strong>：cpdch Distal Variant Effect Prediction</li>
+<li><strong>来源局限/观察</strong>：该文发现模型对远端小规模编辑的预测几乎不相关；cpdch基因的疾病相关变异可能位于远端增强子区域</li>
+<li><strong>核心假设</strong>：现有序列模型无法准确预测cpdch基因远端增强子区域的小规模变异效应，需要开发针对cpdch基因调控的专门模型或整合3D基因组特征</li>
+<li><strong>初步方法</strong>：收集cpdch基因相关疾病（如代谢疾病）的远端非编码变异；使用prime editing在相关细胞类型中系统编辑这些变异；比较模型预测与实验测量的表达变化；测试整合Hi-C、ATAC-seq等特征的改进模型</li>
+<li><strong>验证方式</strong>：与eQTL数据交叉验证；在多种细胞类型中重复实验</li>
+<li><strong>可能的失败模式</strong>：cpdch基因的已知远端变异数量有限；或模型预测在特定变异类型（如大片段删除）上表现尚可</li>
+<li><strong>创新状态</strong>：unverified</li>
+</ul>
+<h3>候选5：cpdch基因调控的跨细胞类型泛化评估</h3>
+<ul>
+<li><strong>名称</strong>：cpdch Cross-cell-type Regulatory Generalization</li>
+<li><strong>来源局限/观察</strong>：该文发现模型在K562中的优势不能泛化到其他细胞类型；cpdch基因的表达具有细胞类型特异性</li>
+<li><strong>核心假设</strong>：序列模型对cpdch基因调控的预测能力在不同细胞类型间差异显著，且这种差异与训练数据中细胞类型的代表性相关</li>
+<li><strong>初步方法</strong>：收集多种细胞类型（如肝细胞、脂肪细胞、胰岛β细胞）中cpdch基因的增强子-启动子连接数据；评估序列模型在各细胞类型中的预测表现；分析模型表现与训练数据组成的关系</li>
+<li><strong>验证方式</strong>：与细胞类型特异的eQTL和染色质数据交叉验证</li>
+<li><strong>可能的失败模式</strong>：cpdch基因在多数细胞类型中表达较低，增强子-启动子连接数据有限</li>
+<li><strong>创新状态</strong>：unverified</li>
+</ul></div>
+  </section>
+  
+  
+  <section>
+    <h2>审稿人评审</h2>
+    <div class="md"><h2>Review setup</h2>
+<ul>
+<li><strong>Input scope</strong> 完整手稿（摘要、引言、结果、方法、图表说明、补充材料说明）</li>
+<li><strong>Assessment boundary</strong> 仅基于提供的材料进行评估；未提供主要图表数据文件、补充表格内容及补充图的具体数值</li>
+<li><strong>Shared manuscript claim summary</strong> 该研究系统评估了长上下文DNA序列模型（AlphaGenome 1、AlphaGenome 2、Cerberus）在预测远端增强子-启动子通讯相关分子特征方面的能力，使用了CRISPR干扰、CRISPR prime editing、MPRA及CTCF插入等多种扰动数据集</li>
+<li><strong>Visible evidence base</strong> 摘要、引言、结果叙述、方法学描述、图例说明、补充材料清单</li>
+<li><strong>Missing materials affecting confidence</strong> 主要图表（Fig. 1-2）的实际数据点、补充图（S1-S5）的具体数值、补充表（S1-S5）的完整内容、MPRA数据的具体处理细节、AlphaGenome 2 API调用的具体参数</li>
+</ul>
+<h2>Reviewer</h2>
+<ul>
+<li>
+<p><strong>Overall assessment</strong> 该手稿针对一个及时且重要的问题：长上下文DNA序列模型是否真正学习了增强子-启动子通讯的分子机制。作者整合了多种新兴的基因组扰动数据集，构建了多层次的基准测试框架，这一方法本身具有价值。然而，从提供的材料来看，核心结论的支撑力度不均衡：在增强子-基因连接任务上，模型在K562细胞中表现良好但在其他细胞类型中显著下降；在prime editing变异效应预测上，近端预测较好但远端几乎无预测能力；在分子特征层面，模型未能捕捉启动子响应性这一关键非线性参数。这些发现本身具有科学意义，但手稿在结果呈现的完整性和某些分析的解释深度上存在不足，需要在数据完整性和分析严谨性方面加强后方可充分评估其结论的稳健性。</p>
+</li>
+<li>
+<p><strong>Who would be interested in the results, and why</strong> 计算基因组学领域的研究人员，特别是开发和应用DNA序列模型预测非编码变异功能的团队；功能基因组学研究者，关注增强子-启动子通讯机制及CRISPR筛选数据解读的实验室；以及临床基因组学领域，依赖这些模型进行非编码变异优先级排序和疾病机制推断的研究者。该基准框架为模型评估提供了可复用的方法学参考。</p>
+</li>
+<li>
+<p><strong>Major strengths</strong> 1) 选题具有高度时效性，针对当前最先进的序列模型进行独立评估，填补了系统基准测试的空白；2) 整合了多种互补的扰动数据类型（CRISPRi、prime editing、MPRA、CTCF插入），从不同角度检验模型能力；3) 方法学设计较为严谨，包括对训练数据重叠的考量、多种评分策略的比较、以及bootstrap置信区间的使用；4) 作者诚实地报告了模型的失败案例，而非仅展示成功指标。</p>
+</li>
+<li>
+<p><strong>Major Concerns</strong></p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-M1</p>
+</li>
+<li><strong>Severity</strong> Major</li>
+<li><strong>Blocking</strong> Yes</li>
+<li><strong>Axis</strong> 结论支撑度</li>
+<li><strong>Claim pointer</strong> 摘要和引言声称"使用新兴基因组扰动数据集评估序列模型预测远端变异和增强子对靶基因影响的能力"，且结论部分提出"机制聚焦的基准测试将有助于评估模型性能、解释模型推理并识别改进机会"</li>
+<li><strong>Evidence pointer</strong> 结果部分"Benchmarking element–gene regulatory interactions"；Fig. 1b-d</li>
+<li><strong>Concern</strong> 核心基准结果仅以叙述形式呈现，未提供实际的AUPRC数值、置信区间或效应量。例如，K562中AlphaGenome的AUPRC = 0.745与ENCODE-rE2G的0.660之间的差异，以及非K562细胞中仅AlphaGenome 2显著优于基线（AUPRC = 0.717 vs. 0.412），这些关键数值缺乏完整的统计细节和效应量报告。此外，非K562数据集的规模（2,460对，72个阳性）远小于K562数据集（10,356对，471个阳性），但手稿未讨论这一统计功效差异对结论的影响。</li>
+<li><strong>Why it matters</strong> 读者无法从当前材料中验证核心结论的统计稳健性。基准测试的价值在于其可量化性和可重复性，缺乏完整数据呈现将严重限制该工作的参考价值。</li>
+<li>
+<p><strong>Resolution test</strong> 提供Fig. 1b-d的完整数据（各模型的AUPRC值、置信区间、阳性/阴性数量），并讨论非K562数据集统计功效对结论的影响。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-M2</p>
+</li>
+<li><strong>Severity</strong> Major</li>
+<li><strong>Blocking</strong> Yes</li>
+<li><strong>Axis</strong> 结论支撑度</li>
+<li><strong>Claim pointer</strong> 结果部分声称"在prime editing数据集中，模型对近端编辑的预测较好，但对远端编辑的预测与实测几乎不相关"</li>
+<li><strong>Evidence pointer</strong> 结果部分"Benchmarking effects of regulatory variants with CRISPR prime editing"；Fig. 1e-i</li>
+<li><strong>Concern</strong> 近端预测的"较好"（Pearson r = 0.81-0.84）与远端预测的"不相关"（r = -0.01至0.13）之间的对比是手稿的核心发现之一，但手稿未报告这些相关性是否经过多重检验校正，也未讨论近端预测的高相关性是否可能部分由训练数据中相似序列的分布驱动。更关键的是，远端预测的零相关性可能受到数据集规模、编辑类型分布或PPIF位点特异性的影响，手稿未充分讨论这些替代解释。</li>
+<li><strong>Why it matters</strong> 该发现直接挑战了长上下文模型的核心卖点——远端调控预测能力。如果这一结论不稳健，将影响领域对模型能力的整体判断。</li>
+<li>
+<p><strong>Resolution test</strong> 提供远端预测的散点图、编辑类型分层分析、以及排除PPIF位点特异性效应的敏感性分析。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-M3</p>
+</li>
+<li><strong>Severity</strong> Major</li>
+<li><strong>Blocking</strong> Yes</li>
+<li><strong>Axis</strong> 方法学严谨性</li>
+<li><strong>Claim pointer</strong> 结果部分声称"AlphaGenome未能捕捉启动子响应性参数，其预测的增强子-启动子组合效应更接近线性相乘模型而非实验观察到的非线性模型"</li>
+<li><strong>Evidence pointer</strong> 结果部分"Benchmarking predictions of enhancer activity, promoter activity, and promoter responsiveness"；Fig. 2e-i；补充图S3</li>
+<li><strong>Concern</strong> MPRA分析的核心逻辑依赖于从实验数据中推断启动子响应性参数，但手稿未充分说明这一推断过程的稳健性。具体而言，实验模型Exp(e,p) = p_basal · e_activity^p_resp与线性模型之间的区分度如何？是否有模型选择的标准（如AIC/BIC）？此外，AlphaGenome预测的响应性参数与实验值相关性r = 0.53（basal-adjusted），这一中等相关性是否可能受到MPRA构建体设计（如增强子-启动子距离、方向）的影响？手稿未报告这些分析。</li>
+<li><strong>Why it matters</strong> 启动子响应性是增强子-启动子通讯的核心参数之一。如果模型无法捕捉这一参数，将限制其在预测细胞类型特异性基因调控方面的应用。</li>
+<li>
+<p><strong>Resolution test</strong> 提供模型比较的统计标准、MPRA构建体设计的协变量分析、以及响应性参数推断的敏感性分析。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-M4</p>
+</li>
+<li><strong>Severity</strong> Major</li>
+<li><strong>Blocking</strong> No</li>
+<li><strong>Axis</strong> 泛化性</li>
+<li><strong>Claim pointer</strong> 结果部分声称"在CTCF插入实验中，AlphaGenome预测了方向正确的3D接触变化，但未能预测相应的基因表达变化"</li>
+<li><strong>Evidence pointer</strong> 结果部分"Benchmarking effects of CTCF insertions on enhancer–mediated gene expression"；Fig. 2j-n；补充图S4</li>
+<li><strong>Concern</strong> CTCF插入实验仅在单个小鼠位点（Car2）和10个额外的人类位点进行了测试。手稿承认了这一局限性，但未讨论这些位点的选择标准是否可能引入选择偏差。此外，3D接触预测与表达预测之间的脱节是重要发现，但手稿未深入探讨这一脱节的机制含义——是模型对接触频率的编码不准确，还是接触频率本身不足以预测表达变化？</li>
+<li><strong>Why it matters</strong> 该发现涉及序列模型是否真正学习了染色质架构的调控逻辑，对理解模型内部表征具有重要意义。</li>
+<li>
+<p><strong>Resolution test</strong> 提供位点选择标准的详细说明，并讨论接触-表达脱节的潜在机制解释。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-M5</p>
+</li>
+<li><strong>Severity</strong> Major</li>
+<li><strong>Blocking</strong> No</li>
+<li><strong>Axis</strong> 方法学严谨性</li>
+<li><strong>Claim pointer</strong> 方法部分声称"AlphaGenome 2预测通过托管API获得，使用预训练的all-folds模型"</li>
+<li><strong>Evidence pointer</strong> 方法部分M11a</li>
+<li><strong>Concern</strong> AlphaGenome 2通过API调用引入了潜在的不确定性：API版本更新、模型权重变化、以及推理时的随机性（如dropout）都可能影响结果的可重复性。手稿未报告API调用的具体时间、版本号、或任何质量控制措施来确保结果的可重复性。此外，AlphaGenome 2的推理成本和时间未提及，这影响读者评估该模型的实际可用性。</li>
+<li><strong>Why it matters</strong> 可重复性是计算生物学研究的基石。API依赖引入的不可控变量可能影响其他研究者的复现尝试。</li>
+<li>
+<p><strong>Resolution test</strong> 提供API调用的详细日志（版本、时间戳）、以及至少一次独立重复实验的结果一致性报告。</p>
+</li>
+<li>
+<p><strong>Minor Comments</strong></p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-m1</p>
+</li>
+<li><strong>Severity</strong> Minor</li>
+<li><strong>Axis</strong> 可读性</li>
+<li><strong>Affected element</strong> 结果部分"Benchmarking element–gene regulatory interactions"</li>
+<li><strong>Evidence pointer</strong> 结果部分第一段；Fig. 1a</li>
+<li><strong>Issue</strong> "RNA-gradient"和"permutation"两种评分方法的描述较为技术化，对非专业读者不够友好。特别是"RNA-gradient"方法的生物学直觉（梯度反映序列对表达的敏感性）未得到充分解释。</li>
+<li>
+<p><strong>Required correction</strong> 在方法描述中增加1-2句生物学直觉解释，帮助读者理解两种评分策略的差异和互补性。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-m2</p>
+</li>
+<li><strong>Severity</strong> Minor</li>
+<li><strong>Axis</strong> 完整性</li>
+<li><strong>Affected element</strong> 结果部分"Benchmarking predictions of enhancer activity, promoter activity, and promoter responsiveness"</li>
+<li><strong>Evidence pointer</strong> 结果部分；Fig. 2f-h</li>
+<li><strong>Issue</strong> 手稿报告了AlphaGenome在增强子活性和启动子活性预测上的相关性（r = 0.78和0.63），但未提供这些预测的绝对误差或校准度信息。相关性高不一定意味着预测准确。</li>
+<li>
+<p><strong>Required correction</strong> 增加预测误差指标（如RMSE或中位绝对误差），并讨论预测的系统性偏差。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-m3</p>
+</li>
+<li><strong>Severity</strong> Minor</li>
+<li><strong>Axis</strong> 方法学透明度</li>
+<li><strong>Affected element</strong> 方法部分M4</li>
+<li><strong>Issue</strong> 非K562数据集的"直接效应权重"（direct-effect weights）的来源和计算方法未详细说明。这些权重如何影响AUPRC计算？</li>
+<li>
+<p><strong>Required correction</strong> 在方法部分增加直接效应权重的定义、来源和计算细节。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-m4</p>
+</li>
+<li><strong>Severity</strong> Minor</li>
+<li><strong>Axis</strong> 可读性</li>
+<li><strong>Affected element</strong> 讨论部分</li>
+<li><strong>Evidence pointer</strong> 讨论部分（如提供）</li>
+<li><strong>Issue</strong> 讨论部分对模型失败原因的推测较为笼统，缺乏对具体机制假设的深入探讨。例如，远端prime editing预测失败是否可能因为模型对增强子-启动子环化的编码不足？</li>
+<li>
+<p><strong>Required correction</strong> 增加对失败机制的具体假设，并建议可区分这些假设的实验或分析方法。</p>
+</li>
+<li>
+<p><strong>Concern ID</strong> R1-m5</p>
+</li>
+<li><strong>Severity</strong> Minor</li>
+<li><strong>Axis</strong> 完整性</li>
+<li><strong>Affected element</strong> 数据可用性</li>
+<li><strong>Evidence pointer</strong> 数据可用性声明</li>
+<li><strong>Issue</strong> 数据可用性声明仅提供了两个GitHub/Zenodo链接，但未明确说明这些链接中是否包含所有分析所需的输入数据、中间文件和完整代码。特别是MPRA数据的处理流程和过滤标准是否完全可复现？</li>
+<li>
+<p><strong>Required correction</strong> 在数据可用性声明中增加更详细的文件清单和复现指南。</p>
+</li>
+<li>
+<p><strong>Technical failings that need to be addressed before the case is established</strong> R1-M1（核心基准数据未完整呈现）、R1-M2（远端预测失败的稳健性未充分验证）、R1-M3（启动子响应性推断的方法学细节不足）</p>
+</li>
+<li>
+<p><strong>Assessment against Nature-style criteria</strong> </p>
+</li>
+<li><strong>Originality</strong> 该工作并非首个序列模型基准测试，但其聚焦于"分子机制对齐"而非单纯的端到端性能比较，这一角度具有一定新意。将CRISPRi、prime editing、MPRA和CTCF插入整合到统一评估框架中的做法是新颖的。</li>
+<li><strong>Scientific importance</strong> 高。长上下文序列模型正被广泛应用于非编码变异解读，独立评估其机制学习能力对领域至关重要。该工作的发现——模型在近端预测上表现良好但远端预测失败，且未能捕捉启动子响应性——对模型开发和应用均有直接指导意义。</li>
+<li><strong>Interdisciplinary readership</strong> 中等到高。计算生物学家、功能基因组学家和临床遗传学家均会关注。但手稿的技术细节可能对非计算背景读者构成一定门槛。</li>
+<li><strong>Technical soundness</strong> 方法学设计总体合理，但存在上述R1-M1至R1-M3所述的数据呈现和分析深度问题。bootstrap置信区间和多种评分策略的使用值得肯定，但关键结论的统计支撑不足。</li>
+<li>
+<p><strong>Readability for nonspecialists</strong> 摘要和引言写得清晰，但结果部分的技术细节较多。建议在结果开头增加对评估框架的直观概述。</p>
+</li>
+<li>
+<p><strong>Recommendation posture</strong> 目前证据尚不足以完全确立核心结论的稳健性。该工作具有重要科学价值，但需要在数据完整呈现、统计严谨性和机制解释深度方面进行实质性修订后方可推荐发表。建议大修后重新评估。</p>
+</li>
+</ul></div>
+  </section>
+  
+</article>
+</main>
+</body>
+</html>

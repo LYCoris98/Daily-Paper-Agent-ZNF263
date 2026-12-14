@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43159479",
+  "title": "HOXA9 reinforces chromatin boundary insulation to maintain leukemia-associated genome architecture.",
+  "authors": "Wang, Xue Qing; Yang, Wentao; Feng, Fan; Shum, Miranda; Bell, Oliver; Liu, Jie; Zhang, Xiaotian; Dou, Yali",
+  "journal": "Science advances",
+  "published_date": "2026-12-09",
+  "window": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "score": 6,
+  "one_liner_zh": "该文研究HOXA9在白血病中维持三维基因组结构的作用，虽非cpcdh基因家族，但其染色质边界绝缘和基因组架构调控机制可为本课题提供方法学借鉴。",
+  "abstract": "Aberrant HOXA activation is widely viewed as a transcriptional driver of leukemogenesis in acute myeloid leukemia. Here, we uncover an unexpected architectural role for HOXA9 in maintaining leukemic three-dimensional (3D) genome organization. Hi-C analyses show that HOXA9 is required to preserve AML-associated topologically associating domains (TADs), maintain chromatin insulation, and stabilize long-range regulatory loops. Genetic deletion and acute HOXA9 degradation disrupt 3D chromatin architecture, weaken enhancer-promoter connectivity, and collapse core leukemic transcriptional programs. Mechanistically, HOXA9 cooperates with CTCF and cohesin to regulate loop extrusion and reinforce boundary integrity, extending its function beyond canonical enhancer regulation. Integrative multiomics analyses define a HOXA9-centered 3D regulatory network and identify a previously unrecognized HOXA9 target, NHLRC2, that is essential for leukemogenesis in vivo. Together, these findings establish HOXA9 as a key organizer of higher-order genome architecture and provide a framework for its aberrant activation across molecularly diverse AML subtypes.",
+  "abstract_zh": "异常的HOXA激活被广泛视为急性髓系白血病中白血病发生的转录驱动因素。在此，我们揭示了HOXA9在维持白血病三维（3D）基因组结构中意想不到的结构性作用。Hi-C分析表明，HOXA9对于保留AML相关的拓扑关联域（TADs）、维持染色质绝缘以及稳定长程调控环是必需的。基因缺失和急性HOXA9降解会破坏3D染色质结构，削弱增强子-启动子连接，并瓦解核心白血病转录程序。机制上，HOXA9与CTCF和cohesin协同作用，调节环挤压并增强边界完整性，将其功能扩展到经典增强子调控之外。整合多组学分析定义了一个以HOXA9为中心的3D调控网络，并识别出一个先前未被认识的HOXA9靶标NHLRC2，该靶标在体内白血病发生中至关重要。总之，这些发现确立了HOXA9作为高阶基因组结构的关键组织者，并为其在分子多样性AML亚型中的异常激活提供了框架。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43159479/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43159479/",
+  "paper_page_path": "papers/pubmed/43159479/index.html"
+}

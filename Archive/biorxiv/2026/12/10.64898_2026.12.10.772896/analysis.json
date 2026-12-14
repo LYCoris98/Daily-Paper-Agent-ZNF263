@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.12.10.772896",
+  "title": "Systematic enhancer relocation reveals the impact of genomic context on regulatory activity",
+  "authors": "Verkuilen M; Franceschini-Santos VH; van Steensel B",
+  "journal": "bioRxiv",
+  "published_date": "2026-12-11",
+  "window": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "score": 6,
+  "one_liner_zh": "该研究通过系统重定位增强子揭示基因组环境对调控活性的影响，虽不直接研究cpcdh基因家族，但其增强子-启动子互作机制和染色质环境分析方法可为该家族调控研究提供借鉴。",
+  "abstract": "The expression of many mammalian genes depends on distal enhancers. The mechanisms that restrict enhancer activity to specific target genes within complex genomic regions remain poorly understood. Here, we relocated two enhancers to more than one thousand alternative positions within the gene-dense mouse Nanog locus to investigate how enhancer position shapes regulatory outcomes. The resulting high-resolution functional maps reveal that a strong enhancer can activate the Nanog promoter over several tens of kilobases, but in patterns that differ strongly between up- and downstream positions. A different, weaker enhancer yielded a highly similar landscape, as did the use of an alternative promoter reporter. This landscape is largely explained by 3D chromatin contacts as driven by a combination of distance-dependent decay, CTCF binding sites and cohesin, but not by detected focal contacts among other regulatory elements in the locus. Furthermore, we found that promoters differ substantially in their responsiveness to enhancer activation. Finally, insertions in other genomic loci demonstrate that an enhancer can trigger erasure of H3K27me3 heterochromatin over tens to hundreds of kilobases. Together, these results provide insights into the extensive interplay between enhancers and their genomic environment.",
+  "abstract_zh": "许多哺乳动物基因的表达依赖于远端增强子。在复杂基因组区域内，限制增强子活性于特定靶基因的机制仍知之甚少。在此，我们将两个增强子重新定位至基因密集的小鼠Nanog基因座内超过一千个替代位置，以研究增强子位置如何塑造调控结果。由此产生的高分辨率功能图谱揭示，一个强增强子能在数十千碱基范围内激活Nanog启动子，但其模式在上下游位置间差异显著。一个不同的、较弱的增强子产生了高度相似的景观，使用替代启动子报告基因时也是如此。这一景观主要由三维染色质接触解释，这些接触由距离依赖性衰减、CTCF结合位点和黏连蛋白共同驱动，而非由基因座内其他调控元件间检测到的局部接触所致。此外，我们发现启动子在对增强子激活的响应性上存在显著差异。最后，在其他基因组位点的插入表明，增强子能触发H3K27me3异染色质在数十至数百千碱基范围内的擦除。综合这些结果，为增强子与其基因组环境之间的广泛相互作用提供了见解。",
+  "has_fulltext": true,
+  "fulltext_source": "europepmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772896",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772896",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.12.10.772896/index.html"
+}

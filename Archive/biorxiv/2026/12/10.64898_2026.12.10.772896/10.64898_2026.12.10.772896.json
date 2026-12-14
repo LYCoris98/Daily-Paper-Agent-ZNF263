@@ -1,0 +1,98 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.10.772896",
+  "title": "Systematic enhancer relocation reveals the impact of genomic context on regulatory activity",
+  "doi": "10.64898/2026.12.10.772896",
+  "abstract": "The expression of many mammalian genes depends on distal enhancers. The mechanisms that restrict enhancer activity to specific target genes within complex genomic regions remain poorly understood. Here, we relocated two enhancers to more than one thousand alternative positions within the gene-dense mouse Nanog locus to investigate how enhancer position shapes regulatory outcomes. The resulting high-resolution functional maps reveal that a strong enhancer can activate the Nanog promoter over several tens of kilobases, but in patterns that differ strongly between up- and downstream positions. A different, weaker enhancer yielded a highly similar landscape, as did the use of an alternative promoter reporter. This landscape is largely explained by 3D chromatin contacts as driven by a combination of distance-dependent decay, CTCF binding sites and cohesin, but not by detected focal contacts among other regulatory elements in the locus. Furthermore, we found that promoters differ substantially in their responsiveness to enhancer activation. Finally, insertions in other genomic loci demonstrate that an enhancer can trigger erasure of H3K27me3 heterochromatin over tens to hundreds of kilobases. Together, these results provide insights into the extensive interplay between enhancers and their genomic environment.",
+  "authors": [
+    "Verkuilen M",
+    "Franceschini-Santos VH",
+    "van Steensel B"
+  ],
+  "published_date": "2026-12-11",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772896",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.772896.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"CTCF\")",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1390953",
+    "raw_record": {
+      "id": "PPR1390953",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.10.772896",
+      "title": "Systematic enhancer relocation reveals the impact of genomic context on regulatory activity",
+      "authorString": "Verkuilen M, Franceschini-Santos VH, van Steensel B.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Verkuilen M",
+            "lastName": "Verkuilen",
+            "firstName": "Martijn",
+            "initials": "M"
+          },
+          {
+            "fullName": "Franceschini-Santos VH",
+            "lastName": "Franceschini-Santos",
+            "firstName": "Vinicius",
+            "initials": "VH"
+          },
+          {
+            "fullName": "van Steensel B",
+            "lastName": "van Steensel",
+            "firstName": "Bas",
+            "initials": "B"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "The expression of many mammalian genes depends on distal enhancers. The mechanisms that restrict enhancer activity to specific target genes within complex genomic regions remain poorly understood. Here, we relocated two enhancers to more than one thousand alternative positions within the gene-dense mouse Nanog locus to investigate how enhancer position shapes regulatory outcomes. The resulting high-resolution functional maps reveal that a strong enhancer can activate the Nanog promoter over several tens of kilobases, but in patterns that differ strongly between up- and downstream positions. A different, weaker enhancer yielded a highly similar landscape, as did the use of an alternative promoter reporter. This landscape is largely explained by 3D chromatin contacts as driven by a combination of distance-dependent decay, CTCF binding sites and cohesin, but not by detected focal contacts among other regulatory elements in the locus. Furthermore, we found that promoters differ substantially in their responsiveness to enhancer activation. Finally, insertions in other genomic loci demonstrate that an enhancer can trigger erasure of H3K27me3 heterochromatin over tens to hundreds of kilobases. Together, these results provide insights into the extensive interplay between enhancers and their genomic environment.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.12.10.772896"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "N",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-12",
+      "firstPublicationDate": "2026-12-11",
+      "firstIndexDate": "2026-12-12",
+      "hasEvaluations": "N"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "source": "pubmed",
+  "id": "43173963",
+  "title": "Molecular Mechanisms of Three-Dimensional Genome Architecture and Its Implications for Cancer.",
+  "authors": "Du, Meijun; Mathison, Angela J; Chen, Hui-Zi",
+  "journal": "Cancers",
+  "published_date": "2026-12-12",
+  "window": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "score": 5,
+  "one_liner_zh": "综述三维基因组结构及其在癌症中的机制，涉及CTCF/cohesin等，与cpcdh基因家族无直接关联，但可借鉴其染色质架构研究方法。",
+  "abstract": "Understanding how architectural proteins, transcription factors, and chromatin states cooperate to regulate gene expression, and how disruption of these mechanisms contributes to cancer, remains a central question in genome biology. Advances in chromosome conformation capture (3C)-based technologies, particularly Hi-C and Micro-C, have revealed three major levels of chromatin architecture: chromatin compartments, topologically associating domains (TADs), and chromatin loops. Enhancer-promoter (E-P) interactions are frequently constrained within TADs, providing a structural framework for precise transcriptional control. Architectural proteins, including CCCTC-binding factor (CTCF), cohesin, and the Mediator complex are central to the establishment and maintenance of chromatin loops and TAD boundaries. In addition, lineage-specific transcription factors and epigenetic regulators contribute to the dynamic organization of chromatin and the regulation of gene expression in a tissue- and developmental stage-specific manner. Emerging evidence indicates that genomic structural variations (SVs) and mutations affecting architectural proteins can promote tumorigenesis by rewiring 3D genome organization through mechanisms such as enhancer hijacking, TAD boundary disruption or fusion, neo-TAD formation, and extrachromosomal DNA (ecDNA)-mediated regulatory hubs. These alterations can reconfigure gene regulatory networks and drive oncogene activation, as exemplified by PDGFRA activation following boundary disruption in IDH-mutant glioma and long-range enhancer-driven activation of MYC at the 8q24 locus. In this review, we summarize major advances in understanding 3D genome architecture, discuss current models and molecular mechanisms underlying chromatin folding, review chromatin interaction technologies, and highlight emerging links among structural genome variation, architectural protein dysfunction, chromatin dysregulation, and cancer development.",
+  "abstract_zh": "理解结构蛋白（architectural proteins）、转录因子（transcription factors）和染色质状态（chromatin states）如何协同调控基因表达，以及这些机制失调如何促进癌症发生，仍是基因组生物学中的核心问题。基于染色体构象捕获（3C）技术的进展，特别是Hi-C和Micro-C，揭示了染色质结构的三个主要层次：染色质区室（chromatin compartments）、拓扑关联结构域（topologically associating domains, TADs）和染色质环（chromatin loops）。增强子-启动子（E-P）相互作用通常被限制在TADs内，为精确的转录调控提供了结构框架。结构蛋白，包括CCCTC结合因子（CTCF）、黏连蛋白（cohesin）和中介体复合物（Mediator complex），在染色质环和TAD边界的建立与维持中起核心作用。此外，谱系特异性转录因子和表观遗传调控因子以组织和发育阶段特异性的方式，参与染色质的动态组织和基因表达调控。新兴证据表明，影响结构蛋白的基因组结构变异（SVs）和突变可通过增强子劫持（enhancer hijacking）、TAD边界破坏或融合、新TAD形成（neo-TAD formation）以及染色体外DNA（ecDNA）介导的调控中心等机制，重编程三维基因组组织，从而促进肿瘤发生。这些改变可重构基因调控网络并驱动癌基因激活，例如IDH突变型胶质瘤中边界破坏后的PDGFRA激活，以及8q24位点处MYC的长程增强子驱动激活。在本综述中，我们总结了三维基因组结构理解的主要进展，讨论了染色质折叠的当前模型和分子机制，回顾了染色质相互作用技术，并强调了结构基因组变异、结构蛋白功能障碍、染色质失调与癌症发展之间的新兴联系。",
+  "has_fulltext": false,
+  "fulltext_source": "abstract",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43173963/",
+  "source_url": "https://pubmed.ncbi.nlm.nih.gov/43173963/",
+  "paper_page_path": "papers/pubmed/43173963/index.html"
+}

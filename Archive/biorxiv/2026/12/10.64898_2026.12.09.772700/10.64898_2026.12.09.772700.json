@@ -1,0 +1,241 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.09.772700",
+  "title": "Genetic drivers of chromatin variation across the human pangenome",
+  "doi": "10.64898/2026.12.09.772700",
+  "abstract": "Non-coding genetic variation shapes human traits and disease risk largely by altering gene regulatory elements, yet the framework used to interpret it predates complete genome assemblies and long-read epigenomics. Currently, chromatin is measured against a single linear haploid reference, so any regulatory element or genetic variant that cannot be placed on that reference is invisible. Here, we measured chromatin accessibility and protein occupancy using Fiber-seq across 78 human haplotypes within each donor's own diploid assembly and compared these measurements using a pangenome graph. Nine percent of accessible regulatory elements fall within sequence absent from GRCh38, and structural variation is the leading genetic contributor to haplotype-selective accessibility across the pangenome. We resolved driver variants at 3,233 elements and experimentally tested 5,204 alleles, finding that at 79% of peaks whose haplotypes differed at additional variants, the driver variant acts independently of the surrounding haplotype. Driver variants concentrate within the MHC class II region, where distinct variants within the XL9 insulator act non-additively to control occupancy at a CTCF element, and where a reference-absent retroviral insertion creates a second occupied CTCF element associated with reduced HLA-DQB1 expression. Genetic diversity across the MHC region therefore reshapes regulatory architecture as well as peptide-binding sequence.",
+  "authors": [
+    "Minkina A",
+    "Mah-Som AY",
+    "Mallory BJ",
+    "Sedeno-Cortes AE",
+    "Tu T",
+    "LaFlamme CW",
+    "Neph SJ",
+    "Ranchalis J",
+    "Hickey G",
+    "Novak AM",
+    "Munson KM",
+    "Padilla-Galvez M",
+    "McNulty BM",
+    "Smith G",
+    "Chawla H",
+    "Scheinfeldt LB",
+    "Mitchell MW",
+    "Fulton RS",
+    "Miga KH",
+    "Starita LM",
+    "Sakaue S",
+    "Vollger MR",
+    "Stergachis AB"
+  ],
+  "published_date": "2026-12-10",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772700",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772700.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"CTCF\")",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1391174",
+    "raw_record": {
+      "id": "PPR1391174",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.09.772700",
+      "title": "Genetic drivers of chromatin variation across the human pangenome",
+      "authorString": "Minkina A, Mah-Som AY, Mallory BJ, Sedeno-Cortes AE, Tu T, LaFlamme CW, Neph SJ, Ranchalis J, Hickey G, Novak AM, Munson KM, Padilla-Galvez M, McNulty BM, Smith G, Chawla H, Scheinfeldt LB, Mitchell MW, Fulton RS, Miga KH, Starita LM, Sakaue S, Human Pangenome Reference Consortium, Vollger MR, Stergachis AB.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Minkina A",
+            "lastName": "Minkina",
+            "firstName": "Anna",
+            "initials": "A"
+          },
+          {
+            "fullName": "Mah-Som AY",
+            "lastName": "Mah-Som",
+            "firstName": "Annelise",
+            "initials": "AY"
+          },
+          {
+            "fullName": "Mallory BJ",
+            "lastName": "Mallory",
+            "firstName": "Benjamin",
+            "initials": "BJ"
+          },
+          {
+            "fullName": "Sedeno-Cortes AE",
+            "lastName": "Sedeno-Cortes",
+            "firstName": "Adriana",
+            "initials": "AE"
+          },
+          {
+            "fullName": "Tu T",
+            "lastName": "Tu",
+            "firstName": "Tiffany",
+            "initials": "T"
+          },
+          {
+            "fullName": "LaFlamme CW",
+            "lastName": "LaFlamme",
+            "firstName": "Christy",
+            "initials": "CW"
+          },
+          {
+            "fullName": "Neph SJ",
+            "lastName": "Neph",
+            "firstName": "Shane",
+            "initials": "SJ"
+          },
+          {
+            "fullName": "Ranchalis J",
+            "lastName": "Ranchalis",
+            "firstName": "Jane",
+            "initials": "J"
+          },
+          {
+            "fullName": "Hickey G",
+            "lastName": "Hickey",
+            "firstName": "Glenn",
+            "initials": "G"
+          },
+          {
+            "fullName": "Novak AM",
+            "lastName": "Novak",
+            "firstName": "Adam",
+            "initials": "AM"
+          },
+          {
+            "fullName": "Munson KM",
+            "lastName": "Munson",
+            "firstName": "Katherine",
+            "initials": "KM"
+          },
+          {
+            "fullName": "Padilla-Galvez M",
+            "lastName": "Padilla-Galvez",
+            "firstName": "Monica",
+            "initials": "M"
+          },
+          {
+            "fullName": "McNulty BM",
+            "lastName": "McNulty",
+            "firstName": "Brandy",
+            "initials": "BM"
+          },
+          {
+            "fullName": "Smith G",
+            "lastName": "Smith",
+            "firstName": "Gretchen",
+            "initials": "G"
+          },
+          {
+            "fullName": "Chawla H",
+            "lastName": "Chawla",
+            "firstName": "Harshleen",
+            "initials": "H"
+          },
+          {
+            "fullName": "Scheinfeldt LB",
+            "lastName": "Scheinfeldt",
+            "firstName": "Laura",
+            "initials": "LB"
+          },
+          {
+            "fullName": "Mitchell MW",
+            "lastName": "Mitchell",
+            "firstName": "Matthew",
+            "initials": "MW"
+          },
+          {
+            "fullName": "Fulton RS",
+            "lastName": "Fulton",
+            "firstName": "Robert",
+            "initials": "RS"
+          },
+          {
+            "fullName": "Miga KH",
+            "lastName": "Miga",
+            "firstName": "Karen",
+            "initials": "KH"
+          },
+          {
+            "fullName": "Starita LM",
+            "lastName": "Starita",
+            "firstName": "Lea",
+            "initials": "LM"
+          },
+          {
+            "fullName": "Sakaue S",
+            "lastName": "Sakaue",
+            "firstName": "Saori",
+            "initials": "S"
+          },
+          {
+            "collectiveName": "Human Pangenome Reference Consortium"
+          },
+          {
+            "fullName": "Vollger MR",
+            "lastName": "Vollger",
+            "firstName": "Mitchell",
+            "initials": "MR"
+          },
+          {
+            "fullName": "Stergachis AB",
+            "lastName": "Stergachis",
+            "firstName": "Andrew",
+            "initials": "AB"
+          }
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Non-coding genetic variation shapes human traits and disease risk largely by altering gene regulatory elements, yet the framework used to interpret it predates complete genome assemblies and long-read epigenomics. Currently, chromatin is measured against a single linear haploid reference, so any regulatory element or genetic variant that cannot be placed on that reference is invisible. Here, we measured chromatin accessibility and protein occupancy using Fiber-seq across 78 human haplotypes within each donor's own diploid assembly and compared these measurements using a pangenome graph. Nine percent of accessible regulatory elements fall within sequence absent from GRCh38, and structural variation is the leading genetic contributor to haplotype-selective accessibility across the pangenome. We resolved driver variants at 3,233 elements and experimentally tested 5,204 alleles, finding that at 79% of peaks whose haplotypes differed at additional variants, the driver variant acts independently of the surrounding haplotype. Driver variants concentrate within the MHC class II region, where distinct variants within the XL9 insulator act non-additively to control occupancy at a CTCF element, and where a reference-absent retroviral insertion creates a second occupied CTCF element associated with reduced HLA-DQB1 expression. Genetic diversity across the MHC region therefore reshapes regulatory architecture as well as peptide-binding sequence.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.12.09.772700"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "N",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-12",
+      "firstPublicationDate": "2026-12-10",
+      "firstIndexDate": "2026-12-12",
+      "hasEvaluations": "N"
+    }
+  }
+}

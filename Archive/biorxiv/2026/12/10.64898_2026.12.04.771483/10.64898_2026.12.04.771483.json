@@ -1,0 +1,124 @@
+{
+  "source": "biorxiv",
+  "source_id": "10.64898/2026.12.04.771483",
+  "title": "High-resolution prediction and in silico mutagenesis of 3D genome structure in unseen cell types",
+  "doi": "10.64898/2026.12.04.771483",
+  "abstract": "Cell types share nearly identical genomes, yet establish distinct gene expression programs partly through cell-type-specific enhancer–promoter (E–P) loops 1–4 . Ultra-high-resolution 3D genome mapping requires deep sequencing of millions of cells, leaving rare developmental and disease states experimentally inaccessible 5,6 . Predicting how DNA sequence changes reshape these interactions is an even greater challenge. Here we show that XChroma, trained only on mouse embryonic stem cell Micro-C, accurately predicts 1-kb-resolution 3D contact maps in unseen human cell types and across mouse differentiation without contact-model fine-tuning. Combining XChroma with cell-type-specific sequence-to-accessibility predictors enables in silico mutagenesis from DNA sequence alone in unseen cell types. XChroma predicts E–P loops formed by synthetic DNA insertions that AlphaGenome 7 cannot, and predicts structural changes following regulatory editing in human cells. During germline differentiation, we experimentally validated the functional importance of two regulatory elements implicated by XChroma-predicted E–P loops at the T ( Brachyury ) locus, as their deletion reduced early T expression and impaired germline specification. XChroma also predicts chromatin reorganization following acute CTCF depletion when provided with corresponding accessibility changes. Together, XChroma enables prediction of the 3D consequences of regulatory DNA edits in unseen cell types, thereby facilitating the discovery of functionally important regulatory elements.",
+  "authors": [
+    "Yan X",
+    "Nagano M",
+    "Weng B",
+    "Hong CKY",
+    "Ou F",
+    "Hansen AS"
+  ],
+  "published_date": "2026-12-08",
+  "updated_date": "",
+  "journal": "bioRxiv",
+  "category": "",
+  "landing_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771483",
+  "pdf_url": "https://www.biorxiv.org/content/10.64898/2026.12.04.771483.full.pdf",
+  "pdf_path": "",
+  "pdf_downloaded": false,
+  "query": "(\"CTCF\")",
+  "version": "",
+  "keywords": [],
+  "extra": {
+    "provider": "europepmc",
+    "epmc_id": "PPR1388008",
+    "raw_record": {
+      "id": "PPR1388008",
+      "source": "PPR",
+      "doi": "10.64898/2026.12.04.771483",
+      "title": "High-resolution prediction and  <i>in silico</i>  mutagenesis of 3D genome structure in unseen cell types",
+      "authorString": "Yan X, Nagano M, Weng B, Hong CKY, Ou F, Hansen AS.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Yan X",
+            "lastName": "Yan",
+            "firstName": "Xu",
+            "initials": "X"
+          },
+          {
+            "fullName": "Nagano M",
+            "lastName": "Nagano",
+            "firstName": "Masahiro",
+            "initials": "M"
+          },
+          {
+            "fullName": "Weng B",
+            "lastName": "Weng",
+            "firstName": "Benson",
+            "initials": "B"
+          },
+          {
+            "fullName": "Hong CKY",
+            "lastName": "Hong",
+            "firstName": "Clarice",
+            "initials": "CKY"
+          },
+          {
+            "fullName": "Ou F",
+            "lastName": "Ou",
+            "firstName": "Feiya",
+            "initials": "F"
+          },
+          {
+            "fullName": "Hansen AS",
+            "lastName": "Hansen",
+            "firstName": "Anders",
+            "initials": "AS"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "pubYear": "2026",
+      "abstractText": "Cell types share nearly identical genomes, yet establish distinct gene expression programs partly through cell-type-specific enhancer–promoter (E–P) loops  1–4 . Ultra-high-resolution 3D genome mapping requires deep sequencing of millions of cells, leaving rare developmental and disease states experimentally inaccessible  5,6 . Predicting how DNA sequence changes reshape these interactions is an even greater challenge. Here we show that XChroma, trained only on mouse embryonic stem cell Micro-C, accurately predicts 1-kb-resolution 3D contact maps in unseen human cell types and across mouse differentiation without contact-model fine-tuning. Combining XChroma with cell-type-specific sequence-to-accessibility predictors enables  in silico mutagenesis from DNA sequence alone in unseen cell types. XChroma predicts E–P loops formed by synthetic DNA insertions that AlphaGenome  7 cannot, and predicts structural changes following regulatory editing in human cells. During germline differentiation, we experimentally validated the functional importance of two regulatory elements implicated by XChroma-predicted E–P loops at the  T (  Brachyury ) locus, as their deletion reduced early  T expression and impaired germline specification. XChroma also predicts chromatin reorganization following acute CTCF depletion when provided with corresponding accessibility changes. Together, XChroma enables prediction of the 3D consequences of regulatory DNA edits in unseen cell types, thereby facilitating the discovery of functionally important regulatory elements.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2026
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.64898/2026.12.04.771483"
+          }
+        ]
+      },
+      "isOpenAccess": "N",
+      "inEPMC": "N",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "N",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2026-12-09",
+      "firstPublicationDate": "2026-12-08",
+      "firstIndexDate": "2026-12-09",
+      "hasEvaluations": "N"
+    }
+  }
+}

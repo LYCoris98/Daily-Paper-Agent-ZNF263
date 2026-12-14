@@ -1,0 +1,24 @@
+{
+  "source": "biorxiv",
+  "id": "10.64898/2026.12.09.772700",
+  "title": "Genetic drivers of chromatin variation across the human pangenome",
+  "authors": "Minkina A; Mah-Som AY; Mallory BJ; Sedeno-Cortes AE; Tu T; LaFlamme CW; Neph SJ; Ranchalis J; Hickey G; Novak AM; Munson KM; Padilla-Galvez M; McNulty BM; Smith G; Chawla H; Scheinfeldt LB; Mitchell MW; Fulton RS; Miga KH; Starita LM; Sakaue S; Vollger MR; Stergachis AB",
+  "journal": "bioRxiv",
+  "published_date": "2026-12-10",
+  "window": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "score": 6,
+  "one_liner_zh": "该文利用泛基因组和Fiber-seq研究染色质变异，虽未直接涉及cpcdh基因家族，但其方法学（pangenome、结构变异驱动调控元件）可借鉴用于cpcdh家族调控研究。",
+  "abstract": "Non-coding genetic variation shapes human traits and disease risk largely by altering gene regulatory elements, yet the framework used to interpret it predates complete genome assemblies and long-read epigenomics. Currently, chromatin is measured against a single linear haploid reference, so any regulatory element or genetic variant that cannot be placed on that reference is invisible. Here, we measured chromatin accessibility and protein occupancy using Fiber-seq across 78 human haplotypes within each donor's own diploid assembly and compared these measurements using a pangenome graph. Nine percent of accessible regulatory elements fall within sequence absent from GRCh38, and structural variation is the leading genetic contributor to haplotype-selective accessibility across the pangenome. We resolved driver variants at 3,233 elements and experimentally tested 5,204 alleles, finding that at 79% of peaks whose haplotypes differed at additional variants, the driver variant acts independently of the surrounding haplotype. Driver variants concentrate within the MHC class II region, where distinct variants within the XL9 insulator act non-additively to control occupancy at a CTCF element, and where a reference-absent retroviral insertion creates a second occupied CTCF element associated with reduced HLA-DQB1 expression. Genetic diversity across the MHC region therefore reshapes regulatory architecture as well as peptide-binding sequence.",
+  "abstract_zh": "非编码遗传变异主要通过改变基因调控元件来塑造人类性状和疾病风险，然而用于解读这些变异的框架早于完整基因组组装和长读长表观基因组学而存在。目前，染色质是针对单一线性单倍体参考序列进行测量的，因此任何无法定位到该参考序列上的调控元件或遗传变异都是不可见的。在此，我们使用Fiber-seq技术，在每个供体自身的二倍体组装中测量了78个人类单倍体的染色质可及性和蛋白质占用情况，并通过泛基因组图对这些测量结果进行了比较。9%的可及调控元件位于GRCh38缺失的序列中，而结构变异是泛基因组中单倍体选择性可及性的主要遗传贡献因素。我们在3,233个元件中解析了驱动变异，并实验测试了5,204个等位基因，发现在单倍型在额外变异位点存在差异的峰中，79%的峰其驱动变异独立于周围单倍型发挥作用。驱动变异集中在MHC II类区域，其中XL9绝缘子内的不同变异以非加性方式协同控制一个CTCF元件的占用，而一个参考序列缺失的逆转录病毒插入则创建了第二个被占用的CTCF元件，该元件与HLA-DQB1表达降低相关。因此，MHC区域的遗传多样性不仅重塑了调控架构，也改变了肽结合序列。",
+  "has_fulltext": true,
+  "fulltext_source": "europepmc",
+  "fulltext_path": "fulltext.md",
+  "paper_card_path": "paper-card.md",
+  "review_path": "review.md",
+  "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772700",
+  "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772700",
+  "paper_page_path": "papers/biorxiv/10.64898_2026.12.09.772700/index.html"
+}
